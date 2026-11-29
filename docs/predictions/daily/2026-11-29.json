@@ -1,0 +1,256 @@
+{
+ "date": "2026-11-29",
+ "sealedAt": "2026-11-29T14:13:42.236Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-11-29) for newly opened, unfixed issues created after 2026-11-28T14:12:02.752Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-11-29T14:13:04.377Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    ".github/workflows/ci.yml",
+    "src/hono.test.ts",
+    "src/types.test.ts",
+    "src/request.ts",
+    "deno_dist/context.ts",
+    "src/jsx/dom/render.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-11-29T14:13:19.439Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12130,
+     "title": "Vitest hides the inner errors of a SuppressedError",
+     "url": "https://github.com/vitest-dev/vitest/issues/12130",
+     "createdAt": "2026-11-28T22:35:28Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleTransport.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/integrations/env/loader.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/runtime/worker.ts",
+       "score": 0.62
+      },
+      {
+       "path": "packages/vitest/src/runtime/utils.ts",
+       "score": 0.62
+      },
+      {
+       "path": "packages/vitest/src/node/logger.ts",
+       "score": 0.62
+      },
+      {
+       "path": "packages/vitest/src/node/printError.ts",
+       "score": 0.55
+      },
+      {
+       "path": "packages/runner/src/run.ts",
+       "score": 0.55
+      },
+      {
+       "path": "packages/vitest/src/node/cli/cli-api.ts",
+       "score": 0.51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-11-29T14:13:30.637Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "docs/api/rust/spec.md",
+    ".github/workflows/release.yml",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "relate/relate-executor/src/eval/mod.rs",
+    "docs/PUBLISHING.md"
+   ],
+   "forecasts": [
+    {
+     "issue": 997,
+     "title": "perf(executor): the vector matrix keeps a second copy of every FLOAT32 vector — share the packed buffer (memory/latency trade-off, fix in fork, follow-up to #948)",
+     "url": "https://github.com/relatedb/relate/issues/997",
+     "createdAt": "2026-11-29T13:48:17Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/graph/vector_matrix.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/tests/integration/vector_matrix_differential.rs",
+       "score": 0.92
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.83
+      },
+      {
+       "path": "relate/relate-executor/src/overlay/mod.rs",
+       "score": 0.78
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate/Cargo.toml",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/vector_similarity.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/lib.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/graph/build_counter.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/exec/vector.rs",
+       "score": 0.57
+      }
+     ]
+    },
+    {
+     "issue": 996,
+     "title": "perf(executor): expanding into a labelled far node with inline equality predicates costs O(bucket) per input row (up to 37× slower), fix in fork",
+     "url": "https://github.com/relatedb/relate/issues/996",
+     "createdAt": "2026-11-29T13:48:15Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.77
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/overlay/mod.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.44
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.43
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/where_seek_tests.rs",
+       "score": 0.41
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.41
+      },
+      {
+       "path": "relate/relate-executor/src/exec/dispatch.rs",
+       "score": 0.41
+      }
+     ]
+    },
+    {
+     "issue": 994,
+     "title": "docs: cite RFC 9562 instead of obsoleted RFC 4122, RFC 9110 instead of RFC 7235",
+     "url": "https://github.com/relatedb/relate/issues/994",
+     "createdAt": "2026-11-29T13:05:27Z",
+     "files": [
+      {
+       "path": "README.md",
+       "score": 1
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.94
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.9
+      },
+      {
+       "path": "relate/relate-front/src/lib.rs",
+       "score": 0.62
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/.agents/skills/relate/SKILL.md",
+       "score": 0.61
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.61
+      },
+      {
+       "path": "docs/reference/python-library.md",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-parser/src/lexer.rs",
+       "score": 0.59
+      },
+      {
+       "path": "docs/guides/storage-engine.md",
+       "score": 0.58
+      },
+      {
+       "path": "relate/relate-front/src/local_callables/validate.rs",
+       "score": 0.58
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
