@@ -1,10 +1,10 @@
 {
- "scoredAt": "2026-11-28T14:10:22.003Z",
+ "scoredAt": "2026-11-29T14:12:36.839Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 3,
+ "dailySeals": 4,
  "totals": {
-  "forecasts": 634,
+  "forecasts": 639,
   "fixed": 6,
   "hit5": 50,
   "hit10": 66.7,
@@ -13,7 +13,7 @@
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 265,
+   "forecasts": 266,
    "fixed": 0,
    "hit5": 0,
    "hit10": 0,
@@ -21,7 +21,7 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 360,
+   "forecasts": 362,
    "fixed": 2,
    "hit5": 100,
    "hit10": 100,
@@ -29,7 +29,7 @@
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 9,
+   "forecasts": 11,
    "fixed": 4,
    "hit5": 25,
    "hit10": 50,
