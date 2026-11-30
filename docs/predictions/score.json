@@ -1,14 +1,14 @@
 {
- "scoredAt": "2026-11-29T14:12:36.839Z",
+ "scoredAt": "2026-11-30T16:53:02.344Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 4,
+ "dailySeals": 5,
  "totals": {
-  "forecasts": 639,
-  "fixed": 6,
-  "hit5": 50,
-  "hit10": 66.7,
-  "baselineHit5": 50
+  "forecasts": 643,
+  "fixed": 8,
+  "hit5": 62.5,
+  "hit10": 75,
+  "baselineHit5": 37.5
  },
  "repos": [
   {
@@ -21,22 +21,110 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 362,
-   "fixed": 2,
+   "forecasts": 363,
+   "fixed": 3,
    "hit5": 100,
    "hit10": 100,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 11,
-   "fixed": 4,
-   "hit5": 25,
-   "hit10": 50,
-   "baselineHit5": 75
+   "forecasts": 14,
+   "fixed": 5,
+   "hit5": 40,
+   "hit10": 60,
+   "baselineHit5": 60
   }
  ],
  "cases": [
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11875,
+   "title": "Track the current test with `AsyncLocalStorage` for concurrent tests",
+   "url": "https://github.com/vitest-dev/vitest/issues/11875",
+   "pr": 11887,
+   "mergedAt": "2026-11-30T08:58:05Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "docs/api/describe.md",
+    "docs/api/expect.md",
+    "docs/api/hooks.md",
+    "docs/api/test.md",
+    "docs/config/expect.md",
+    "docs/config/experimental.md",
+    "docs/config/sequence.md",
+    "docs/guide/extending-matchers.md",
+    "docs/guide/features.md",
+    "docs/guide/learn/writing-tests.md",
+    "docs/guide/lifecycle.md",
+    "docs/guide/snapshot.md",
+    "docs/guide/test-context.md",
+    "packages/expect/src/constants.ts",
+    "packages/expect/src/index.ts",
+    "packages/expect/src/state.ts",
+    "packages/ui/client/components/dashboard/ErrorEntry.vue",
+    "packages/ui/client/shim.d.ts",
+    "packages/vitest/src/integrations/chai/index.ts",
+    "packages/vitest/src/integrations/chai/poll.ts",
+    "packages/vitest/src/node/printError.ts",
+    "packages/vitest/src/runtime/console.ts",
+    "packages/vitest/src/runtime/current-context.ts",
+    "packages/vitest/src/runtime/moduleRunner/errorCatcher.ts",
+    "packages/vitest/src/runtime/runner/context.ts",
+    "packages/vitest/src/runtime/runner/fixture.ts",
+    "packages/vitest/src/runtime/runner/run.ts",
+    "packages/vitest/src/runtime/runner/test-state.ts",
+    "packages/vitest/src/runtime/runners/index.ts",
+    "packages/vitest/src/runtime/runners/test.ts",
+    "packages/vitest/src/runtime/trace-timeline.ts",
+    "packages/vitest/src/runtime/worker.ts",
+    "packages/vitest/src/runtime/workers/vm.ts",
+    "packages/vitest/src/types/worker.ts",
+    "test/e2e/test/current-test-context.test.ts",
+    "test/e2e/test/expect-task.test.ts",
+    "test/e2e/test/reporters/__snapshots__/junit.test.ts.snap",
+    "test/e2e/test/reporters/junit.test.ts",
+    "test/e2e/test/trace-timeline.test.ts"
+   ],
+   "top5": [
+    "test/e2e/test/current-test-context.test.ts",
+    "packages/vitest/src/node/pools/pool.ts",
+    "test/e2e/test/pool-worker-exit.test.ts",
+    "packages/vitest/src/runtime/runner/test-state.ts",
+    "packages/vitest/src/integrations/chai/index.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 996,
+   "title": "perf(executor): expanding into a labelled far node with inline equality predicates costs O(bucket) per input row (up to 37× slower), fix in fork",
+   "url": "https://github.com/relatedb/relate/issues/996",
+   "pr": 1032,
+   "mergedAt": "2026-11-29T23:33:48Z",
+   "sealedAt": "2026-11-29T14:13:42.236Z",
+   "truth": [
+    ".changes/1032-far-node-equality-pricing.md",
+    "relate/relate-executor/src/exec/far_node_tests.rs",
+    "relate/relate-executor/src/exec/far_probe.rs",
+    "relate/relate-executor/src/graph/declared/seek.rs",
+    "relate/relate-executor/src/graph/index.rs",
+    "relate/relate/tests/integration/main.rs",
+    "relate/relate/tests/integration/profile_far_node_equality.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/graph/index.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+    "relate/relate-executor/src/overlay/mod.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
   {
    "repo": "relatedb/relate",
    "issue": 921,
