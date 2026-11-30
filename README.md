@@ -5,6 +5,11 @@
 **Try it in your browser, nothing to install: https://farouk1901.github.io/groundwork/**
 (The `hono#2550` Replay view renders in **133 ms median** with zero `> 200 ms` main-thread long tasks, measured with `npm run bench:instant`, while Relate compiled to WebAssembly builds the live graph in a Web Worker.)
 
+**What we measured, with the data in the repo:**
+- **703 held-out tickets** on three repositories: a file the real fix changed is in the top 5 for **69.7%** of tickets with Groundwork + `grep`, against 51.5% for `grep` alone ([`docs/data`](docs/data)).
+- **A/B with Claude Code on 30 tickets written as users report bugs:** with Groundwork the agent found the test file the real fix changed in **16 of 25** tickets, against 7 of 25 without; it picked the main file first slightly less often (23 vs 26) ([`docs/data/agent-ab.json`](docs/data/agent-ab.json)).
+- **617 forecasts sealed on 24 Nov** for open issues, plus daily seals for new ones (639 so far), scored every day against the fixes merged after each seal ([`docs/predictions/score.json`](docs/predictions/score.json)).
+
 ## How we use Relate, and why *(Relate Hackathon Quick Summary)*
 
 - **Why Relate:** predicting a ticket's files before any file is opened needs two things in one embedded engine: **hybrid retrieval** (vector + full-text over past tickets and merged PRs, `SEARCH … COMBINE … USING WRRF`) to find similar history, and **multi-hop Cypher** (`Issue ←[:FIXES]- PR -[:TOUCHES]→ File -[:CO_CHANGED]- File`, `Person -[:AUTHORED]→ PR`) to turn it into ranked files, people, risks and the paths behind them. There is no server and no API key, and the same logic runs in the browser via `@relate/relate-wasm`.

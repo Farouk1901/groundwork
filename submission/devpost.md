@@ -26,6 +26,11 @@ a ticket, finding that file *is* the work. Groundwork starts there.
 
 ## What it does
 
+**What we measured, with the data in the repo:**
+- **703 held-out tickets** on three repositories: a file the real fix changed is in the top 5 for **69.7%** of tickets with Groundwork + `grep`, against 51.5% for `grep` alone (`docs/data`).
+- **A/B with Claude Code on 30 tickets written as users report bugs:** with Groundwork the agent found the test file the real fix changed in **16 of 25** tickets, against 7 of 25 without; it picked the main file first slightly less often (23 vs 26) (`docs/data/agent-ab.json`).
+- **617 forecasts sealed on 24 Nov** for open issues, plus daily seals for new ones (639 so far), scored every day against the fixes merged after each seal (`docs/predictions/score.json`).
+
 Give Groundwork a ticket (a GitHub issue number, a Jira key, or a sentence) and it returns, in well under a second:
 
 - **The files most likely to change**, ranked, each with its reason as a graph path:
