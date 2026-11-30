@@ -1,0 +1,496 @@
+{
+ "date": "2026-11-30",
+ "sealedAt": "2026-11-30T16:54:38.544Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-11-30) for newly opened, unfixed issues created after 2026-11-29T14:13:42.236Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-11-30T16:53:41.881Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-11-30T16:54:01.662Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12147,
+     "title": "GithubActionsReporter: emit automatic test-failure annotations mid-run instead of only in onTestRunEnd",
+     "url": "https://github.com/vitest-dev/vitest/issues/12147",
+     "createdAt": "2026-11-30T15:54:38Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/runner/fixture.ts",
+       "score": 1
+      },
+      {
+       "path": "test/e2e/test/pool-worker-exit.test.ts",
+       "score": 0.96
+      },
+      {
+       "path": "test/unit/test/fixture-retry.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/e2e/test/fixture-failed-setup.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "packages/vitest/src/node/logger.ts",
+       "score": 0.76
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/github-actions.ts",
+       "score": 0.76
+      },
+      {
+       "path": "packages/vitest/src/node/test-run.ts",
+       "score": 0.63
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/junit.ts",
+       "score": 0.48
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/vitest/src/node/pools/poolRunner.ts",
+       "score": 0.45
+      }
+     ]
+    },
+    {
+     "issue": 12146,
+     "title": "toMatchObject: a RegExp property value matches any received value",
+     "url": "https://github.com/vitest-dev/vitest/issues/12146",
+     "createdAt": "2026-11-30T13:59:22Z",
+     "files": [
+      {
+       "path": "test/unit/test/jest-expect.test.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/expect/src/jest-utils.ts",
+       "score": 0.68
+      },
+      {
+       "path": "packages/expect/src/jest-expect.ts",
+       "score": 0.67
+      },
+      {
+       "path": "docs/api/expect.md",
+       "score": 0.63
+      },
+      {
+       "path": "test/core/test/jest-expect.test.ts",
+       "score": 0.41
+      },
+      {
+       "path": "docs/api/vi.md",
+       "score": 0.41
+      },
+      {
+       "path": "packages/expect/src/custom-matchers.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/unit/test/expect.test.ts",
+       "score": 0.37
+      },
+      {
+       "path": "docs/guide/migration.md",
+       "score": 0.22
+      },
+      {
+       "path": "packages/expect/src/types.ts",
+       "score": 0.21
+      }
+     ]
+    },
+    {
+     "issue": 12145,
+     "title": "Browser-mode matcher types leak into non-browser tests through `vitest/config` when a browser provider is installed",
+     "url": "https://github.com/vitest-dev/vitest/issues/12145",
+     "createdAt": "2026-11-30T13:47:48Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/public/browser.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/browser/src/client/client.ts",
+       "score": 0.75
+      },
+      {
+       "path": "test/browser/specs/project-name-encoding.test.ts",
+       "score": 0.69
+      },
+      {
+       "path": "test/browser/fixtures/project-name-encoding/vitest.config.ts",
+       "score": 0.69
+      },
+      {
+       "path": "test/browser/fixtures/project-name-encoding/basic.test.ts",
+       "score": 0.69
+      },
+      {
+       "path": "docs/config/coverage.md",
+       "score": 0.68
+      },
+      {
+       "path": "packages/vitest/src/node/types/coverage.ts",
+       "score": 0.65
+      },
+      {
+       "path": "packages/coverage-v8/src/provider.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/browser/context.d.ts",
+       "score": 0.61
+      },
+      {
+       "path": "packages/browser/context.d.ts",
+       "score": 0.61
+      }
+     ]
+    },
+    {
+     "issue": 12143,
+     "title": "Browser Mode: Non-ascii test names are replaced by \"-\" in screenshot filenames",
+     "url": "https://github.com/vitest-dev/vitest/issues/12143",
+     "createdAt": "2026-11-30T10:53:42Z",
+     "files": [
+      {
+       "path": "packages/browser/src/client/tester/runner.ts",
+       "score": 1
+      },
+      {
+       "path": "test/browser/specs/failure-screenshot.test.ts",
+       "score": 0.6
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/base.ts",
+       "score": 0.46
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/types.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/ui/client/components/FailureScreenshot.vue",
+       "score": 0.45
+      },
+      {
+       "path": "packages/vitest/src/node/vcs/git.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/e2e/test/git-changed.test.ts",
+       "score": 0.36
+      },
+      {
+       "path": "packages/vitest/src/node/coverage.ts",
+       "score": 0.24
+      },
+      {
+       "path": "packages/vitest/src/node/types/browser.ts",
+       "score": 0.22
+      },
+      {
+       "path": "packages/browser/src/node/commands/screenshotMatcher/utils.ts",
+       "score": 0.22
+      }
+     ]
+    },
+    {
+     "issue": 12142,
+     "title": "A fake clock for each concurrent test with the fakeTimers option",
+     "url": "https://github.com/vitest-dev/vitest/issues/12142",
+     "createdAt": "2026-11-30T09:55:48Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/integrations/mock/timers.ts",
+       "score": 1
+      },
+      {
+       "path": "docs/config/faketimers.md",
+       "score": 0.9
+      },
+      {
+       "path": "packages/vitest/src/runtime/runVmTests.ts",
+       "score": 0.72
+      },
+      {
+       "path": "docs/api/vi.md",
+       "score": 0.63
+      },
+      {
+       "path": "packages/vitest/src/integrations/vi.ts",
+       "score": 0.54
+      },
+      {
+       "path": "docs/guide/mocking/timers.md",
+       "score": 0.54
+      },
+      {
+       "path": "docs/api/expect.md",
+       "score": 0.53
+      },
+      {
+       "path": "pnpm-workspace.yaml",
+       "score": 0.47
+      },
+      {
+       "path": "test/e2e/test/vm-threads.test.ts",
+       "score": 0.44
+      },
+      {
+       "path": "test/e2e/fixtures/leak-probe/leave-fake-timers-on.js",
+       "score": 0.44
+      }
+     ]
+    },
+    {
+     "issue": 12137,
+     "title": "vi.mock factory on a CommonJS re-export drops its names under experimental.viteModuleRunner: false (__require read before initialization)",
+     "url": "https://github.com/vitest-dev/vitest/issues/12137",
+     "createdAt": "2026-11-29T16:12:43Z",
+     "files": [
+      {
+       "path": "packages/mocker/src/node/parsers.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/mocker/src/node/hoistMocks.ts",
+       "score": 0.89
+      },
+      {
+       "path": "test/e2e/test/mocking.test.ts",
+       "score": 0.82
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+       "score": 0.47
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleMocker.ts",
+       "score": 0.47
+      },
+      {
+       "path": "test/e2e/test/no-module-runner.test.ts",
+       "score": 0.42
+      },
+      {
+       "path": "test/unit/test/injector-mock.test.ts",
+       "score": 0.41
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+       "score": 0.33
+      },
+      {
+       "path": "packages/vitest/src/node/printError.ts",
+       "score": 0.33
+      },
+      {
+       "path": "packages/vitest/src/runtime/runners/test.ts",
+       "score": 0.32
+      }
+     ]
+    },
+    {
+     "issue": 12136,
+     "title": "jsdom environment: `vi.useFakeTimers()` and spies on `globalThis.setInterval` capture jsdom's own rendering-update interval",
+     "url": "https://github.com/vitest-dev/vitest/issues/12136",
+     "createdAt": "2026-11-29T16:07:34Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/runVmTests.ts",
+       "score": 1
+      },
+      {
+       "path": "test/e2e/test/vm-threads.test.ts",
+       "score": 0.89
+      },
+      {
+       "path": "docs/guide/mocking/timers.md",
+       "score": 0.81
+      },
+      {
+       "path": "packages/vitest/src/runtime/runners/test.ts",
+       "score": 0.76
+      },
+      {
+       "path": "packages/vitest/src/integrations/env/jsdom.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/unit/test/environments/jsdom.spec.ts",
+       "score": 0.59
+      },
+      {
+       "path": "test/e2e/fixtures/leak-probe/leave-fake-timers-on.js",
+       "score": 0.56
+      },
+      {
+       "path": "test/e2e/fixtures/leak-probe/fake-timers.config.js",
+       "score": 0.56
+      },
+      {
+       "path": "packages/browser/src/client/tester/context.ts",
+       "score": 0.49
+      },
+      {
+       "path": "docs/api/browser/locators.md",
+       "score": 0.48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-11-30T16:54:23.969Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate/tests/common/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "testing/xtask/row_vec_allowlist.txt",
+    "relate/relate-executor/src/eval/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1059,
+     "title": "Change the copyright holder from \"The Relate Authors\" to \"Neo4j, Inc.\"",
+     "url": "https://github.com/relatedb/relate/issues/1059",
+     "createdAt": "2026-11-30T10:22:44Z",
+     "files": [
+      {
+       "path": "README.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/README.md",
+       "score": 0.93
+      },
+      {
+       "path": "surfaces/relate-python/README.md",
+       "score": 0.66
+      },
+      {
+       "path": "clients/javascript/README.md",
+       "score": 0.66
+      },
+      {
+       "path": "clients/java/pom.xml",
+       "score": 0.65
+      },
+      {
+       "path": "SECURITY.md",
+       "score": 0.65
+      },
+      {
+       "path": "LABS_DISCLAIMER.txt",
+       "score": 0.65
+      },
+      {
+       "path": ".github/workflows/release.yml",
+       "score": 0.48
+      },
+      {
+       "path": "RELEASING.md",
+       "score": 0.46
+      },
+      {
+       "path": "Makefile",
+       "score": 0.46
+      }
+     ]
+    },
+    {
+     "issue": 1017,
+     "title": "Python binding holds the GIL while opening and closing a store",
+     "url": "https://github.com/relatedb/relate/issues/1017",
+     "createdAt": "2026-11-29T17:40:45Z",
+     "files": [
+      {
+       "path": "surfaces/relate-cli/src/extensions/mcp.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.99
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-extensions.md",
+       "score": 0.98
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/tests.rs",
+       "score": 0.98
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/protocol.rs",
+       "score": 0.96
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/run.rs",
+       "score": 0.96
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/mcp/process.rs",
+       "score": 0.94
+      },
+      {
+       "path": "extensions/relate-wire/src/mcp/tools.rs",
+       "score": 0.94
+      },
+      {
+       "path": "extensions/relate-wire/src/mcp/protocol.rs",
+       "score": 0.94
+      },
+      {
+       "path": "extensions/relate-wire/src/mcp/child/tests.rs",
+       "score": 0.94
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
