@@ -1,14 +1,14 @@
 {
- "scoredAt": "2026-11-30T16:53:02.344Z",
+ "scoredAt": "2026-12-01T23:50:20.071Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 5,
+ "dailySeals": 6,
  "totals": {
-  "forecasts": 643,
-  "fixed": 8,
-  "hit5": 62.5,
-  "hit10": 75,
-  "baselineHit5": 37.5
+  "forecasts": 652,
+  "fixed": 13,
+  "hit5": 46.2,
+  "hit10": 61.5,
+  "baselineHit5": 23.1
  },
  "repos": [
   {
@@ -21,22 +21,155 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 363,
-   "fixed": 3,
-   "hit5": 100,
-   "hit10": 100,
+   "forecasts": 370,
+   "fixed": 6,
+   "hit5": 66.7,
+   "hit10": 83.3,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 14,
-   "fixed": 5,
-   "hit5": 40,
-   "hit10": 60,
-   "baselineHit5": 60
+   "forecasts": 16,
+   "fixed": 7,
+   "hit5": 28.6,
+   "hit10": 42.9,
+   "baselineHit5": 42.9
   }
  ],
  "cases": [
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12006,
+   "title": "`importOriginal()` can return an empty module when the mocked module is imported concurrently",
+   "url": "https://github.com/vitest-dev/vitest/issues/12006",
+   "pr": 12161,
+   "mergedAt": "2026-12-01T13:09:18Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/runtime/moduleRunner/moduleMocker.ts",
+    "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+    "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+    "test/e2e/test/mocking.test.ts"
+   ],
+   "top5": [
+    "test/e2e/test/mocking.test.ts",
+    "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+    "packages/vitest/src/runtime/moduleRunner/bareModuleMocker.ts",
+    "packages/vitest/src/runtime/moduleRunner/moduleMocker.ts",
+    "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12123,
+   "title": "Attribute `onUserConsoleLog` output to test attempts (`retryIndex` / `repeatIndex`)",
+   "url": "https://github.com/vitest-dev/vitest/issues/12123",
+   "pr": 12158,
+   "mergedAt": "2026-12-01T10:51:42Z",
+   "sealedAt": "2026-11-27T15:03:20.627Z",
+   "truth": [
+    "docs/api/advanced/test-case.md",
+    "packages/browser/src/client/tester/logger.ts",
+    "packages/vitest/src/runtime/console.ts",
+    "packages/vitest/src/runtime/runners/test.ts",
+    "packages/vitest/src/types/general.ts",
+    "packages/vitest/src/types/worker.ts",
+    "test/browser/specs/runner.test.ts",
+    "test/e2e/test/console.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/runtime/runner/run.ts",
+    "packages/vitest/src/node/reporters/base.ts",
+    "test/e2e/test/retry.test.ts",
+    "packages/vitest/src/runtime/runner/types.ts",
+    "packages/vitest/src/node/reporters/reported-tasks.ts"
+   ],
+   "hit5": false,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12044,
+   "title": "`vi.resetModules()` keeps the imports of a module's previous evaluation",
+   "url": "https://github.com/vitest-dev/vitest/issues/12044",
+   "pr": 12045,
+   "mergedAt": "2026-12-01T10:49:31Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/runtime/utils.ts",
+    "test/unit/test/fixtures/reset-modules-cycle/x.ts",
+    "test/unit/test/fixtures/reset-modules-cycle/y.ts",
+    "test/unit/test/reset-modules-imports.test.ts",
+    "test/unit/test/utils.spec.ts"
+   ],
+   "top5": [
+    "test/e2e/test/vm-threads.test.ts",
+    "packages/vitest/src/runtime/moduleRunner/bareModuleMocker.ts",
+    "packages/vitest/src/node/pools/rpc.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "packages/vitest/src/node/core.ts"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1017,
+   "title": "Python binding holds the GIL while opening and closing a store",
+   "url": "https://github.com/relatedb/relate/issues/1017",
+   "pr": 1066,
+   "mergedAt": "2026-11-30T22:27:10Z",
+   "sealedAt": "2026-11-30T16:54:38.544Z",
+   "truth": [
+    ".changes/1066-python-gil-open-close.md",
+    "docs/api/python/spec.md",
+    "surfaces/relate-python/python/tests/test_concurrency.py",
+    "surfaces/relate-python/src/lib.rs"
+   ],
+   "top5": [
+    "surfaces/relate-cli/src/extensions/mcp.rs",
+    "docs/api/extensions/spec.md",
+    "surfaces/relate-cli/src/skill/bundle/references/client-extensions.md",
+    "surfaces/relate-cli/src/extensions/host/tests.rs",
+    "surfaces/relate-cli/src/extensions/protocol.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1059,
+   "title": "Change the copyright holder from \"The Relate Authors\" to \"Neo4j, Inc.\"",
+   "url": "https://github.com/relatedb/relate/issues/1059",
+   "pr": 1067,
+   "mergedAt": "2026-11-30T21:57:56Z",
+   "sealedAt": "2026-11-30T16:54:38.544Z",
+   "truth": [
+    ".changes/1067-copyright-holder-neo4j.md",
+    "LICENSE",
+    "THIRDPARTY-NOTICES.md",
+    "clients/dotnet/LICENSE",
+    "clients/dotnet/THIRD-PARTY-NOTICES.md",
+    "relate/relate/LICENSE",
+    "surfaces/relate-python/LICENSE"
+   ],
+   "top5": [
+    "README.md",
+    "relate/relate/README.md",
+    "surfaces/relate-python/README.md",
+    "clients/javascript/README.md",
+    "clients/java/pom.xml"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
   {
    "repo": "vitest-dev/vitest",
    "issue": 11875,
