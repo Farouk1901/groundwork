@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-01",
+ "sealedAt": "2026-12-01T23:52:08.784Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-01) for newly opened, unfixed issues created after 2026-11-30T16:54:38.544Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-01T23:51:01.356Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5692,
+     "title": "`JSONParsed` cycle terminator returns loose input `JSONValue`, breaking assignability to strict recursive JSON types (since 4.13.19)",
+     "url": "https://github.com/honojs/hono/issues/5692",
+     "createdAt": "2026-12-01T19:43:42Z",
+     "files": [
+      {
+       "path": "src/utils/types.ts",
+       "score": 1
+      },
+      {
+       "path": "src/utils/types.test.ts",
+       "score": 0.52
+      },
+      {
+       "path": "src/context.ts",
+       "score": 0.27
+      },
+      {
+       "path": "src/types.test.ts",
+       "score": 0.21
+      },
+      {
+       "path": "build/fixtures/json-parsed-exact/tsconfig.json",
+       "score": 0.14
+      },
+      {
+       "path": "build/fixtures/json-parsed-exact/index.ts",
+       "score": 0.14
+      },
+      {
+       "path": "build/json-parsed-exact.test.ts",
+       "score": 0.13
+      },
+      {
+       "path": "src/client/client.test.ts",
+       "score": 0.1
+      },
+      {
+       "path": "deno_dist/context.ts",
+       "score": 0.05
+      },
+      {
+       "path": "deno_dist/utils/types.ts",
+       "score": 0.04
+      }
+     ]
+    },
+    {
+     "issue": 5691,
+     "title": "`c.json()`/`c.text()` headers argument with `Set-Cookie` drops cookies set by `setCookie()`",
+     "url": "https://github.com/honojs/hono/issues/5691",
+     "createdAt": "2026-12-01T16:06:48Z",
+     "files": [
+      {
+       "path": "src/context.ts",
+       "score": 1
+      },
+      {
+       "path": "src/context.test.ts",
+       "score": 0.9
+      },
+      {
+       "path": "deno_dist/context.ts",
+       "score": 0.58
+      },
+      {
+       "path": "src/adapter/aws-lambda/handler.ts",
+       "score": 0.55
+      },
+      {
+       "path": "src/client/client.ts",
+       "score": 0.38
+      },
+      {
+       "path": "src/client/client.test.ts",
+       "score": 0.37
+      },
+      {
+       "path": "runtime_tests/lambda/index.test.ts",
+       "score": 0.2
+      },
+      {
+       "path": "src/helper/cookie/index.ts",
+       "score": 0.18
+      },
+      {
+       "path": "src/utils/cookie.ts",
+       "score": 0.17
+      },
+      {
+       "path": "src/helper/cookie/index.test.ts",
+       "score": 0.16
+      }
+     ]
+    },
+    {
+     "issue": 5689,
+     "title": "`defineHandler(mw, handler)`: when the handler throws, the code after `await next()` in `mw` doesn't run",
+     "url": "https://github.com/honojs/hono/issues/5689",
+     "createdAt": "2026-12-01T03:45:18Z",
+     "files": [
+      {
+       "path": "src/helper/factory/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/helper/factory/index.test.ts",
+       "score": 0.81
+      },
+      {
+       "path": "src/types.ts",
+       "score": 0.59
+      },
+      {
+       "path": "src/compose.ts",
+       "score": 0.48
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.46
+      },
+      {
+       "path": "src/compose.test.ts",
+       "score": 0.44
+      },
+      {
+       "path": "src/hono.test.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/middleware/combine/index.test.ts",
+       "score": 0.38
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.test.ts",
+       "score": 0.37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-01T23:51:25.124Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12175,
+     "title": "Browser Mode fails when the install path contains an apostrophe",
+     "url": "https://github.com/vitest-dev/vitest/issues/12175",
+     "createdAt": "2026-12-01T18:17:18Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/plugins/vitestResolver.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/browser/src/node/index.ts",
+       "score": 0.71
+      },
+      {
+       "path": "test/browser/specs/dep-imports-vitest.test.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/browser/fixtures/dep-imports-vitest/vitest.config.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/browser/fixtures/dep-imports-vitest/setup.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/browser/fixtures/dep-imports-vitest/node_modules/fake-browser-lib/index.js",
+       "score": 0.64
+      },
+      {
+       "path": "test/browser/fixtures/dep-imports-vitest/basic.test.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/browser/src/client/orchestrator.ts",
+       "score": 0.34
+      },
+      {
+       "path": "packages/vitest/src/utils/graph.ts",
+       "score": 0.31
+      },
+      {
+       "path": "packages/vitest/src/node/viteLogger.ts",
+       "score": 0.31
+      }
+     ]
+    },
+    {
+     "issue": 12174,
+     "title": "Retry waits for a pending `expect().resolves` from the timed out attempt",
+     "url": "https://github.com/vitest-dev/vitest/issues/12174",
+     "createdAt": "2026-12-01T17:52:25Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/reporters/base.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/types.ts",
+       "score": 0.76
+      },
+      {
+       "path": "test/e2e/test/retry.test.ts",
+       "score": 0.75
+      },
+      {
+       "path": "docs/api/expect.md",
+       "score": 0.48
+      },
+      {
+       "path": "test/browser/specs/failure-screenshot.test.ts",
+       "score": 0.46
+      },
+      {
+       "path": "test/core/test/unhandled-skip.test.ts",
+       "score": 0.44
+      },
+      {
+       "path": "test/core/test/handled-unhandled.test.ts",
+       "score": 0.44
+      },
+      {
+       "path": "packages/runner/src/run.ts",
+       "score": 0.41
+      },
+      {
+       "path": "test/cli/test/reported-tasks.test.ts",
+       "score": 0.37
+      },
+      {
+       "path": "test/cli/fixtures/reported-tasks/1_first.test.ts",
+       "score": 0.37
+      }
+     ]
+    },
+    {
+     "issue": 12173,
+     "title": "SIGINT/SIGTERM exits before globalSetup teardown runs",
+     "url": "https://github.com/vitest-dev/vitest/issues/12173",
+     "createdAt": "2026-12-01T17:36:44Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/workers/vm.ts",
+       "score": 0.84
+      },
+      {
+       "path": "packages/vitest/src/node/pools/pool.ts",
+       "score": 0.75
+      },
+      {
+       "path": "packages/vitest/src/node/pools/workers/forksWorker.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/e2e/test/pool-worker-exit.test.ts",
+       "score": 0.58
+      },
+      {
+       "path": "test/e2e/test/vm-threads.test.ts",
+       "score": 0.57
+      },
+      {
+       "path": "test/e2e/test/global-setup.test.ts",
+       "score": 0.48
+      },
+      {
+       "path": "packages/vitest/src/node/pools/watchdog.ts",
+       "score": 0.37
+      },
+      {
+       "path": "packages/vitest/src/runtime/workers/watchdog.ts",
+       "score": 0.36
+      },
+      {
+       "path": "packages/vitest/rollup.config.js",
+       "score": 0.36
+      }
+     ]
+    },
+    {
+     "issue": 12170,
+     "title": "Expose V8CoverageProvider and protected conversion hooks for custom per-suite coverage providers",
+     "url": "https://github.com/vitest-dev/vitest/issues/12170",
+     "createdAt": "2026-12-01T15:56:16Z",
+     "files": [
+      {
+       "path": "packages/coverage-v8/src/provider.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/coverage.ts",
+       "score": 0.68
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+       "score": 0.49
+      },
+      {
+       "path": "packages/vitest/src/public/node.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/coverage-test/test/cjs-dependency.test.ts",
+       "score": 0.3
+      },
+      {
+       "path": "packages/vitest/src/node/types/coverage.ts",
+       "score": 0.29
+      },
+      {
+       "path": "packages/coverage-istanbul/src/provider.ts",
+       "score": 0.29
+      },
+      {
+       "path": "docs/config/coverage.md",
+       "score": 0.27
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.26
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+       "score": 0.26
+      }
+     ]
+    },
+    {
+     "issue": 12169,
+     "title": "Change maxWorkers when retrying failed tests",
+     "url": "https://github.com/vitest-dev/vitest/issues/12169",
+     "createdAt": "2026-12-01T15:30:16Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/reporters/reported-tasks.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.95
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.91
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/types.ts",
+       "score": 0.84
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/run.ts",
+       "score": 0.82
+      },
+      {
+       "path": "docs/api/advanced/runner.md",
+       "score": 0.77
+      },
+      {
+       "path": "test/e2e/test/config/browser-configs.test.ts",
+       "score": 0.72
+      },
+      {
+       "path": "packages/vitest/src/node/cli/cli-config.ts",
+       "score": 0.71
+      },
+      {
+       "path": "packages/vitest/src/node/projects/resolveProjects.ts",
+       "score": 0.69
+      },
+      {
+       "path": "packages/vitest/src/runtime/config.ts",
+       "score": 0.65
+      }
+     ]
+    },
+    {
+     "issue": 12168,
+     "title": "Add Happo to the cloud services in the Visual Regression Testing guide",
+     "url": "https://github.com/vitest-dev/vitest/issues/12168",
+     "createdAt": "2026-12-01T15:18:50Z",
+     "files": [
+      {
+       "path": "docs/guide/browser/visual-regression-testing.md",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/ci.yml",
+       "score": 0.61
+      },
+      {
+       "path": "pnpm-workspace.yaml",
+       "score": 0.56
+      },
+      {
+       "path": "test/e2e/vitest.config.ts",
+       "score": 0.56
+      },
+      {
+       "path": "packages/ui/vitest.config.ts",
+       "score": 0.54
+      },
+      {
+       "path": "test/unit/vite.config.ts",
+       "score": 0.52
+      },
+      {
+       "path": "knip.jsonc",
+       "score": 0.5
+      },
+      {
+       "path": ".gitignore",
+       "score": 0.5
+      },
+      {
+       "path": "test/coverage-test/vitest.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/browser/vitest.config.unit.mts",
+       "score": 0.46
+      }
+     ]
+    },
+    {
+     "issue": 12154,
+     "title": "defineCacheKeyGenerator never runs for browser instances: generators are registered under the instance's config but looked up under the parent's",
+     "url": "https://github.com/vitest-dev/vitest/issues/12154",
+     "createdAt": "2026-12-01T06:33:22Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/cache/fsModuleCache.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.72
+      },
+      {
+       "path": "packages/vitest/src/node/project.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/e2e/test/fs-module-cache-optimizer.test.ts",
+       "score": 0.32
+      },
+      {
+       "path": "packages/vitest/src/node/environments/transformService.ts",
+       "score": 0.3
+      },
+      {
+       "path": "test/e2e/test/caching.test.ts",
+       "score": 0.23
+      },
+      {
+       "path": "packages/vitest/src/node/types/plugin.ts",
+       "score": 0.23
+      },
+      {
+       "path": "test/workspaces/vitest.config.ts",
+       "score": 0.11
+      },
+      {
+       "path": "packages/vitest/src/node/projects/resolveProjects.ts",
+       "score": 0.09
+      },
+      {
+       "path": "test/cli/test/config/browser-configs.test.ts",
+       "score": 0.08
+      }
+     ]
+    },
+    {
+     "issue": 12151,
+     "title": "deps.optimizer.ssr loads an external module twice: Vite's ?v= query makes Node create a second instance",
+     "url": "https://github.com/vitest-dev/vitest/issues/12151",
+     "createdAt": "2026-11-30T22:56:40Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/resolver.ts",
+       "score": 1
+      },
+      {
+       "path": "test/config/test/optimizer.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/config/fixtures/optimizer/external/vitest.config.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/config/fixtures/optimizer/external/basic.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/config/deps/optimizer/optimized/index.js",
+       "score": 0.92
+      },
+      {
+       "path": "test/config/deps/optimizer/external/index.js",
+       "score": 0.92
+      },
+      {
+       "path": "packages/vitest/src/node/cache/fsModuleCache.ts",
+       "score": 0.87
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/utils.ts",
+       "score": 0.56
+      },
+      {
+       "path": "test/unit/test/mocking/import-actual-query.test.ts",
+       "score": 0.51
+      },
+      {
+       "path": "test/unit/test/mocking/import-actual-query-target.ts",
+       "score": 0.51
+      }
+     ]
+    },
+    {
+     "issue": 12150,
+     "title": "With `isolate: false`, bail/cancel still imports every remaining test file in the worker",
+     "url": "https://github.com/vitest-dev/vitest/issues/12150",
+     "createdAt": "2026-11-30T20:37:00Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/utils.ts",
+       "score": 1
+      },
+      {
+       "path": "test/unit/test/utils.spec.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/unit/test/reset-modules-imports.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/unit/test/fixtures/reset-modules-cycle/y.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/unit/test/fixtures/reset-modules-cycle/x.ts",
+       "score": 0.92
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.84
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.84
+      },
+      {
+       "path": "packages/vitest/src/node/cli/cli-config.ts",
+       "score": 0.84
+      },
+      {
+       "path": "docs/guide/cli-generated.md",
+       "score": 0.84
+      },
+      {
+       "path": "docs/config/experimental.md",
+       "score": 0.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-01T23:51:49.073Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate/tests/common/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "testing/xtask/row_vec_allowlist.txt",
+    "Makefile"
+   ],
+   "forecasts": [
+    {
+     "issue": 1102,
+     "title": "`EXISTS { (a)-[:R]->{0,200}(b) }` with both ends bound takes seconds where `MATCH ANY SHORTEST` takes milliseconds",
+     "url": "https://github.com/relatedb/relate/issues/1102",
+     "createdAt": "2026-12-01T22:59:30Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.88
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.4
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+       "score": 0.39
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.38
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/where_seek_tests.rs",
+       "score": 0.29
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters_tests.rs",
+       "score": 0.29
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+       "score": 0.28
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.28
+      }
+     ]
+    },
+    {
+     "issue": 1101,
+     "title": "Embed Relate in Elixir/OTP applications",
+     "url": "https://github.com/relatedb/relate/issues/1101",
+     "createdAt": "2026-12-01T22:38:25Z",
+     "files": [
+      {
+       "path": "README.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.97
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.94
+      },
+      {
+       "path": "relate/relate-executor/src/graph/adjacency.rs",
+       "score": 0.89
+      },
+      {
+       "path": "relate/relate-executor/src/graph/entity_mutation.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-executor/src/graph/tests/mod.rs",
+       "score": 0.81
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-executor/src/graph/accounting.rs",
+       "score": 0.75
+      },
+      {
+       "path": "docs/guides/import-csv.md",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
