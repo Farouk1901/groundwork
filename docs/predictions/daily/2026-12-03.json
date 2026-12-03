@@ -1,0 +1,1045 @@
+{
+ "date": "2026-12-03",
+ "sealedAt": "2026-12-03T05:00:24.267Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-03) for newly opened, unfixed issues created after 2026-12-01T23:52:08.784Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-03T04:59:35.583Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5694,
+     "title": "hono/jsx: numeric CSS custom properties get px appended (--columns: 3 → --columns:3px)",
+     "url": "https://github.com/honojs/hono/issues/5694",
+     "createdAt": "2026-12-02T12:05:16Z",
+     "files": [
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.69
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.59
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.53
+      },
+      {
+       "path": "src/jsx/utils.ts",
+       "score": 0.52
+      },
+      {
+       "path": "src/jsx/dom/css.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/jsx/index.test.tsx",
+       "score": 0.4
+      },
+      {
+       "path": "src/jsx/hooks/index.ts",
+       "score": 0.37
+      },
+      {
+       "path": "src/jsx/dom/components.test.tsx",
+       "score": 0.36
+      },
+      {
+       "path": "src/jsx/utils.test.ts",
+       "score": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-03T04:59:49.916Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12198,
+     "title": "Warm-module snapshot is taken before the test file is transformed when setupFiles import modules",
+     "url": "https://github.com/vitest-dev/vitest/issues/12198",
+     "createdAt": "2026-12-03T03:19:42Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/cache/fsModuleCache.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+       "score": 0.55
+      },
+      {
+       "path": "packages/vitest/src/node/environments/fetchModule.ts",
+       "score": 0.53
+      },
+      {
+       "path": "packages/vitest/src/node/pools/rpc.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/vitest/src/node/environments/transformService.ts",
+       "score": 0.35
+      },
+      {
+       "path": "test/e2e/test/caching.test.ts",
+       "score": 0.27
+      },
+      {
+       "path": "packages/vitest/src/runtime/utils.ts",
+       "score": 0.26
+      },
+      {
+       "path": "test/unit/test/utils.spec.ts",
+       "score": 0.24
+      },
+      {
+       "path": "test/unit/test/reset-modules-imports.test.ts",
+       "score": 0.24
+      },
+      {
+       "path": "test/unit/test/fixtures/reset-modules-cycle/y.ts",
+       "score": 0.24
+      }
+     ]
+    },
+    {
+     "issue": 12194,
+     "title": "`runOnlyPendingTimers()` skips timers when a `requestIdleCallback` is pending (fixed in @sinonjs/fake-timers 15.5.0)",
+     "url": "https://github.com/vitest-dev/vitest/issues/12194",
+     "createdAt": "2026-12-02T16:37:46Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/integrations/mock/timers.ts",
+       "score": 1
+      },
+      {
+       "path": "docs/config/faketimers.md",
+       "score": 0.87
+      },
+      {
+       "path": "packages/vitest/src/integrations/vi.ts",
+       "score": 0.67
+      },
+      {
+       "path": "docs/api/vi.md",
+       "score": 0.51
+      },
+      {
+       "path": "packages/vitest/src/defaults.ts",
+       "score": 0.43
+      },
+      {
+       "path": "packages/vitest/src/runtime/config.ts",
+       "score": 0.42
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.42
+      },
+      {
+       "path": "patches/@sinonjs__fake-timers@15.4.0.patch",
+       "score": 0.41
+      },
+      {
+       "path": "test/unit/test/fixtures/timers.suite.ts",
+       "score": 0.41
+      },
+      {
+       "path": "pnpm-workspace.yaml",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 12191,
+     "title": "Browser mode: option to share one browser context between browser.instances",
+     "url": "https://github.com/vitest-dev/vitest/issues/12191",
+     "createdAt": "2026-12-02T15:40:12Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/pools/browser.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/project.ts",
+       "score": 0.92
+      },
+      {
+       "path": "packages/vitest/src/node/types/browser.ts",
+       "score": 0.78
+      },
+      {
+       "path": "packages/browser-playwright/src/playwright.ts",
+       "score": 0.78
+      },
+      {
+       "path": "docs/config/browser/playwright.md",
+       "score": 0.6
+      },
+      {
+       "path": "packages/vitest/src/node/projects/resolveProjects.ts",
+       "score": 0.58
+      },
+      {
+       "path": "packages/vitest/src/node/plugins/browserLoader.ts",
+       "score": 0.57
+      },
+      {
+       "path": "packages/browser/src/node/index.ts",
+       "score": 0.55
+      },
+      {
+       "path": "packages/browser/src/node/rpc.ts",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 12190,
+     "title": "Browser mode: module cache stays off while browser instances are still waiting for a worker",
+     "url": "https://github.com/vitest-dev/vitest/issues/12190",
+     "createdAt": "2026-12-02T15:28:43Z",
+     "files": [
+      {
+       "path": "packages/browser-playwright/src/playwright.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.53
+      },
+      {
+       "path": "test/browser/specs/mocking.test.ts",
+       "score": 0.51
+      },
+      {
+       "path": "test/browser/fixtures/mocking/vitest.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/browser/fixtures/mocking/src/zzz-dual-id-target.test.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/browser/fixtures/mocking/src/dual-id/modal.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/browser/fixtures/mocking/src/dual-id/consumer.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/browser/fixtures/mocking/src/aaa-dual-id-probe.test.ts",
+       "score": 0.49
+      },
+      {
+       "path": "packages/browser/src/node/index.ts",
+       "score": 0.48
+      },
+      {
+       "path": "packages/vitest/src/node/pools/browser.ts",
+       "score": 0.42
+      }
+     ]
+    },
+    {
+     "issue": 12188,
+     "title": "Spying on node:process crashes with Reflect.ownKeys in Vitest 5.1.1+",
+     "url": "https://github.com/vitest-dev/vitest/issues/12188",
+     "createdAt": "2026-12-02T14:58:32Z",
+     "files": [
+      {
+       "path": "packages/spy/src/index.ts",
+       "score": 1
+      },
+      {
+       "path": "test/unit/test/mocking/vi-spyOn.test.ts",
+       "score": 0.63
+      },
+      {
+       "path": "packages/mocker/src/automocker.ts",
+       "score": 0.42
+      },
+      {
+       "path": "test/core/test/mocking/autospying.test.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/core/src/mocks/autospying-namespace/namespaceTarget.ts",
+       "score": 0.39
+      },
+      {
+       "path": "test/core/src/mocks/autospying-namespace/index.ts",
+       "score": 0.39
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/hanging-process.ts",
+       "score": 0.34
+      },
+      {
+       "path": "knip.jsonc",
+       "score": 0.34
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.33
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.33
+      }
+     ]
+    },
+    {
+     "issue": 12182,
+     "title": "Optimizer drops export * names from deps with a CJS main and an ESM module field",
+     "url": "https://github.com/vitest-dev/vitest/issues/12182",
+     "createdAt": "2026-12-02T07:59:25Z",
+     "files": [
+      {
+       "path": "packages/browser/src/node/index.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/plugins/vitestResolver.ts",
+       "score": 0.76
+      },
+      {
+       "path": "test/e2e/fixtures/otel-spans/vitest.config.js",
+       "score": 0.59
+      },
+      {
+       "path": "packages/mocker/src/node/hoistMocks.ts",
+       "score": 0.5
+      },
+      {
+       "path": "packages/mocker/src/node/parsers.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/e2e/test/no-module-runner.test.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/browser/src/node/plugin.ts",
+       "score": 0.4
+      },
+      {
+       "path": "packages/browser/src/client/tester/tester.ts",
+       "score": 0.39
+      },
+      {
+       "path": "packages/utils/src/source-map.ts",
+       "score": 0.38
+      },
+      {
+       "path": "packages/vitest/src/node/plugins/runnerTransform.ts",
+       "score": 0.37
+      }
+     ]
+    },
+    {
+     "issue": 12180,
+     "title": "`openTelemetry` set only on a project produces disconnected traces",
+     "url": "https://github.com/vitest-dev/vitest/issues/12180",
+     "createdAt": "2026-12-02T06:02:57Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 1
+      },
+      {
+       "path": "docs/guide/open-telemetry.md",
+       "score": 0.98
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.97
+      },
+      {
+       "path": "docs/config/experimental.md",
+       "score": 0.94
+      },
+      {
+       "path": "packages/vitest/src/runtime/config.ts",
+       "score": 0.68
+      },
+      {
+       "path": "packages/vitest/src/node/config/serializeConfig.ts",
+       "score": 0.68
+      },
+      {
+       "path": "packages/vitest/src/utils/traces.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/types/browser.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/runtime/workers/init.ts",
+       "score": 0.64
+      },
+      {
+       "path": "packages/vitest/src/public/browser.ts",
+       "score": 0.64
+      }
+     ]
+    },
+    {
+     "issue": 12178,
+     "title": "`openTelemetry`: custom spans are not exported in `vmThreads` and `vmForks`",
+     "url": "https://github.com/vitest-dev/vitest/issues/12178",
+     "createdAt": "2026-12-02T05:36:38Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/vm/commonjs-executor.ts",
+       "score": 1
+      },
+      {
+       "path": "docs/guide/open-telemetry.md",
+       "score": 0.95
+      },
+      {
+       "path": "packages/vitest/src/runtime/workers/vm.ts",
+       "score": 0.87
+      },
+      {
+       "path": "test/e2e/test/open-telemetry.test.ts",
+       "score": 0.71
+      },
+      {
+       "path": "docs/config/experimental.md",
+       "score": 0.52
+      },
+      {
+       "path": "test/core/test/parse-cjs-conditions.test.ts",
+       "score": 0.52
+      },
+      {
+       "path": "test/cli/test/vm-threads.test.ts",
+       "score": 0.52
+      },
+      {
+       "path": "packages/vitest/src/types/worker.ts",
+       "score": 0.52
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/test-state.ts",
+       "score": 0.51
+      },
+      {
+       "path": "packages/vitest/src/runtime/worker.ts",
+       "score": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-03T05:00:06.468Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "Makefile",
+    "relate/relate-executor/src/eval/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1196,
+     "title": "MCP `read_cypher` syntax errors quote `EXPLAIN <statement>` instead of the statement sent",
+     "url": "https://github.com/relatedb/relate/issues/1196",
+     "createdAt": "2026-12-03T00:26:59Z",
+     "files": [
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-parser/src/parser/patterns.rs",
+       "score": 0.65
+      },
+      {
+       "path": "relate/relate-front/src/validate/mod.rs",
+       "score": 0.62
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-parser/src/parser/mod.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-front/src/lower/tests.rs",
+       "score": 0.6
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate-parser/src/parser/tests.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-parser/src/token.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-parser/src/parser/tests/patterns.rs",
+       "score": 0.55
+      }
+     ]
+    },
+    {
+     "issue": 1195,
+     "title": "`relate skill list --force` rejects `--force` and then suggests `Did you mean '--force'?`",
+     "url": "https://github.com/relatedb/relate/issues/1195",
+     "createdAt": "2026-12-03T00:26:45Z",
+     "files": [
+      {
+       "path": "surfaces/relate-cli/tests/integration/e2e_flags.rs",
+       "score": 1
+      },
+      {
+       "path": "README.md",
+       "score": 0.97
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/agents.rs",
+       "score": 0.74
+      },
+      {
+       "path": "surfaces/relate-cli/tests/integration/e2e_help.rs",
+       "score": 0.63
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.58
+      },
+      {
+       "path": "docs/guides/import-csv.md",
+       "score": 0.52
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.52
+      },
+      {
+       "path": "AGENTS.md",
+       "score": 0.52
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.52
+      },
+      {
+       "path": "docs/reference/dot-commands.md",
+       "score": 0.5
+      }
+     ]
+    },
+    {
+     "issue": 1194,
+     "title": "Standalone `CALL db.labels()` on an empty store returns no column names",
+     "url": "https://github.com/relatedb/relate/issues/1194",
+     "createdAt": "2026-12-03T00:26:37Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/procedure_rows/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/procedure_registry.rs",
+       "score": 0.99
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.75
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.72
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.72
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/row_values.py",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/result_graph.py",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/record.py",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-executor/src/procedure_registry/signatures.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.52
+      }
+     ]
+    },
+    {
+     "issue": 1176,
+     "title": "Publish Relate.Net 1.5.0 to nuget.org",
+     "url": "https://github.com/relatedb/relate/issues/1176",
+     "createdAt": "2026-12-02T21:54:57Z",
+     "files": [
+      {
+       "path": ".github/workflows/publish-registries.yml",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/release.yml",
+       "score": 0.73
+      },
+      {
+       "path": "docs/PUBLISHING.md",
+       "score": 0.6
+      },
+      {
+       "path": "scripts/tests/lib/release_bump_harness.sh",
+       "score": 0.43
+      },
+      {
+       "path": "Makefile",
+       "score": 0.42
+      },
+      {
+       "path": "scripts/release-bump.sh",
+       "score": 0.35
+      },
+      {
+       "path": "RELEASING.md",
+       "score": 0.3
+      },
+      {
+       "path": "scripts/tests/test_release_bump.sh",
+       "score": 0.29
+      },
+      {
+       "path": "scripts/lib/pom.py",
+       "score": 0.29
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-dotnet.md",
+       "score": 0.28
+      }
+     ]
+    },
+    {
+     "issue": 1165,
+     "title": "Spec gate: new failing scenarios landed on main",
+     "url": "https://github.com/relatedb/relate/issues/1165",
+     "createdAt": "2026-12-02T18:34:01Z",
+     "files": [
+      {
+       "path": "docs/tck/compliance.md",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness.yml",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness-baseline.yml",
+       "score": 0.65
+      },
+      {
+       "path": ".github/workflows/review-scripts-test.yml",
+       "score": 0.34
+      },
+      {
+       "path": "README.md",
+       "score": 0.33
+      },
+      {
+       "path": "AGENTS.md",
+       "score": 0.33
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.33
+      },
+      {
+       "path": "scripts/spec_harness_ids.py",
+       "score": 0.33
+      },
+      {
+       "path": "scripts/spec_harness_common.py",
+       "score": 0.33
+      },
+      {
+       "path": "scripts/spec_harness_baseline.py",
+       "score": 0.33
+      }
+     ]
+    },
+    {
+     "issue": 1163,
+     "title": "Two-hop MATCH from a uniquely-indexed node slows with graph size once any node has 256+ outgoing edges (up to 1,739×; splitting at WITH avoids it)",
+     "url": "https://github.com/relatedb/relate/issues/1163",
+     "createdAt": "2026-12-02T14:58:52Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 0.79
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.79
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-executor/src/exec/morsel_pipeline.rs",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-executor/src/exec/kernels/matcher.rs",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-executor/src/exec/match_clause.rs",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-executor/src/graph/homogeneity.rs",
+       "score": 0.49
+      },
+      {
+       "path": "relate/relate-executor/src/exec/kernels/chain_tally.rs",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 1156,
+     "title": "relate-wasm: the traversal-depth limit cannot be raised in the browser (the CLI has `--max-traversal-depth`), and `{1,500}` now throws RangeError",
+     "url": "https://github.com/relatedb/relate/issues/1156",
+     "createdAt": "2026-12-02T13:57:18Z",
+     "files": [
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 1
+      },
+      {
+       "path": "docs/api/c/spec.md",
+       "score": 0.86
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.67
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.57
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/.agents/skills/relate/SKILL.md",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-python.md",
+       "score": 0.56
+      },
+      {
+       "path": "docs/api/java/spec.md",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-javascript.md",
+       "score": 0.55
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-java.md",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-model/src/plan_metrics_wire.rs",
+       "score": 0.55
+      }
+     ]
+    },
+    {
+     "issue": 1139,
+     "title": "Feature request: support Open Knowledge Format with Markdown Mode",
+     "url": "https://github.com/relatedb/relate/issues/1139",
+     "createdAt": "2026-12-02T07:46:59Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/codec/markdown/tests.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/checkpoint.rs",
+       "score": 1
+      },
+      {
+       "path": ".changes/680-vault-key-refusal-remedy.md",
+       "score": 1
+      }
+     ]
+    },
+    {
+     "issue": 1137,
+     "title": "A single-file `.rl` store cannot be opened read-only while another process holds it (a directory store can)",
+     "url": "https://github.com/relatedb/relate/issues/1137",
+     "createdAt": "2026-12-02T06:26:11Z",
+     "files": [
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-load/src/push/execute.rs",
+       "score": 0.73
+      },
+      {
+       "path": "surfaces/relate-load/src/lib.rs",
+       "score": 0.71
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.7
+      },
+      {
+       "path": "surfaces/relate-load/src/push/wire/tests.rs",
+       "score": 0.69
+      },
+      {
+       "path": "surfaces/relate-load/src/push/wire.rs",
+       "score": 0.69
+      },
+      {
+       "path": "surfaces/relate-load/src/push/statement.rs",
+       "score": 0.66
+      },
+      {
+       "path": "surfaces/relate-load/src/push/report.rs",
+       "score": 0.66
+      },
+      {
+       "path": "surfaces/relate-load/src/push/policy.rs",
+       "score": 0.66
+      },
+      {
+       "path": "surfaces/relate-load/src/push/plan/tests.rs",
+       "score": 0.66
+      }
+     ]
+    },
+    {
+     "issue": 1136,
+     "title": "EXPLAIN reports AllNodesScan for a SEARCH whose plan starts from the index",
+     "url": "https://github.com/relatedb/relate/issues/1136",
+     "createdAt": "2026-12-02T06:22:59Z",
+     "files": [
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/plan_node/serialize.rs",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate-model/src/plan_keys.rs",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate-model/src/notification_wire/tests.rs",
+       "score": 0.95
+      },
+      {
+       "path": "relate/relate-executor/src/exec/catalog_show/indexes.rs",
+       "score": 0.9
+      },
+      {
+       "path": "relate/relate/tests/explain_profile.rs",
+       "score": 0.83
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate/src/stats.rs",
+       "score": 0.55
+      },
+      {
+       "path": "surfaces/relate-formatter/src/notifications.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate/src/plan_node/warning.rs",
+       "score": 0.53
+      }
+     ]
+    },
+    {
+     "issue": 1134,
+     "title": "MCP `write_cypher`: `CREATE ... RETURN` returns `columns: [\"k\"]` with `rows: []`",
+     "url": "https://github.com/relatedb/relate/issues/1134",
+     "createdAt": "2026-12-02T05:29:03Z",
+     "files": [
+      {
+       "path": "relate/relate-planner/src/namespaces.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/engine-architecture.md",
+       "score": 0.74
+      },
+      {
+       "path": "relate/relate/src/lib.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-storage/src/wal.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate/src/shared.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate/src/open.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-storage/src/wal/scan.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-storage/src/lib.rs",
+       "score": 0.55
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.55
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/.agents/skills/relate/references/native-api.md",
+       "score": 0.53
+      }
+     ]
+    },
+    {
+     "issue": 1133,
+     "title": "TraversalDepthExceeded for a bound above 2000 suggests `--max-traversal-depth`, which cannot admit it",
+     "url": "https://github.com/relatedb/relate/issues/1133",
+     "createdAt": "2026-12-02T05:28:54Z",
+     "files": [
+      {
+       "path": "relate/relate-front/src/validate/structure/traversal.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/plan_node/mod.rs",
+       "score": 0.57
+      },
+      {
+       "path": "surfaces/relate-python/src/graph_values.rs",
+       "score": 0.48
+      },
+      {
+       "path": "surfaces/relate-python/src/convert.rs",
+       "score": 0.47
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/row_values.py",
+       "score": 0.46
+      },
+      {
+       "path": "surfaces/relate-python/python/relate/result_graph.py",
+       "score": 0.46
+      },
+      {
+       "path": "surfaces/relate-python/src/walk.rs",
+       "score": 0.45
+      },
+      {
+       "path": "surfaces/relate-python/src/tests.rs",
+       "score": 0.45
+      },
+      {
+       "path": "surfaces/relate-python/src/lib.rs",
+       "score": 0.45
+      },
+      {
+       "path": "clients/javascript/test.js",
+       "score": 0.45
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
