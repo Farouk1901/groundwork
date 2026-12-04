@@ -1,27 +1,27 @@
 {
- "scoredAt": "2026-12-03T04:59:02.005Z",
+ "scoredAt": "2026-12-04T05:55:56.839Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 7,
+ "dailySeals": 8,
  "totals": {
-  "forecasts": 666,
-  "fixed": 13,
-  "hit5": 46.2,
-  "hit10": 61.5,
-  "baselineHit5": 23.1
+  "forecasts": 687,
+  "fixed": 17,
+  "hit5": 47.1,
+  "hit10": 58.8,
+  "baselineHit5": 41.2
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 269,
-   "fixed": 0,
-   "hit5": 0,
-   "hit10": 0,
-   "baselineHit5": 0
+   "forecasts": 270,
+   "fixed": 1,
+   "hit5": 100,
+   "hit10": 100,
+   "baselineHit5": 100
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 379,
+   "forecasts": 387,
    "fixed": 6,
    "hit5": 66.7,
    "hit10": 83.3,
@@ -29,14 +29,151 @@
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 18,
-   "fixed": 7,
-   "hit5": 28.6,
-   "hit10": 42.9,
-   "baselineHit5": 42.9
+   "forecasts": 30,
+   "fixed": 10,
+   "hit5": 30,
+   "hit10": 40,
+   "baselineHit5": 60
   }
  ],
  "cases": [
+  {
+   "repo": "relatedb/relate",
+   "issue": 1194,
+   "title": "Standalone `CALL db.labels()` on an empty store returns no column names",
+   "url": "https://github.com/relatedb/relate/issues/1194",
+   "pr": 1225,
+   "mergedAt": "2026-12-03T11:23:03Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1225-standalone-call-signature-columns.md",
+    "docs/adr/0210-call-in-transactions-batching.md",
+    "docs/adr/0771-zero-row-concluding-call-signature-columns.md",
+    "relate/relate-executor/src/exec/compose.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/procedures/mod.rs",
+    "relate/relate-executor/src/exec/procedures/scans.rs",
+    "relate/relate-executor/src/exec/procedures_tests.rs",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate/tests/integration/catalog_procedure_columns.rs",
+    "relate/relate/tests/integration/catalog_procedures_counts.rs",
+    "relate/relate/tests/integration/main.rs",
+    "surfaces/relate-cli/tests/integration/e2e_envelope.rs",
+    "surfaces/relate-python/python/tests/test_dbapi.py"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/procedure_rows/mod.rs",
+    "relate/relate-executor/src/procedure_registry.rs",
+    "docs/api/cli/spec.md",
+    "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+    "surfaces/relate-cli/src/skill/bundle/SKILL.md"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": true
+  },
+  {
+   "repo": "honojs/hono",
+   "issue": 5689,
+   "title": "`defineHandler(mw, handler)`: when the handler throws, the code after `await next()` in `mw` doesn't run",
+   "url": "https://github.com/honojs/hono/issues/5689",
+   "pr": 5693,
+   "mergedAt": "2026-12-03T11:20:08Z",
+   "sealedAt": "2026-12-01T23:52:08.784Z",
+   "truth": [
+    "src/context.ts",
+    "src/helper/factory/index.ts",
+    "src/helper/handler/compose-handlers.test.ts",
+    "src/helper/handler/compose-handlers.ts",
+    "src/helper/handler/define-handler.test.ts",
+    "src/helper/handler/define-handler.ts",
+    "src/helper/handler/define-middleware.ts",
+    "src/helper/handler/index.test.ts",
+    "src/helper/handler/index.ts",
+    "src/hono-base.ts",
+    "src/utils/constants.ts"
+   ],
+   "top5": [
+    "src/helper/factory/index.ts",
+    "src/helper/factory/index.test.ts",
+    "src/types.ts",
+    "src/compose.ts",
+    "src/hono-base.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1196,
+   "title": "MCP `read_cypher` syntax errors quote `EXPLAIN <statement>` instead of the statement sent",
+   "url": "https://github.com/relatedb/relate/issues/1196",
+   "pr": 1224,
+   "mergedAt": "2026-12-03T10:21:00Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1224-classify-statement-as-sent.md",
+    "docs/adr/0363-query-notifications.md",
+    "docs/adr/0773-classify-statement-as-sent-for-access-gates.md",
+    "docs/api/http/spec.md",
+    "docs/api/mcp/examples/stdio.md",
+    "docs/api/mcp/spec.md",
+    "docs/api/rust/description.md",
+    "docs/api/rust/examples/classify.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-planner/src/query_type.rs",
+    "relate/relate/examples/classify.rs",
+    "relate/relate/src/connection/dispatch.rs",
+    "relate/relate/src/connection/mod.rs",
+    "relate/relate/src/connection/plan.rs",
+    "relate/relate/src/connection/render.rs",
+    "relate/relate/tests/integration/classify.rs",
+    "relate/relate/tests/integration/main.rs",
+    "surfaces/relate-cli/src/extensions/mcp/tests/tools.rs",
+    "surfaces/relate-http/src/tx.rs",
+    "surfaces/relate-http/src/tx_expiry_tests.rs",
+    "surfaces/relate-http/src/typed_params.rs",
+    "surfaces/relate-mcp/src/tools.rs",
+    "surfaces/relate-mcp/src/tools/tests.rs",
+    "surfaces/relate-mcp/tests/stdio_tools.rs"
+   ],
+   "top5": [
+    "docs/api/cli/spec.md",
+    "relate/relate-parser/src/parser/patterns.rs",
+    "relate/relate-front/src/validate/mod.rs",
+    "docs/api/extensions/spec.md",
+    "relate/relate-parser/src/parser/mod.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1195,
+   "title": "`relate skill list --force` rejects `--force` and then suggests `Did you mean '--force'?`",
+   "url": "https://github.com/relatedb/relate/issues/1195",
+   "pr": 1231,
+   "mergedAt": "2026-12-03T10:05:34Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1231-suggest-flag-self-suggestion.md",
+    "docs/api/cli/spec.md",
+    "surfaces/relate-cli/src/suggest.rs",
+    "surfaces/relate-cli/tests/integration/e2e_skill.rs"
+   ],
+   "top5": [
+    "surfaces/relate-cli/tests/integration/e2e_flags.rs",
+    "README.md",
+    "surfaces/relate-cli/src/skill/agents.rs",
+    "surfaces/relate-cli/tests/integration/e2e_help.rs",
+    "docs/api/cli/spec.md"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
   {
    "repo": "vitest-dev/vitest",
    "issue": 12006,
