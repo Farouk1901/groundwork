@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-04",
+ "sealedAt": "2026-12-04T05:57:28.474Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-04) for newly opened, unfixed issues created after 2026-12-03T05:00:24.267Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-04T05:56:30.691Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-04T05:56:54.280Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12210,
+     "title": "`.only` inside `describe.skip` silently skips all other tests in the file",
+     "url": "https://github.com/vitest-dev/vitest/issues/12210",
+     "createdAt": "2026-12-04T02:28:33Z",
+     "files": [
+      {
+       "path": "test/test-utils/index.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.91
+      },
+      {
+       "path": "packages/vitest/src/integrations/vi.ts",
+       "score": 0.72
+      },
+      {
+       "path": "packages/utils/src/source-map.ts",
+       "score": 0.69
+      },
+      {
+       "path": "docs/api/vi.md",
+       "score": 0.67
+      },
+      {
+       "path": "test/cli/test/assertion-helper.test.ts",
+       "score": 0.61
+      },
+      {
+       "path": "test/cli/fixtures/assertion-helper/basic.test.ts",
+       "score": 0.61
+      },
+      {
+       "path": "test/browser/specs/assertion-helper.test.ts",
+       "score": 0.61
+      },
+      {
+       "path": "test/browser/fixtures/assertion-helper/vitest.config.ts",
+       "score": 0.58
+      },
+      {
+       "path": "test/browser/fixtures/assertion-helper/basic.test.ts",
+       "score": 0.58
+      }
+     ]
+    },
+    {
+     "issue": 12209,
+     "title": "A dynamic import callback was not specified (ERR_VM_DYNAMIC_IMPORT_CALLBACK_MISSING)",
+     "url": "https://github.com/vitest-dev/vitest/issues/12209",
+     "createdAt": "2026-12-03T20:11:02Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/cachedResolver.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/plugins/runnerTransform.ts",
+       "score": 0.76
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+       "score": 0.66
+      },
+      {
+       "path": "packages/vitest/src/node/environments/fetchModule.ts",
+       "score": 0.66
+      },
+      {
+       "path": "test/config/test/external.test.ts",
+       "score": 0.59
+      },
+      {
+       "path": "test/config/fixtures/external/dynamic/vitest.config.ts",
+       "score": 0.59
+      },
+      {
+       "path": "test/config/fixtures/external/dynamic/basic.test.ts",
+       "score": 0.59
+      },
+      {
+       "path": "test/config/deps/test-dep-virtual/index.js",
+       "score": 0.59
+      },
+      {
+       "path": "packages/mocker/src/node/dynamicImportPlugin.ts",
+       "score": 0.51
+      },
+      {
+       "path": "test/unit/test/injector-esm.test.ts",
+       "score": 0.47
+      }
+     ]
+    },
+    {
+     "issue": 12205,
+     "title": "fsModuleCache: treat a change to a file declared with this.addWatchFile as a cache miss",
+     "url": "https://github.com/vitest-dev/vitest/issues/12205",
+     "createdAt": "2026-12-03T12:56:54Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/cache/fsModuleCache.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/environments/fetchModule.ts",
+       "score": 0.36
+      },
+      {
+       "path": "test/e2e/test/caching.test.ts",
+       "score": 0.19
+      },
+      {
+       "path": "packages/vitest/src/node/vite.ts",
+       "score": 0.18
+      },
+      {
+       "path": "test/e2e/test/fs-module-cache-resiliency.test.ts",
+       "score": 0.18
+      },
+      {
+       "path": "test/e2e/test/fs-module-cache-invalidation.test.ts",
+       "score": 0.17
+      },
+      {
+       "path": "test/e2e/fixtures/otel-spans/vitest.config.js",
+       "score": 0.15
+      },
+      {
+       "path": "packages/vitest/src/node/environments/transformService.ts",
+       "score": 0.13
+      },
+      {
+       "path": "test/e2e/test/watch/file-watching.test.ts",
+       "score": 0.1
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.1
+      }
+     ]
+    },
+    {
+     "issue": 12200,
+     "title": "Watch mode can miss new tests during startup or run them twice",
+     "url": "https://github.com/vitest-dev/vitest/issues/12200",
+     "createdAt": "2026-12-03T08:07:41Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "test/e2e/test/watch/file-watching.test.ts",
+       "score": 0.71
+      },
+      {
+       "path": "packages/vitest/src/node/environments/transformService.ts",
+       "score": 0.33
+      },
+      {
+       "path": "packages/vitest/src/node/cache/fsModuleCache.ts",
+       "score": 0.33
+      },
+      {
+       "path": "test/e2e/test/watch/restart-coalescing.test.ts",
+       "score": 0.23
+      },
+      {
+       "path": "packages/vitest/src/node/pools/browser.ts",
+       "score": 0.16
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.16
+      },
+      {
+       "path": "test/test-utils/index.ts",
+       "score": 0.14
+      },
+      {
+       "path": "test/e2e/test/watch/related.test.ts",
+       "score": 0.13
+      },
+      {
+       "path": "test/e2e/vitest.config.ts",
+       "score": 0.13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-04T05:57:15.063Z",
+   "popular": [
+    "relate/relate/tests/integration/main.rs",
+    "docs/api/cli/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "docs/api/rust/spec.md",
+    "relate/relate/tests/common/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/eval/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1253,
+     "title": "relate-wasm: a relationship predicate inside a quantified ALL SHORTEST does not finish, and allShortestPaths with a WHERE takes about a minute when no path is left",
+     "url": "https://github.com/relatedb/relate/issues/1253",
+     "createdAt": "2026-12-03T16:46:04Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.75
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.71
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.3
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.28
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/mod.rs",
+       "score": 0.27
+      },
+      {
+       "path": "docs/adr/0186-match-clause-shortest-path-bfs.md",
+       "score": 0.26
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/test_support.rs",
+       "score": 0.24
+      }
+     ]
+    },
+    {
+     "issue": 1227,
+     "title": "A process forked after a store has loaded hangs forever in its first `connect` (load pool senders survive `fork()`)",
+     "url": "https://github.com/relatedb/relate/issues/1227",
+     "createdAt": "2026-12-03T08:45:51Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/mcp.rs",
+       "score": 0.79
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.78
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-extensions.md",
+       "score": 0.78
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/tests.rs",
+       "score": 0.78
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/protocol.rs",
+       "score": 0.76
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/run.rs",
+       "score": 0.76
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/mcp/process.rs",
+       "score": 0.74
+      },
+      {
+       "path": "extensions/relate-wire/src/mcp/tools.rs",
+       "score": 0.74
+      },
+      {
+       "path": "extensions/relate-wire/src/mcp/protocol.rs",
+       "score": 0.74
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
