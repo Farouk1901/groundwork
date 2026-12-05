@@ -1,14 +1,14 @@
 {
- "scoredAt": "2026-12-04T05:55:56.839Z",
+ "scoredAt": "2026-12-05T14:19:49.854Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 8,
+ "dailySeals": 9,
  "totals": {
-  "forecasts": 687,
-  "fixed": 17,
-  "hit5": 47.1,
-  "hit10": 58.8,
-  "baselineHit5": 41.2
+  "forecasts": 693,
+  "fixed": 21,
+  "hit5": 42.9,
+  "hit10": 57.1,
+  "baselineHit5": 38.1
  },
  "repos": [
   {
@@ -21,22 +21,144 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 387,
-   "fixed": 6,
-   "hit5": 66.7,
-   "hit10": 83.3,
+   "forecasts": 391,
+   "fixed": 7,
+   "hit5": 57.1,
+   "hit10": 85.7,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 30,
-   "fixed": 10,
-   "hit5": 30,
-   "hit10": 40,
-   "baselineHit5": 60
+   "forecasts": 32,
+   "fixed": 13,
+   "hit5": 30.8,
+   "hit10": 38.5,
+   "baselineHit5": 53.8
   }
  ],
  "cases": [
+  {
+   "repo": "relatedb/relate",
+   "issue": 1102,
+   "title": "`EXISTS { (a)-[:R]->{0,200}(b) }` with both ends bound takes seconds where `MATCH ANY SHORTEST` takes milliseconds",
+   "url": "https://github.com/relatedb/relate/issues/1102",
+   "pr": 1308,
+   "mergedAt": "2026-12-04T22:20:44Z",
+   "sealedAt": "2026-12-01T23:52:08.784Z",
+   "truth": [
+    "relate/relate-executor/src/exec/exists_probe.rs",
+    "relate/relate-executor/src/exec/exists_probe_tests.rs",
+    "relate/relate-executor/src/exec/frontier/frontier_cost.rs",
+    "relate/relate-executor/src/exec/frontier/frontier_cost_tests.rs",
+    "relate/relate-executor/src/exec/frontier/frontier_short_cap_tests.rs",
+    "relate/relate-executor/src/exec/frontier/ms_bfs_tests.rs",
+    "relate/relate-executor/src/exec/gpm/walk_order_tests.rs",
+    "relate/relate-executor/src/exec/kernels_tests/gate.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1163,
+   "title": "Two-hop MATCH from a uniquely-indexed node slows with graph size once any node has 256+ outgoing edges (up to 1,739×; splitting at WITH avoids it)",
+   "url": "https://github.com/relatedb/relate/issues/1163",
+   "pr": 1306,
+   "mergedAt": "2026-12-04T21:22:45Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    "relate/relate-executor/src/exec/graph_stats_tests.rs",
+    "relate/relate-planner/src/order/estimator_matrix_tests.rs",
+    "relate/relate-planner/src/order/mod.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+    "relate/relate-executor/src/shortest/mod.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11916,
+   "title": "With `isolate: false`, a reused worker retains the provided context of every previous task",
+   "url": "https://github.com/vitest-dev/vitest/issues/11916",
+   "pr": 12184,
+   "mergedAt": "2026-12-04T12:40:55Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/runtime/runner/fixture.ts",
+    "packages/vitest/src/runtime/runner/run.ts",
+    "packages/vitest/src/runtime/runner/types.ts",
+    "packages/vitest/src/runtime/runners/test.ts",
+    "test/e2e/test/provided-context-retention.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/runtime/runVmTests.ts",
+    "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+    "test/e2e/test/vm-threads.test.ts",
+    "packages/vitest/src/runtime/runBaseTests.ts",
+    "packages/vitest/src/node/pool.ts"
+   ],
+   "hit5": false,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1253,
+   "title": "relate-wasm: a relationship predicate inside a quantified ALL SHORTEST does not finish, and allShortestPaths with a WHERE takes about a minute when no path is left",
+   "url": "https://github.com/relatedb/relate/issues/1253",
+   "pr": 1270,
+   "mergedAt": "2026-12-04T09:33:08Z",
+   "sealedAt": "2026-12-04T05:57:28.474Z",
+   "truth": [
+    ".changes/1270-shortest-rel-predicates.md",
+    "docs/adr/0186-match-clause-shortest-path-bfs.md",
+    "docs/adr/0776-shortest-route-relationship-predicates.md",
+    "docs/reference/cypher-syntax.md",
+    "relate/relate-executor/src/exec/gpm/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/fixtures.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/rel_admission.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/rel_admission_tests.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/gpm/walk.rs",
+    "relate/relate-executor/src/pattern_walk/admit.rs",
+    "relate/relate-executor/src/pattern_walk/mod.rs",
+    "relate/relate-executor/src/shortest/mod.rs",
+    "relate/relate-executor/src/shortest/test_support.rs",
+    "relate/relate-executor/src/shortest/tests.rs",
+    "relate/relate/tests/integration/main.rs",
+    "relate/relate/tests/integration/shortest_rel_predicates.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+    "relate/relate-executor/src/shortest/mod.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
   {
    "repo": "relatedb/relate",
    "issue": 1194,
