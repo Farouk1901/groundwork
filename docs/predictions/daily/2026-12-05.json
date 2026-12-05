@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-05",
+ "sealedAt": "2026-12-05T14:21:28.384Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-05) for newly opened, unfixed issues created after 2026-12-04T05:57:28.474Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-05T14:20:29.328Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-05T14:20:49.578Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-05T14:21:11.291Z",
+   "popular": [
+    "relate/relate/tests/integration/main.rs",
+    "docs/api/cli/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "docs/api/rust/spec.md",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-core/src/temporal/mod.rs",
+    "relate/relate-front/src/validate/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1289,
+     "title": "Opening a folder that is not a store reports \"ambiguous legacy storage role … explicit offline migration required\"",
+     "url": "https://github.com/relatedb/relate/issues/1289",
+     "createdAt": "2026-12-04T11:52:05Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/vfs/tests.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/tests.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/ids.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load.rs",
+       "score": 0.99
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.9
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/native.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-storage/src/native_ownership.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/tests.rs",
+       "score": 0.52
+      },
+      {
+       "path": "testing/xtask/src/fixture_sync.rs",
+       "score": 0.5
+      }
+     ]
+    },
+    {
+     "issue": 1271,
+     "title": "Full-text SEARCH takes time proportional to the index size, even for a term no node holds",
+     "url": "https://github.com/relatedb/relate/issues/1271",
+     "createdAt": "2026-12-04T08:07:51Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/scoring.rs",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/rank_tests.rs",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/corpus.rs",
+       "score": 0.66
+      },
+      {
+       "path": "docs/adr/0778-fulltext-inverted-corpus-posting-scans.md",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+       "score": 0.57
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
