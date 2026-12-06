@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-06",
+ "sealedAt": "2026-12-06T14:24:43.145Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-06) for newly opened, unfixed issues created after 2026-12-05T14:21:28.384Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-06T14:24:03.554Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5700,
+     "title": "basicAuth returns 401 for a password containing a line terminator",
+     "url": "https://github.com/honojs/hono/issues/5700",
+     "createdAt": "2026-12-06T12:17:29Z",
+     "files": [
+      {
+       "path": "src/middleware/bearer-auth/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/bearer-auth/index.test.ts",
+       "score": 0.9
+      },
+      {
+       "path": "src/middleware/basic-auth/index.ts",
+       "score": 0.82
+      },
+      {
+       "path": "src/middleware/jwt/index.test.ts",
+       "score": 0.75
+      },
+      {
+       "path": "src/middleware/basic-auth/index.test.ts",
+       "score": 0.73
+      },
+      {
+       "path": "src/middleware/jwt/jwt.ts",
+       "score": 0.48
+      },
+      {
+       "path": "src/middleware/jwk/jwk.ts",
+       "score": 0.47
+      },
+      {
+       "path": "src/utils/cookie.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/utils/jwt/jwt.ts",
+       "score": 0.41
+      },
+      {
+       "path": "src/utils/cookie.test.ts",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 5699,
+     "title": "PatternRouter treats `|` and `{n}` in static route segments as regex",
+     "url": "https://github.com/honojs/hono/issues/5699",
+     "createdAt": "2026-12-06T06:20:46Z",
+     "files": [
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 1
+      },
+      {
+       "path": "src/router/linear-router/router.test.ts",
+       "score": 0.9
+      },
+      {
+       "path": "src/router/pattern-router/router.ts",
+       "score": 0.88
+      },
+      {
+       "path": "src/router/trie-router/node.ts",
+       "score": 0.61
+      },
+      {
+       "path": "src/router/trie-router/node.test.ts",
+       "score": 0.52
+      },
+      {
+       "path": "src/router/reg-exp-router/node.ts",
+       "score": 0.49
+      },
+      {
+       "path": "src/router/linear-router/router.ts",
+       "score": 0.44
+      },
+      {
+       "path": "src/router/pattern-router/router.test.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/router/reg-exp-router/router.ts",
+       "score": 0.29
+      },
+      {
+       "path": "src/router/reg-exp-router/router.test.ts",
+       "score": 0.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-06T14:24:16.606Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12219,
+     "title": "docs: broken and moved links in the guide and README",
+     "url": "https://github.com/vitest-dev/vitest/issues/12219",
+     "createdAt": "2026-12-06T11:23:14Z",
+     "files": [
+      {
+       "path": "docs/guide/snapshot.md",
+       "score": 1
+      },
+      {
+       "path": "docs/guide/cli.md",
+       "score": 0.96
+      },
+      {
+       "path": "docs/guide/index.md",
+       "score": 0.91
+      },
+      {
+       "path": "packages/browser-webdriverio/README.md",
+       "score": 0.79
+      },
+      {
+       "path": "packages/browser-playwright/README.md",
+       "score": 0.79
+      },
+      {
+       "path": "packages/vitest/src/create/browser/creator.ts",
+       "score": 0.77
+      },
+      {
+       "path": "netlify.toml",
+       "score": 0.77
+      },
+      {
+       "path": "docs/guide/migration.md",
+       "score": 0.75
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/utils/tags.ts",
+       "score": 0.52
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+       "score": 0.52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-06T14:24:30.718Z",
+   "popular": [
+    "relate/relate/tests/integration/main.rs",
+    "docs/api/cli/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "docs/api/rust/spec.md",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-core/src/temporal/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-front/src/validate/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1339,
+     "title": "A quantified pattern whose right end is already bound is expanded from its unbound left end (cost grows with the label count; 250–1000× slower)",
+     "url": "https://github.com/relatedb/relate/issues/1339",
+     "createdAt": "2026-12-06T12:47:48Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.84
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.77
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/mod.rs",
+       "score": 0.65
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+       "score": 0.6
+      },
+      {
+       "path": "docs/adr/0186-match-clause-shortest-path-bfs.md",
+       "score": 0.47
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/walk.rs",
+       "score": 0.44
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/mod.rs",
+       "score": 0.42
+      }
+     ]
+    },
+    {
+     "issue": 1335,
+     "title": "HTTP Query API: CORS preflight omits `DELETE`, so browsers cannot roll back an explicit transaction",
+     "url": "https://github.com/relatedb/relate/issues/1335",
+     "createdAt": "2026-12-05T21:52:23Z",
+     "files": [
+      {
+       "path": "surfaces/relate-http/src/reply.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/http/spec.md",
+       "score": 0.91
+      },
+      {
+       "path": "surfaces/relate-http/src/query_api.rs",
+       "score": 0.91
+      },
+      {
+       "path": "surfaces/relate-load/src/http.rs",
+       "score": 0.68
+      },
+      {
+       "path": "surfaces/relate-http/src/typed_params.rs",
+       "score": 0.55
+      },
+      {
+       "path": "surfaces/relate-http/src/negotiation_tests.rs",
+       "score": 0.54
+      },
+      {
+       "path": "surfaces/relate-http/src/query_api_tests.rs",
+       "score": 0.48
+      },
+      {
+       "path": "surfaces/relate-http/src/server_tests.rs",
+       "score": 0.47
+      },
+      {
+       "path": "surfaces/relate-http/src/origin.rs",
+       "score": 0.47
+      },
+      {
+       "path": "surfaces/relate-http/src/http.rs",
+       "score": 0.47
+      }
+     ]
+    },
+    {
+     "issue": 1334,
+     "title": "`db.ontology.apply()` fails with a generated-syntax error when a relationship endpoint is a node with no properties",
+     "url": "https://github.com/relatedb/relate/issues/1334",
+     "createdAt": "2026-12-05T21:49:31Z",
+     "files": [
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.85
+      },
+      {
+       "path": "relate/relate/tests/ontology_file_open_tail.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/tests.rs",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/relationships.rs",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/properties.rs",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/constraints.rs",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type.rs",
+       "score": 0.3
+      },
+      {
+       "path": "docs/api/rust/examples/ontology.md",
+       "score": 0.3
+      }
+     ]
+    },
+    {
+     "issue": 1332,
+     "title": "`relate push` fails on a store whose graph type declares relationship endpoints: \"a SHOW CONSTRAINTS row is missing list column \\\"properties\\\"\"",
+     "url": "https://github.com/relatedb/relate/issues/1332",
+     "createdAt": "2026-12-05T18:39:25Z",
+     "files": [
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-load/src/push/report.rs",
+       "score": 0.91
+      },
+      {
+       "path": "relate/relate/tests/ontology_file_open_tail.rs",
+       "score": 0.87
+      },
+      {
+       "path": "surfaces/relate-load/src/push/execute.rs",
+       "score": 0.86
+      },
+      {
+       "path": "surfaces/relate-load/src/push/statement.rs",
+       "score": 0.85
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.72
+      },
+      {
+       "path": "surfaces/relate-load/src/push/plan/tests.rs",
+       "score": 0.51
+      },
+      {
+       "path": "surfaces/relate-load/src/push/plan.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/tests.rs",
+       "score": 0.49
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/relationships.rs",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 1331,
+     "title": "Capacity error: say how big the refused write was (`used=258 limit=20000` reads like room to spare)",
+     "url": "https://github.com/relatedb/relate/issues/1331",
+     "createdAt": "2026-12-05T18:30:42Z",
+     "files": [
+      {
+       "path": "extensions/relate-fs-to-graph/src/tests.rs",
+       "score": 1
+      },
+      {
+       "path": "extensions/relate-fs-to-graph/src/lib.rs",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/write.rs",
+       "score": 0.98
+      },
+      {
+       "path": "extensions/relate-fs-to-graph/src/main.rs",
+       "score": 0.98
+      },
+      {
+       "path": "extensions/relate-fs-to-graph/package/extension.json",
+       "score": 0.98
+      },
+      {
+       "path": "docs/reference/cli-flags.md",
+       "score": 0.98
+      },
+      {
+       "path": "docs/adr/0602-fs-import-per-batch-commit.md",
+       "score": 0.98
+      },
+      {
+       "path": "docs/adr/0392-git-import-per-batch-commit.md",
+       "score": 0.98
+      },
+      {
+       "path": "docs/adr/0157-fs-to-graph-import.md",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate/src/commit/tests/group_commit.rs",
+       "score": 0.98
+      }
+     ]
+    },
+    {
+     "issue": 1329,
+     "title": "Hosted Neo4j Browser can't reach `relate serve` Bolt: serve has no TLS, but the help lists browser.neo4j.io as a default origin",
+     "url": "https://github.com/relatedb/relate/issues/1329",
+     "createdAt": "2026-12-05T15:09:30Z",
+     "files": [
+      {
+       "path": "surfaces/relate-load/src/http.rs",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-http/src/reply.rs",
+       "score": 0.76
+      },
+      {
+       "path": "docs/api/http/spec.md",
+       "score": 0.71
+      },
+      {
+       "path": "surfaces/relate-http/src/query_api.rs",
+       "score": 0.71
+      },
+      {
+       "path": "surfaces/relate-http/src/typed_params.rs",
+       "score": 0.69
+      },
+      {
+       "path": "surfaces/relate-http/src/query_api_tests.rs",
+       "score": 0.68
+      },
+      {
+       "path": "surfaces/relate-http/src/negotiation_tests.rs",
+       "score": 0.68
+      },
+      {
+       "path": "surfaces/relate-http/src/server_tests.rs",
+       "score": 0.67
+      },
+      {
+       "path": "surfaces/relate-http/src/origin.rs",
+       "score": 0.67
+      },
+      {
+       "path": "surfaces/relate-http/src/http.rs",
+       "score": 0.67
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
