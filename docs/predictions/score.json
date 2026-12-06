@@ -1,10 +1,10 @@
 {
- "scoredAt": "2026-12-05T14:19:49.854Z",
+ "scoredAt": "2026-12-06T14:23:33.998Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 9,
+ "dailySeals": 10,
  "totals": {
-  "forecasts": 693,
+  "forecasts": 695,
   "fixed": 21,
   "hit5": 42.9,
   "hit10": 57.1,
@@ -29,7 +29,7 @@
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 32,
+   "forecasts": 34,
    "fixed": 13,
    "hit5": 30.8,
    "hit10": 38.5,
