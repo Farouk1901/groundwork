@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-07",
+ "sealedAt": "2026-12-07T16:58:58.587Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-07) for newly opened, unfixed issues created after 2026-12-06T14:24:43.145Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-07T16:57:55.065Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5701,
+     "title": "app.use() with a greedy regex param silently drops subsequently registered greedy routes on RegExpRouter",
+     "url": "https://github.com/honojs/hono/issues/5701",
+     "createdAt": "2026-12-06T16:17:42Z",
+     "files": [
+      {
+       "path": "src/router/trie-router/node.ts",
+       "score": 1
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.93
+      },
+      {
+       "path": "src/hono.test.ts",
+       "score": 0.75
+      },
+      {
+       "path": "src/router/reg-exp-router/router.test.ts",
+       "score": 0.66
+      },
+      {
+       "path": "src/router/linear-router/router.ts",
+       "score": 0.64
+      },
+      {
+       "path": "src/router/reg-exp-router/node.ts",
+       "score": 0.6
+      },
+      {
+       "path": "src/router/trie-router/node.test.ts",
+       "score": 0.54
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.ts",
+       "score": 0.5
+      },
+      {
+       "path": "src/router/linear-router/router.test.ts",
+       "score": 0.48
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.test.ts",
+       "score": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-07T16:58:15.691Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12220,
+     "title": "`$field` in `test.each` titles renders `undefined` under `vmThreads` / `vmForks` with the `edge-runtime` environment",
+     "url": "https://github.com/vitest-dev/vitest/issues/12220",
+     "createdAt": "2026-12-06T15:21:59Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/cachedResolver.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+       "score": 0.86
+      },
+      {
+       "path": "docs/guide/open-telemetry.md",
+       "score": 0.67
+      },
+      {
+       "path": "packages/utils/src/helpers.ts",
+       "score": 0.66
+      },
+      {
+       "path": "packages/expect/src/jest-asymmetric-matchers.ts",
+       "score": 0.49
+      },
+      {
+       "path": "test/e2e/test/import-meta-hot.test.ts",
+       "score": 0.48
+      },
+      {
+       "path": "test/core/test/jest-expect.test.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/vitest/src/node/printError.ts",
+       "score": 0.4
+      },
+      {
+       "path": "packages/vitest/src/node/plugins/runnerTransform.ts",
+       "score": 0.39
+      },
+      {
+       "path": ".oxfmtrc.jsonc",
+       "score": 0.39
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-07T16:58:39.372Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate/tests/integration/main.rs",
+    "docs/api/rust/spec.md",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "relate/relate-core/src/temporal/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1382,
+     "title": "Open native `.rl` bundles read-only in browser WASM",
+     "url": "https://github.com/relatedb/relate/issues/1382",
+     "createdAt": "2026-12-07T14:36:17Z",
+     "files": [
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/Cargo.toml",
+       "score": 0.92
+      },
+      {
+       "path": "relate/relate-storage/src/open.rs",
+       "score": 0.77
+      },
+      {
+       "path": "relate/relate-storage/src/codec/experimental.rs",
+       "score": 0.77
+      },
+      {
+       "path": "relate/relate-storage/src/snapshot.rs",
+       "score": 0.75
+      },
+      {
+       "path": "relate/relate-storage/src/codec/json.rs",
+       "score": 0.75
+      },
+      {
+       "path": "relate/relate/tests/common/mod.rs",
+       "score": 0.7
+      },
+      {
+       "path": "relate/relate/README.md",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate/LICENSE",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-storage/src/lib.rs",
+       "score": 0.42
+      }
+     ]
+    },
+    {
+     "issue": 1371,
+     "title": "EXPLAIN reports a read-only CALL () {} subquery as rw",
+     "url": "https://github.com/relatedb/relate/issues/1371",
+     "createdAt": "2026-12-07T03:38:49Z",
+     "files": [
+      {
+       "path": "relate/relate-ir/src/ast.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/tests/cip_subqueries.rs",
+       "score": 0.94
+      },
+      {
+       "path": "relate/relate-ir/src/walk_query.rs",
+       "score": 0.9
+      },
+      {
+       "path": "relate/relate-front/src/lower/mod.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate/src/plan_node/mod.rs",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate/src/plan_node/clause.rs",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate/src/statement_notifications/shape_tests.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate/src/statement_notifications/shape.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-ir/src/walk.rs",
+       "score": 0.49
+      },
+      {
+       "path": "relate/relate-ir/src/ast/expr.rs",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 1370,
+     "title": "Quantified path is planned from its unbound end and walks every node",
+     "url": "https://github.com/relatedb/relate/issues/1370",
+     "createdAt": "2026-12-07T03:38:47Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.64
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.58
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+       "score": 0.44
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+       "score": 0.39
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.39
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+       "score": 0.33
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.33
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/mod.rs",
+       "score": 0.32
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/walk.rs",
+       "score": 0.29
+      }
+     ]
+    },
+    {
+     "issue": 1369,
+     "title": "relate push fails when the graph type declares relationship ends",
+     "url": "https://github.com/relatedb/relate/issues/1369",
+     "createdAt": "2026-12-07T03:38:45Z",
+     "files": [
+      {
+       "path": "relate/relate-ontology/src/graph_type/relationships.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.8
+      },
+      {
+       "path": "relate/relate/tests/ontology_file_open_tail.rs",
+       "score": 0.71
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.63
+      },
+      {
+       "path": ".changes/1372-ontology-dropped-node-endpoints.md",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate/tests/ontology_apply.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-ontology/src/graph_type/tests/endpoints.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.42
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 0.42
+      }
+     ]
+    },
+    {
+     "issue": 1368,
+     "title": "Markdown codec: an empty-string body property goes to the front matter, and writing its section by hand makes the vault unreadable",
+     "url": "https://github.com/relatedb/relate/issues/1368",
+     "createdAt": "2026-12-07T01:02:48Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/codec/markdown/checkpoint.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/mod.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/memory.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/bundle.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/journal.rs",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/tests.rs",
+       "score": 0.71
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/ids.rs",
+       "score": 0.71
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load.rs",
+       "score": 0.71
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/tests.rs",
+       "score": 0.64
+      },
+      {
+       "path": ".changes/680-vault-key-refusal-remedy.md",
+       "score": 0.64
+      }
+     ]
+    },
+    {
+     "issue": 1343,
+     "title": "MCP read_cypher refuses read-only CALL { } subqueries, so a --read-only server cannot run them",
+     "url": "https://github.com/relatedb/relate/issues/1343",
+     "createdAt": "2026-12-06T17:40:57Z",
+     "files": [
+      {
+       "path": "relate/relate-front/src/validate/scope.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-front/src/lower/mod.rs",
+       "score": 0.98
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.8
+      },
+      {
+       "path": "relate/relate-front/src/validate/mod.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-front/src/ast/collect.rs",
+       "score": 0.53
+      },
+      {
+       "path": "surfaces/relate-mcp/src/server.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-ir/src/ast.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate/src/plan_node/mod.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate/src/plan_node/clause.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-front/src/validate/scope/pattern_usage.rs",
+       "score": 0.5
+      }
+     ]
+    },
+    {
+     "issue": 1341,
+     "title": "SHORTEST 1 with a predicate on each hop walks the paths: 534,470 hop expansions where the unfiltered search reports none",
+     "url": "https://github.com/relatedb/relate/issues/1341",
+     "createdAt": "2026-12-06T17:04:11Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.83
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.7
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.5
+      },
+      {
+       "path": "docs/adr/0186-match-clause-shortest-path-bfs.md",
+       "score": 0.5
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.41
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+       "score": 0.4
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/mod.rs",
+       "score": 0.31
+      }
+     ]
+    },
+    {
+     "issue": 1340,
+     "title": "SHORTEST with a per-hop filter inside an unbounded quantified pattern overflows the stack (the native process aborts; the relate-wasm instance is left unusable)",
+     "url": "https://github.com/relatedb/relate/issues/1340",
+     "createdAt": "2026-12-06T17:04:10Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.9
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/mod.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reject_tests.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/filters.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/reach_cache.rs",
+       "score": 0.49
+      },
+      {
+       "path": "docs/adr/0186-match-clause-shortest-path-bfs.md",
+       "score": 0.43
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/mod.rs",
+       "score": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
