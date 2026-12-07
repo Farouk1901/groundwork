@@ -1,27 +1,27 @@
 {
- "scoredAt": "2026-12-06T14:23:33.998Z",
+ "scoredAt": "2026-12-07T16:57:15.543Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 10,
+ "dailySeals": 11,
  "totals": {
-  "forecasts": 695,
-  "fixed": 21,
-  "hit5": 42.9,
-  "hit10": 57.1,
-  "baselineHit5": 38.1
+  "forecasts": 704,
+  "fixed": 23,
+  "hit5": 47.8,
+  "hit10": 60.9,
+  "baselineHit5": 34.8
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 270,
-   "fixed": 1,
+   "forecasts": 272,
+   "fixed": 2,
    "hit5": 100,
    "hit10": 100,
-   "baselineHit5": 100
+   "baselineHit5": 50
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 391,
+   "forecasts": 392,
    "fixed": 7,
    "hit5": 57.1,
    "hit10": 85.7,
@@ -29,14 +29,64 @@
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 34,
-   "fixed": 13,
-   "hit5": 30.8,
-   "hit10": 38.5,
-   "baselineHit5": 53.8
+   "forecasts": 40,
+   "fixed": 14,
+   "hit5": 35.7,
+   "hit10": 42.9,
+   "baselineHit5": 50
   }
  ],
  "cases": [
+  {
+   "repo": "relatedb/relate",
+   "issue": 1334,
+   "title": "`db.ontology.apply()` fails with a generated-syntax error when a relationship endpoint is a node with no properties",
+   "url": "https://github.com/relatedb/relate/issues/1334",
+   "pr": 1372,
+   "mergedAt": "2026-12-07T11:25:35Z",
+   "sealedAt": "2026-12-06T14:24:43.145Z",
+   "truth": [
+    ".changes/1372-ontology-dropped-node-endpoints.md",
+    "docs/reference/cypher-syntax.md",
+    "relate/relate-ontology/src/graph_type.rs",
+    "relate/relate-ontology/src/graph_type/relationships.rs",
+    "relate/relate-ontology/src/graph_type/tests/endpoints.rs",
+    "relate/relate/tests/ontology_apply.rs"
+   ],
+   "top5": [
+    "docs/reference/cypher-syntax.md",
+    "relate/relate/tests/integration/main.rs",
+    "relate/relate/tests/ontology_file_open_tail.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-ontology/src/graph_type/tests.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "honojs/hono",
+   "issue": 5692,
+   "title": "`JSONParsed` cycle terminator returns loose input `JSONValue`, breaking assignability to strict recursive JSON types (since 4.13.19)",
+   "url": "https://github.com/honojs/hono/issues/5692",
+   "pr": 5705,
+   "mergedAt": "2026-12-07T10:31:37Z",
+   "sealedAt": "2026-12-01T23:52:08.784Z",
+   "truth": [
+    "src/utils/types.test.ts",
+    "src/utils/types.ts"
+   ],
+   "top5": [
+    "src/utils/types.ts",
+    "src/utils/types.test.ts",
+    "src/context.ts",
+    "src/types.test.ts",
+    "build/fixtures/json-parsed-exact/tsconfig.json"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
   {
    "repo": "relatedb/relate",
    "issue": 1102,
