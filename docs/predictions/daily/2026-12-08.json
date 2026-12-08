@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-08",
+ "sealedAt": "2026-12-08T16:42:02.509Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-08) for newly opened, unfixed issues created after 2026-12-07T16:58:58.587Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-08T16:41:12.998Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5707,
+     "title": "Hono v4 support: security fixes until April 2027",
+     "url": "https://github.com/honojs/hono/issues/5707",
+     "createdAt": "2026-12-08T00:46:25Z",
+     "files": [
+      {
+       "path": ".github/workflows/ci.yml",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/dom/jsx-dev-runtime.ts",
+       "score": 0.83
+      },
+      {
+       "path": "docs/MIGRATION.md",
+       "score": 0.79
+      },
+      {
+       "path": "src/jsx/dom/jsx-runtime.ts",
+       "score": 0.53
+      },
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 0.43
+      },
+      {
+       "path": "vite.config.ts",
+       "score": 0.43
+      },
+      {
+       "path": "tsconfig.build.json",
+       "score": 0.43
+      },
+      {
+       "path": "package.cjs.json",
+       "score": 0.42
+      },
+      {
+       "path": "build/declaration-emit.test.ts",
+       "score": 0.38
+      },
+      {
+       "path": "src/jsx/constants.ts",
+       "score": 0.38
+      }
+     ]
+    },
+    {
+     "issue": 5706,
+     "title": "[Discussion] The future of hooks in hono/jsx: Signals first",
+     "url": "https://github.com/honojs/hono/issues/5706",
+     "createdAt": "2026-12-08T00:43:59Z",
+     "files": [
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/dom/hooks/index.ts",
+       "score": 0.95
+      },
+      {
+       "path": "src/jsx/hooks/index.ts",
+       "score": 0.91
+      },
+      {
+       "path": "src/jsx/dom/hooks/index.test.tsx",
+       "score": 0.87
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.86
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.74
+      },
+      {
+       "path": "deno_dist/jsx/hooks/index.ts",
+       "score": 0.7
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.63
+      },
+      {
+       "path": "src/jsx/constants.ts",
+       "score": 0.62
+      },
+      {
+       "path": "deno_dist/jsx/dom/render.ts",
+       "score": 0.57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-08T16:41:29.498Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12235,
+     "title": "`experimental.preParse` drops files whose suites use `skipIf` / `runIf`, whatever the condition",
+     "url": "https://github.com/vitest-dev/vitest/issues/12235",
+     "createdAt": "2026-12-08T06:33:21Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/types.ts",
+       "score": 0.56
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/suite.ts",
+       "score": 0.56
+      },
+      {
+       "path": "docs/api/test.md",
+       "score": 0.56
+      },
+      {
+       "path": "packages/vitest/src/runtime/runner/utils/chain.ts",
+       "score": 0.55
+      },
+      {
+       "path": "docs/guide/test-tags.md",
+       "score": 0.55
+      },
+      {
+       "path": "test/e2e/test/test-tags.test.ts",
+       "score": 0.5
+      },
+      {
+       "path": "packages/vitest/src/node/state.ts",
+       "score": 0.45
+      },
+      {
+       "path": "packages/vitest/src/node/cli/cac.ts",
+       "score": 0.45
+      },
+      {
+       "path": "test/e2e/test/list.test.ts",
+       "score": 0.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-08T16:41:45.285Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "Makefile"
+   ],
+   "forecasts": [
+    {
+     "issue": 1468,
+     "title": "`db.checkpoint()` is listed by SHOW PROCEDURES but calling it fails with ProcedureNotFound",
+     "url": "https://github.com/relatedb/relate/issues/1468",
+     "createdAt": "2026-12-08T14:18:25Z",
+     "files": [
+      {
+       "path": "surfaces/relate-python/src/lib.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 1
+      },
+      {
+       "path": ".changes/1411-writable-close-noop.md",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-python/python/tests/test_context_manager.py",
+       "score": 0.92
+      },
+      {
+       "path": "relate/relate-executor/src/procedure_registry/signatures.rs",
+       "score": 0.73
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate-executor/src/exec/ddl.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedure_rows/mod.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-executor/src/overlay/catalog.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-executor/src/graph_type/mod.rs",
+       "score": 0.55
+      }
+     ]
+    },
+    {
+     "issue": 1467,
+     "title": "Safe mode allows a whole-store `MATCH (n) DETACH DELETE n` (feature request)",
+     "url": "https://github.com/relatedb/relate/issues/1467",
+     "createdAt": "2026-12-08T14:18:23Z",
+     "files": [
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 1
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.7
+      },
+      {
+       "path": "relate/relate-storage/src/wal.rs",
+       "score": 0.67
+      },
+      {
+       "path": "relate/relate-storage/src/lib.rs",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-storage/src/wal/tests.rs",
+       "score": 0.64
+      },
+      {
+       "path": "relate/relate/src/lib.rs",
+       "score": 0.64
+      },
+      {
+       "path": "relate/relate-storage/src/codec/mod.rs",
+       "score": 0.63
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.6
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.4
+      },
+      {
+       "path": "surfaces/relate-python/src/lib.rs",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 1466,
+     "title": "Markdown store: a CREATE that duplicates a label's key is accepted, then every checkpoint fails",
+     "url": "https://github.com/relatedb/relate/issues/1466",
+     "createdAt": "2026-12-08T14:18:22Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/ids.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/checkpoint.rs",
+       "score": 0.95
+      },
+      {
+       "path": "surfaces/relate-python/src/lib.rs",
+       "score": 0.8
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.8
+      },
+      {
+       "path": ".changes/1411-writable-close-noop.md",
+       "score": 0.8
+      },
+      {
+       "path": "surfaces/relate-python/python/tests/test_context_manager.py",
+       "score": 0.73
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/load/tests.rs",
+       "score": 0.69
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown.rs",
+       "score": 0.64
+      },
+      {
+       "path": "relate/relate-storage/src/codec/markdown/tests.rs",
+       "score": 0.61
+      }
+     ]
+    },
+    {
+     "issue": 1465,
+     "title": "Markdown codec: a vector-indexed property is rendered into the note's frontmatter (ADR-0406 §2/§3)",
+     "url": "https://github.com/relatedb/relate/issues/1465",
+     "createdAt": "2026-12-08T14:18:20Z",
+     "files": [
+      {
+       "path": "relate/relate/src/plan_node/warning.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/plan_node/fixtures.rs",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate/src/plan_node/clause.rs",
+       "score": 0.98
+      },
+      {
+       "path": ".changes/1429-search-driven-scan-no-all-nodes-scan.md",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate/tests/integration/notifications.rs",
+       "score": 0.9
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.79
+      },
+      {
+       "path": "README.md",
+       "score": 0.77
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.75
+      },
+      {
+       "path": "AGENTS.md",
+       "score": 0.75
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.73
+      }
+     ]
+    },
+    {
+     "issue": 1453,
+     "title": "datetime.truncate keeps the input's UTC offset when the truncated time falls across a DST change (fix attached)",
+     "url": "https://github.com/relatedb/relate/issues/1453",
+     "createdAt": "2026-12-08T06:29:47Z",
+     "files": [
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-core/src/lib.rs",
+       "score": 0.8
+      },
+      {
+       "path": "relate/relate-core/src/temporal/parse.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/overlay/mod.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-core/src/temporal/mod.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-error/src/classification.rs",
+       "score": 0.62
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/mcp.rs",
+       "score": 0.58
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/tests.rs",
+       "score": 0.56
+      },
+      {
+       "path": "surfaces/relate-cli/src/extensions/host/run.rs",
+       "score": 0.56
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.56
+      }
+     ]
+    },
+    {
+     "issue": 1449,
+     "title": "EXPLAIN/PROFILE show a POINT INDEX seek as NodeByLabelScan, with eager and estimation-miss notices that don't apply",
+     "url": "https://github.com/relatedb/relate/issues/1449",
+     "createdAt": "2026-12-08T04:54:15Z",
+     "files": [
+      {
+       "path": "relate/relate/src/plan_node/fixtures.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/plan_node/clause.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.91
+      },
+      {
+       "path": "relate/relate/src/plan_node/warning.rs",
+       "score": 0.7
+      },
+      {
+       "path": ".changes/1429-search-driven-scan-no-all-nodes-scan.md",
+       "score": 0.69
+      },
+      {
+       "path": "relate/relate/tests/integration/notifications.rs",
+       "score": 0.63
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate/tests/explain_profile.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-executor/src/exec/catalog_show/indexes.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-executor/src/spatial/mod.rs",
+       "score": 0.48
+      }
+     ]
+    },
+    {
+     "issue": 1397,
+     "title": "Unable To Access Website/Run Install",
+     "url": "https://github.com/relatedb/relate/issues/1397",
+     "createdAt": "2026-12-07T19:14:24Z",
+     "files": [
+      {
+       "path": "README.md",
+       "score": 1
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.98
+      },
+      {
+       "path": "distribution/install.sh",
+       "score": 0.76
+      },
+      {
+       "path": "docs/PUBLISHING.md",
+       "score": 0.54
+      },
+      {
+       "path": "docs/adr/0571-installer-resolves-via-releases-json.md",
+       "score": 0.43
+      },
+      {
+       "path": "docs/adr/0068-cli-install-script-via-github-pages.md",
+       "score": 0.43
+      },
+      {
+       "path": "scripts/tests/test_install_sh.sh",
+       "score": 0.42
+      },
+      {
+       "path": "scripts/tests/lib/install_sh_harness.sh",
+       "score": 0.42
+      },
+      {
+       "path": "docs/api/cli/examples/upgrade.md",
+       "score": 0.33
+      },
+      {
+       "path": "docs/adr/0550-preview-host-fallback-release-discovery.md",
+       "score": 0.33
+      }
+     ]
+    },
+    {
+     "issue": 1388,
+     "title": "Automatic release of public docker images of relatedb",
+     "url": "https://github.com/relatedb/relate/issues/1388",
+     "createdAt": "2026-12-07T17:01:15Z",
+     "files": [
+      {
+       "path": ".github/workflows/release.yml",
+       "score": 1
+      },
+      {
+       "path": "README.md",
+       "score": 0.86
+      },
+      {
+       "path": "surfaces/relate-python/README.md",
+       "score": 0.6
+      },
+      {
+       "path": "clients/javascript/README.md",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate/README.md",
+       "score": 0.59
+      },
+      {
+       "path": "clients/java/pom.xml",
+       "score": 0.59
+      },
+      {
+       "path": "SECURITY.md",
+       "score": 0.59
+      },
+      {
+       "path": "LABS_DISCLAIMER.txt",
+       "score": 0.59
+      },
+      {
+       "path": "Cargo.toml",
+       "score": 0.55
+      },
+      {
+       "path": "RELEASING.md",
+       "score": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
