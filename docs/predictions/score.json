@@ -1,19 +1,19 @@
 {
- "scoredAt": "2026-12-07T16:57:15.543Z",
+ "scoredAt": "2026-12-08T16:40:37.402Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 11,
+ "dailySeals": 12,
  "totals": {
-  "forecasts": 704,
-  "fixed": 23,
-  "hit5": 47.8,
-  "hit10": 60.9,
-  "baselineHit5": 34.8
+  "forecasts": 714,
+  "fixed": 37,
+  "hit5": 43.2,
+  "hit10": 54.1,
+  "baselineHit5": 29.7
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 272,
+   "forecasts": 273,
    "fixed": 2,
    "hit5": 100,
    "hit10": 100,
@@ -21,22 +21,428 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 392,
-   "fixed": 7,
-   "hit5": 57.1,
-   "hit10": 85.7,
+   "forecasts": 393,
+   "fixed": 9,
+   "hit5": 66.7,
+   "hit10": 88.9,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 40,
-   "fixed": 14,
-   "hit5": 35.7,
-   "hit10": 42.9,
-   "baselineHit5": 50
+   "forecasts": 48,
+   "fixed": 26,
+   "hit5": 30.8,
+   "hit10": 38.5,
+   "baselineHit5": 38.5
   }
  ],
  "cases": [
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11748,
+   "title": "fsModuleCache: packages with different lockfiles keep clearing each other's cache",
+   "url": "https://github.com/vitest-dev/vitest/issues/11748",
+   "pr": 12186,
+   "mergedAt": "2026-12-08T15:01:32Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "docs/config/fsmodulecache.md",
+    "docs/config/fsmodulecachepath.md",
+    "packages/vitest/src/node/cache/fsModuleCache.ts",
+    "packages/vitest/src/node/cache/index.ts",
+    "test/e2e/test/fs-module-cache-invalidation.test.ts",
+    "test/e2e/test/fs-module-cache-manifest.test.ts",
+    "test/e2e/test/fs-module-cache-resiliency.test.ts",
+    "test/e2e/test/module-source-map.test.ts",
+    "test/test-utils/index.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/node/cache/fsModuleCache.ts",
+    "test/e2e/test/caching.test.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "docs/config/fsmodulecache.md"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11789,
+   "title": "fsModuleCache reuses a module whose relative dynamic import did not resolve",
+   "url": "https://github.com/vitest-dev/vitest/issues/11789",
+   "pr": 11862,
+   "mergedAt": "2026-12-08T14:47:43Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/node/environments/transformService.ts",
+    "test/e2e/test/fs-module-cache-invalidation.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/node/cache/fsModuleCache.ts",
+    "packages/vitest/src/node/environments/transformService.ts",
+    "test/e2e/test/caching.test.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "packages/vitest/src/node/vite.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1343,
+   "title": "MCP read_cypher refuses read-only CALL { } subqueries, so a --read-only server cannot run them",
+   "url": "https://github.com/relatedb/relate/issues/1343",
+   "pr": 1434,
+   "mergedAt": "2026-12-08T04:03:08Z",
+   "sealedAt": "2026-12-07T16:58:58.587Z",
+   "truth": [
+    ".changes/1434-call-subquery-query-type.md",
+    "docs/adr/0402-zero-effect-write-notes.md",
+    "docs/adr/0503-template-keyed-plan-cache.md",
+    "docs/adr/0742-bolt-read-access-mode.md",
+    "docs/adr/0820-call-subquery-classified-by-body.md",
+    "docs/api/bolt/spec.md",
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-planner/src/access.rs",
+    "relate/relate-planner/src/clause_kind.rs",
+    "relate/relate-planner/src/namespaces.rs",
+    "relate/relate-planner/src/query_type.rs",
+    "relate/relate/src/connection/admission.rs",
+    "relate/relate/src/tests/plan_cache/admission.rs",
+    "relate/relate/tests/integration/builtin_static_argument_template_hits.rs",
+    "relate/relate/tests/integration/write_effect.rs",
+    "surfaces/relate-cli/src/skill/bundle/references/agent-safety.md",
+    "surfaces/relate-cli/tests/e2e_zero_effect_writes.rs",
+    "surfaces/relate-mcp/tests/stdio_tools.rs"
+   ],
+   "top5": [
+    "relate/relate-front/src/validate/scope.rs",
+    "relate/relate-front/src/lower/mod.rs",
+    "docs/api/extensions/spec.md",
+    "relate/relate-front/src/validate/mod.rs",
+    "relate/relate-front/src/ast/collect.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1371,
+   "title": "EXPLAIN reports a read-only CALL () {} subquery as rw",
+   "url": "https://github.com/relatedb/relate/issues/1371",
+   "pr": 1434,
+   "mergedAt": "2026-12-08T04:03:08Z",
+   "sealedAt": "2026-12-07T16:58:58.587Z",
+   "truth": [
+    ".changes/1434-call-subquery-query-type.md",
+    "docs/adr/0402-zero-effect-write-notes.md",
+    "docs/adr/0503-template-keyed-plan-cache.md",
+    "docs/adr/0742-bolt-read-access-mode.md",
+    "docs/adr/0820-call-subquery-classified-by-body.md",
+    "docs/api/bolt/spec.md",
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-planner/src/access.rs",
+    "relate/relate-planner/src/clause_kind.rs",
+    "relate/relate-planner/src/namespaces.rs",
+    "relate/relate-planner/src/query_type.rs",
+    "relate/relate/src/connection/admission.rs",
+    "relate/relate/src/tests/plan_cache/admission.rs",
+    "relate/relate/tests/integration/builtin_static_argument_template_hits.rs",
+    "relate/relate/tests/integration/write_effect.rs",
+    "surfaces/relate-cli/src/skill/bundle/references/agent-safety.md",
+    "surfaces/relate-cli/tests/e2e_zero_effect_writes.rs",
+    "surfaces/relate-mcp/tests/stdio_tools.rs"
+   ],
+   "top5": [
+    "relate/relate-ir/src/ast.rs",
+    "relate/relate/tests/cip_subqueries.rs",
+    "relate/relate-ir/src/walk_query.rs",
+    "relate/relate-front/src/lower/mod.rs",
+    "relate/relate/src/plan_node/mod.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1136,
+   "title": "EXPLAIN reports AllNodesScan for a SEARCH whose plan starts from the index",
+   "url": "https://github.com/relatedb/relate/issues/1136",
+   "pr": 1429,
+   "mergedAt": "2026-12-08T03:14:09Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1429-search-driven-scan-no-all-nodes-scan.md",
+    "relate/relate/src/plan_node/clause.rs",
+    "relate/relate/src/plan_node/fixtures.rs",
+    "relate/relate/src/plan_node/warning.rs",
+    "relate/relate/tests/integration/notifications.rs"
+   ],
+   "top5": [
+    "docs/api/cli/spec.md",
+    "relate/relate/src/plan_node/serialize.rs",
+    "relate/relate-model/src/plan_keys.rs",
+    "relate/relate-model/src/notification_wire/tests.rs",
+    "relate/relate-executor/src/exec/catalog_show/indexes.rs"
+   ],
+   "hit5": false,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 994,
+   "title": "docs: cite RFC 9562 instead of obsoleted RFC 4122, RFC 9110 instead of RFC 7235",
+   "url": "https://github.com/relatedb/relate/issues/994",
+   "pr": 1436,
+   "mergedAt": "2026-12-08T03:13:54Z",
+   "sealedAt": "2026-11-29T14:13:42.236Z",
+   "truth": [
+    "clients/dotnet/src/Relate.Net/Interop/ValueReader.cs",
+    "docs/reference/cypher-syntax.md",
+    "docs/reference/functions.md",
+    "relate/relate-core/src/value/mod.rs",
+    "relate/relate-executor/src/eval/function/entity.rs",
+    "relate/relate-model/src/serde_value/decode.rs",
+    "relate/relate-model/src/serde_value/encode.rs",
+    "relate/relate-model/src/uuid.rs",
+    "surfaces/relate-auth/src/lib.rs",
+    "surfaces/relate-feedback/src/ids.rs"
+   ],
+   "top5": [
+    "README.md",
+    "docs/api/cli/spec.md",
+    "docs/reference/cypher-syntax.md",
+    "relate/relate-front/src/lib.rs",
+    "surfaces/relate-python/python/relate/.agents/skills/relate/SKILL.md"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1289,
+   "title": "Opening a folder that is not a store reports \"ambiguous legacy storage role … explicit offline migration required\"",
+   "url": "https://github.com/relatedb/relate/issues/1289",
+   "pr": 1426,
+   "mergedAt": "2026-12-08T02:58:15Z",
+   "sealedAt": "2026-12-05T14:21:28.384Z",
+   "truth": [
+    ".changes/1426-non-store-directory-open-message.md",
+    "docs/guides/obsidian-vault.md",
+    "relate/relate-storage/src/native_ownership/identity/preflight.rs",
+    "relate/relate-storage/src/native_ownership/tests.rs",
+    "relate/relate-storage/src/native_ownership/tests_preflight.rs"
+   ],
+   "top5": [
+    "relate/relate-storage/src/vfs/tests.rs",
+    "relate/relate-storage/src/vfs/mod.rs",
+    "relate/relate-storage/src/codec/markdown/load/tests.rs",
+    "relate/relate-storage/src/codec/markdown/load/ids.rs",
+    "relate/relate-storage/src/codec/markdown/load.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1339,
+   "title": "A quantified pattern whose right end is already bound is expanded from its unbound left end (cost grows with the label count; 250–1000× slower)",
+   "url": "https://github.com/relatedb/relate/issues/1339",
+   "pr": 1427,
+   "mergedAt": "2026-12-08T02:56:09Z",
+   "sealedAt": "2026-12-06T14:24:43.145Z",
+   "truth": [
+    "relate/relate-planner/src/order/mod.rs",
+    "relate/relate-planner/src/order/reverse.rs",
+    "relate/relate-planner/src/order/tests.rs",
+    "relate/relate/tests/integration/profile_frontier_metrics.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/shortest/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+    "relate/relate-executor/src/exec/gpm/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1227,
+   "title": "A process forked after a store has loaded hangs forever in its first `connect` (load pool senders survive `fork()`)",
+   "url": "https://github.com/relatedb/relate/issues/1227",
+   "pr": 1410,
+   "mergedAt": "2026-12-08T02:33:04Z",
+   "sealedAt": "2026-12-04T05:57:28.474Z",
+   "truth": [
+    ".changes/1410-load-pool-after-fork.md",
+    "relate/relate-core/src/load_pool.rs"
+   ],
+   "top5": [
+    "relate/relate-executor/src/graph/mod.rs",
+    "surfaces/relate-cli/src/extensions/mcp.rs",
+    "docs/api/extensions/spec.md",
+    "surfaces/relate-cli/src/skill/bundle/references/client-extensions.md",
+    "surfaces/relate-cli/src/extensions/host/tests.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1134,
+   "title": "MCP `write_cypher`: `CREATE ... RETURN` returns `columns: [\"k\"]` with `rows: []`",
+   "url": "https://github.com/relatedb/relate/issues/1134",
+   "pr": 1430,
+   "mergedAt": "2026-12-08T02:30:37Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1430-mcp-write-cypher-returns-rows.md",
+    "docs/adr/0819-mcp-write-cypher-returns-return-rows.md",
+    "docs/api/mcp/description.md",
+    "docs/api/mcp/spec.md",
+    "surfaces/relate-mcp/src/tools.rs",
+    "surfaces/relate-mcp/src/tools/tests.rs"
+   ],
+   "top5": [
+    "relate/relate-planner/src/namespaces.rs",
+    "docs/engine-architecture.md",
+    "relate/relate/src/lib.rs",
+    "relate/relate-storage/src/wal.rs",
+    "relate/relate/src/shared.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1331,
+   "title": "Capacity error: say how big the refused write was (`used=258 limit=20000` reads like room to spare)",
+   "url": "https://github.com/relatedb/relate/issues/1331",
+   "pr": 1419,
+   "mergedAt": "2026-12-08T01:57:10Z",
+   "sealedAt": "2026-12-06T14:24:43.145Z",
+   "truth": [
+    ".changes/1419-graph-capacity-refusal-names-request.md",
+    "docs/adr/0042-graph-memory-limit.md",
+    "docs/adr/0817-graph-capacity-refusal-names-request-and-flag.md",
+    "docs/api/bolt/spec.md",
+    "docs/api/rust/spec.md",
+    "docs/reference/bolt-server.md",
+    "relate/relate-core/src/error.rs",
+    "relate/relate-core/src/error/capacity.rs",
+    "relate/relate-core/src/error/tests.rs",
+    "relate/relate-error/src/classification/tests.rs",
+    "relate/relate-executor/src/exec/constraint_validation/tests/behavior.rs",
+    "relate/relate-executor/src/memory/account.rs",
+    "relate/relate/src/shared/capacity.rs",
+    "relate/relate/src/tests/memory.rs",
+    "surfaces/relate-bolt/src/failures_tests.rs",
+    "surfaces/relate-bolt/src/protocol_runtime_error_tests.rs",
+    "surfaces/relate-cli/src/errors.rs",
+    "surfaces/relate-cli/src/extensions/host/tests.rs",
+    "surfaces/relate-cli/src/help/options.rs",
+    "surfaces/relate-cli/tests/fixtures/walkthrough/expected-help-added.txt"
+   ],
+   "top5": [
+    "extensions/relate-fs-to-graph/src/tests.rs",
+    "extensions/relate-fs-to-graph/src/lib.rs",
+    "surfaces/relate-cli/src/extensions/write.rs",
+    "extensions/relate-fs-to-graph/src/main.rs",
+    "extensions/relate-fs-to-graph/package/extension.json"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1133,
+   "title": "TraversalDepthExceeded for a bound above 2000 suggests `--max-traversal-depth`, which cannot admit it",
+   "url": "https://github.com/relatedb/relate/issues/1133",
+   "pr": 1412,
+   "mergedAt": "2026-12-08T01:37:08Z",
+   "sealedAt": "2026-12-03T05:00:24.267Z",
+   "truth": [
+    ".changes/1412-traversal-depth-above-ceiling-message.md",
+    "docs/adr/0466-traversal-depth-admission-limit.md",
+    "relate/relate-core/src/traversal.rs",
+    "relate/relate-front/src/validate/structure/tests.rs",
+    "relate/relate-front/src/validate/structure/traversal.rs"
+   ],
+   "top5": [
+    "relate/relate-front/src/validate/structure/traversal.rs",
+    "relate/relate/src/plan_node/mod.rs",
+    "surfaces/relate-python/src/graph_values.rs",
+    "surfaces/relate-python/src/convert.rs",
+    "surfaces/relate-python/python/relate/row_values.py"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1335,
+   "title": "HTTP Query API: CORS preflight omits `DELETE`, so browsers cannot roll back an explicit transaction",
+   "url": "https://github.com/relatedb/relate/issues/1335",
+   "pr": 1409,
+   "mergedAt": "2026-12-08T01:09:47Z",
+   "sealedAt": "2026-12-06T14:24:43.145Z",
+   "truth": [
+    ".changes/1409-http-cors-delete-preflight.md",
+    "docs/api/http/spec.md",
+    "surfaces/relate-http/src/server.rs",
+    "surfaces/relate-http/src/server_tests.rs"
+   ],
+   "top5": [
+    "surfaces/relate-http/src/reply.rs",
+    "docs/api/http/spec.md",
+    "surfaces/relate-http/src/query_api.rs",
+    "surfaces/relate-load/src/http.rs",
+    "surfaces/relate-http/src/typed_params.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1332,
+   "title": "`relate push` fails on a store whose graph type declares relationship endpoints: \"a SHOW CONSTRAINTS row is missing list column \\\"properties\\\"\"",
+   "url": "https://github.com/relatedb/relate/issues/1332",
+   "pr": 1416,
+   "mergedAt": "2026-12-08T01:01:44Z",
+   "sealedAt": "2026-12-06T14:24:43.145Z",
+   "truth": [
+    ".changes/1416-push-skips-endpoint-constraints.md",
+    "surfaces/relate-load/src/push/keys.rs"
+   ],
+   "top5": [
+    "docs/api/extensions/spec.md",
+    "surfaces/relate-load/src/push/report.rs",
+    "relate/relate/tests/ontology_file_open_tail.rs",
+    "surfaces/relate-load/src/push/execute.rs",
+    "surfaces/relate-load/src/push/statement.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
   {
    "repo": "relatedb/relate",
    "issue": 1334,
