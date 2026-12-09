@@ -1,19 +1,19 @@
 {
- "scoredAt": "2026-12-08T16:40:37.402Z",
+ "scoredAt": "2026-12-09T18:57:21.416Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 12,
+ "dailySeals": 13,
  "totals": {
-  "forecasts": 714,
-  "fixed": 37,
+  "forecasts": 725,
+  "fixed": 44,
   "hit5": 43.2,
-  "hit10": 54.1,
-  "baselineHit5": 29.7
+  "hit10": 54.5,
+  "baselineHit5": 29.5
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 273,
+   "forecasts": 275,
    "fixed": 2,
    "hit5": 100,
    "hit10": 100,
@@ -21,22 +21,208 @@
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 393,
-   "fixed": 9,
+   "forecasts": 394,
+   "fixed": 12,
    "hit5": 66.7,
-   "hit10": 88.9,
+   "hit10": 83.3,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 48,
-   "fixed": 26,
-   "hit5": 30.8,
-   "hit10": 38.5,
-   "baselineHit5": 38.5
+   "forecasts": 56,
+   "fixed": 30,
+   "hit5": 30,
+   "hit10": 40,
+   "baselineHit5": 40
   }
  ],
  "cases": [
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 10028,
+   "title": "in `globalSetup`, wrong module version served in pnpm workspaces",
+   "url": "https://github.com/vitest-dev/vitest/issues/10028",
+   "pr": 12221,
+   "mergedAt": "2026-12-09T09:59:39Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/node/plugins/runnerTransform.ts",
+    "test/e2e/test/global-setup.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+    "packages/vitest/src/node/plugins/workspace.ts",
+    "packages/vitest/src/node/plugins/index.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "packages/vitest/src/node/plugins/vitestResolver.ts"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11712,
+   "title": "Setup file `vi.mock` is not applied in a `threads` project when a `vmThreads` project runs in the same run",
+   "url": "https://github.com/vitest-dev/vitest/issues/11712",
+   "pr": 12231,
+   "mergedAt": "2026-12-09T09:38:53Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/node/pools/rpc.ts",
+    "test/e2e/test/vm-threads.test.ts"
+   ],
+   "top5": [
+    "test/e2e/test/vm-threads.test.ts",
+    "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "packages/vitest/src/node/cache/fsModuleCache.ts",
+    "packages/vitest/src/runtime/external-executor.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1468,
+   "title": "`db.checkpoint()` is listed by SHOW PROCEDURES but calling it fails with ProcedureNotFound",
+   "url": "https://github.com/relatedb/relate/issues/1468",
+   "pr": 1490,
+   "mergedAt": "2026-12-09T00:09:53Z",
+   "sealedAt": "2026-12-08T16:42:02.509Z",
+   "truth": [
+    ".changes/1490-db-checkpoint-procedure.md",
+    "docs/adr/0557-drop-server-only-procedures.md",
+    "docs/adr/0839-db-checkpoint-is-an-executable-standalone-call.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-core/src/ce_messages.rs",
+    "relate/relate-executor/src/exec/procedure_rows/mod.rs",
+    "relate/relate-executor/src/lib.rs",
+    "relate/relate-executor/src/procedure_registry.rs",
+    "relate/relate-executor/src/procedure_registry/signatures.rs",
+    "relate/relate/src/checkpoint.rs",
+    "relate/relate/src/connection/dispatch.rs",
+    "relate/relate/src/gate.rs",
+    "relate/relate/src/lib.rs",
+    "relate/relate/tests/integration/db_checkpoint_procedure.rs",
+    "relate/relate/tests/integration/main.rs",
+    "surfaces/relate-cli/src/skill/bundle/references/operations.md"
+   ],
+   "top5": [
+    "surfaces/relate-python/src/lib.rs",
+    "docs/api/python/spec.md",
+    ".changes/1411-writable-close-noop.md",
+    "surfaces/relate-python/python/tests/test_context_manager.py",
+    "relate/relate-executor/src/procedure_registry/signatures.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1466,
+   "title": "Markdown store: a CREATE that duplicates a label's key is accepted, then every checkpoint fails",
+   "url": "https://github.com/relatedb/relate/issues/1466",
+   "pr": 1504,
+   "mergedAt": "2026-12-08T23:51:11Z",
+   "sealedAt": "2026-12-08T16:42:02.509Z",
+   "truth": [
+    ".changes/1504-markdown-key-implicit-uniqueness.md",
+    "docs/adr/0841-markdown-key-implicit-uniqueness.md",
+    "relate/relate-executor/src/exec/implicit_keys.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/lib.rs",
+    "relate/relate-storage/src/codec/markdown.rs",
+    "relate/relate-storage/src/lib.rs",
+    "relate/relate/src/committed.rs",
+    "relate/relate/src/follow.rs",
+    "relate/relate/src/open.rs",
+    "relate/relate/tests/integration/markdown_vault_e2e.rs"
+   ],
+   "top5": [
+    "relate/relate-storage/src/codec/markdown/load/ids.rs",
+    "relate/relate-storage/src/codec/markdown/load.rs",
+    "relate/relate-storage/src/codec/markdown/checkpoint.rs",
+    "surfaces/relate-python/src/lib.rs",
+    "docs/api/python/spec.md"
+   ],
+   "hit5": false,
+   "hit10": true,
+   "baselineHit5": true
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1453,
+   "title": "datetime.truncate keeps the input's UTC offset when the truncated time falls across a DST change (fix attached)",
+   "url": "https://github.com/relatedb/relate/issues/1453",
+   "pr": 1488,
+   "mergedAt": "2026-12-08T22:44:19Z",
+   "sealedAt": "2026-12-08T16:42:02.509Z",
+   "truth": [
+    ".changes/1488-datetime-truncate-dst-offset.md",
+    "relate/relate-core/src/temporal/truncate.rs"
+   ],
+   "top5": [
+    "docs/api/rust/spec.md",
+    "relate/relate-core/src/lib.rs",
+    "relate/relate-core/src/temporal/parse.rs",
+    "relate/relate-executor/src/overlay/mod.rs",
+    "relate/relate-core/src/temporal/mod.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1465,
+   "title": "Markdown codec: a vector-indexed property is rendered into the note's frontmatter (ADR-0406 §2/§3)",
+   "url": "https://github.com/relatedb/relate/issues/1465",
+   "pr": 1476,
+   "mergedAt": "2026-12-08T20:56:57Z",
+   "sealedAt": "2026-12-08T16:42:02.509Z",
+   "truth": [
+    ".changes/1476-markdown-vector-sidecar.md",
+    "relate/relate-storage/src/codec/markdown/checkpoint.rs",
+    "relate/relate/tests/integration/markdown_vault_e2e.rs"
+   ],
+   "top5": [
+    "relate/relate/src/plan_node/warning.rs",
+    "relate/relate/src/plan_node/fixtures.rs",
+    "relate/relate/src/plan_node/clause.rs",
+    ".changes/1429-search-driven-scan-no-all-nodes-scan.md",
+    "relate/relate/tests/integration/notifications.rs"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12209,
+   "title": "A dynamic import callback was not specified (ERR_VM_DYNAMIC_IMPORT_CALLBACK_MISSING)",
+   "url": "https://github.com/vitest-dev/vitest/issues/12209",
+   "pr": 12240,
+   "mergedAt": "2026-12-08T17:54:25Z",
+   "sealedAt": "2026-12-04T05:57:28.474Z",
+   "truth": [
+    "packages/vitest/src/runtime/external-executor.ts",
+    "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+    "test/e2e/test/vm-threads.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/runtime/moduleRunner/cachedResolver.ts",
+    "packages/vitest/src/node/plugins/runnerTransform.ts",
+    "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+    "packages/vitest/src/node/environments/fetchModule.ts",
+    "test/config/test/external.test.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
   {
    "repo": "vitest-dev/vitest",
    "issue": 11748,
