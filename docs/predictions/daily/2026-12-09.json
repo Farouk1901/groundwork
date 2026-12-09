@@ -1,0 +1,641 @@
+{
+ "date": "2026-12-09",
+ "sealedAt": "2026-12-09T18:58:46.106Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-09) for newly opened, unfixed issues created after 2026-12-08T16:42:02.509Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-09T18:57:54.707Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/request.ts",
+    "src/jsx/dom/render.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5714,
+     "title": "Middleware variables such as `requestId` are untyped in `c.get()` under `moduleResolution: nodenext` (since 5.0.0)",
+     "url": "https://github.com/honojs/hono/issues/5714",
+     "createdAt": "2026-12-09T07:02:24Z",
+     "files": [
+      {
+       "path": "vite.config.ts",
+       "score": 1
+      },
+      {
+       "path": "build/dts-plugins.ts",
+       "score": 0.98
+      },
+      {
+       "path": "src/helper/accepts/accepts.ts",
+       "score": 0.62
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/vercel/vite.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/service-worker/vite.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/netlify/vite.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/lambda-edge/vite.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/deno/vite.config.ts",
+       "score": 0.49
+      },
+      {
+       "path": "adapters/cloudflare-workers/vite.config.ts",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 5713,
+     "title": "jsx/signal: a way to touch the DOM from a component without hooks",
+     "url": "https://github.com/honojs/hono/issues/5713",
+     "createdAt": "2026-12-09T05:26:07Z",
+     "files": [
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.58
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.39
+      },
+      {
+       "path": "src/jsx/hooks/index.ts",
+       "score": 0.39
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.37
+      },
+      {
+       "path": "src/jsx/dom/components.test.tsx",
+       "score": 0.34
+      },
+      {
+       "path": "src/jsx/dom/index.ts",
+       "score": 0.31
+      },
+      {
+       "path": "src/jsx/constants.ts",
+       "score": 0.29
+      },
+      {
+       "path": "src/jsx/dom/hooks/index.ts",
+       "score": 0.28
+      },
+      {
+       "path": "src/jsx/index.test.tsx",
+       "score": 0.26
+      }
+     ]
+    },
+    {
+     "issue": 5712,
+     "title": "`bodyLimit()` makes `@hono/node-server` build a full `Request` on every request, including GET",
+     "url": "https://github.com/honojs/hono/issues/5712",
+     "createdAt": "2026-12-08T20:35:49Z",
+     "files": [
+      {
+       "path": "src/middleware/body-limit/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/body-limit/index.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "src/middleware/pretty-json/index.ts",
+       "score": 0.76
+      },
+      {
+       "path": "src/middleware/etag/index.ts",
+       "score": 0.75
+      },
+      {
+       "path": "src/context.ts",
+       "score": 0.7
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.69
+      },
+      {
+       "path": "src/middleware/pretty-json/index.test.ts",
+       "score": 0.69
+      },
+      {
+       "path": "src/middleware/etag/index.test.ts",
+       "score": 0.66
+      },
+      {
+       "path": "src/request.ts",
+       "score": 0.65
+      },
+      {
+       "path": "deno_dist/middleware/body-limit/index.ts",
+       "score": 0.41
+      }
+     ]
+    },
+    {
+     "issue": 5711,
+     "title": "docs(MIGRATION): `c.req.json()` statement is wrong, and three v5 changes are missing",
+     "url": "https://github.com/honojs/hono/issues/5711",
+     "createdAt": "2026-12-08T17:46:40Z",
+     "files": [
+      {
+       "path": "docs/MIGRATION.md",
+       "score": 1
+      },
+      {
+       "path": "src/request.ts",
+       "score": 0.85
+      },
+      {
+       "path": "src/compose.ts",
+       "score": 0.82
+      },
+      {
+       "path": "src/router/trie-router/node.ts",
+       "score": 0.65
+      },
+      {
+       "path": "src/router/trie-router/node.test.ts",
+       "score": 0.6
+      },
+      {
+       "path": "src/hono.test.ts",
+       "score": 0.58
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.58
+      },
+      {
+       "path": "src/middleware/combine/index.test.ts",
+       "score": 0.56
+      },
+      {
+       "path": "src/types.ts",
+       "score": 0.52
+      },
+      {
+       "path": "src/helper/factory/index.ts",
+       "score": 0.5
+      }
+     ]
+    },
+    {
+     "issue": 5710,
+     "title": "An error thrown inside `onError` rejects `app.fetch()`, while one thrown in `notFound` becomes a 500",
+     "url": "https://github.com/honojs/hono/issues/5710",
+     "createdAt": "2026-12-08T17:16:39Z",
+     "files": [
+      {
+       "path": "src/hono-base.ts",
+       "score": 1
+      },
+      {
+       "path": "src/hono.test.ts",
+       "score": 0.63
+      },
+      {
+       "path": "src/client/utils.test.ts",
+       "score": 0.34
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.28
+      },
+      {
+       "path": "src/client/utils.ts",
+       "score": 0.26
+      },
+      {
+       "path": "src/jsx/index.test.tsx",
+       "score": 0.25
+      },
+      {
+       "path": "src/helper/factory/index.ts",
+       "score": 0.24
+      },
+      {
+       "path": "src/client/client.test.ts",
+       "score": 0.24
+      },
+      {
+       "path": "deno_dist/hono-base.ts",
+       "score": 0.22
+      },
+      {
+       "path": "src/compose.ts",
+       "score": 0.21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-09T18:58:13.332Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12246,
+     "title": "Support merging coverage from JSON reports instead of blobs",
+     "url": "https://github.com/vitest-dev/vitest/issues/12246",
+     "createdAt": "2026-12-09T09:59:37Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/project.ts",
+       "score": 0.96
+      },
+      {
+       "path": "packages/vitest/src/node/test-specification.ts",
+       "score": 0.92
+      },
+      {
+       "path": "test/e2e/test/reporters/merge-reports.test.ts",
+       "score": 0.85
+      },
+      {
+       "path": "pnpm-workspace.yaml",
+       "score": 0.73
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.71
+      },
+      {
+       "path": ".github/workflows/ci.yml",
+       "score": 0.7
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.69
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/blob.ts",
+       "score": 0.67
+      },
+      {
+       "path": "docs/guide/reporters.md",
+       "score": 0.66
+      }
+     ]
+    },
+    {
+     "issue": 12241,
+     "title": "`importOriginal()` in a `vi.mock` factory returns partial exports when modules of a cycle are imported in parallel (5.1.x; 4.1.12 was green)",
+     "url": "https://github.com/vitest-dev/vitest/issues/12241",
+     "createdAt": "2026-12-08T20:30:57Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleMocker.ts",
+       "score": 1
+      },
+      {
+       "path": "test/e2e/test/mocking.test.ts",
+       "score": 0.65
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/startVitestModuleRunner.ts",
+       "score": 0.53
+      },
+      {
+       "path": "test/ui/fixtures/trace/helper.ts",
+       "score": 0.26
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/bareModuleMocker.ts",
+       "score": 0.19
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleEvaluator.ts",
+       "score": 0.18
+      },
+      {
+       "path": "packages/vitest/src/runtime/utils.ts",
+       "score": 0.16
+      },
+      {
+       "path": "test/coverage-test/vitest.config.ts",
+       "score": 0.15
+      },
+      {
+       "path": "test/coverage-test/test/mock-importActual.test.ts",
+       "score": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-09T18:58:30.062Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "relate/relate/tests/integration/main.rs",
+    "relate/relate-executor/src/eval/mod.rs"
+   ],
+   "forecasts": [
+    {
+     "issue": 1581,
+     "title": "CLI --param: an integer below -9223372036854775808 silently becomes a FLOAT, while one above 9223372036854775807 is refused",
+     "url": "https://github.com/relatedb/relate/issues/1581",
+     "createdAt": "2026-12-09T18:44:45Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/eval/expr.rs",
+       "score": 1
+      },
+      {
+       "path": "README.md",
+       "score": 0.9
+      },
+      {
+       "path": "docs/guides/storage-engine.md",
+       "score": 0.88
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.87
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/mod.rs",
+       "score": 0.82
+      },
+      {
+       "path": "surfaces/relate-ffi/src/params.rs",
+       "score": 0.8
+      },
+      {
+       "path": "surfaces/relate-ffi/src/params/decode.rs",
+       "score": 0.8
+      },
+      {
+       "path": "docs/reference/functions.md",
+       "score": 0.73
+      },
+      {
+       "path": "relate/relate-executor/src/eval/mod.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/graph/declared/seek.rs",
+       "score": 0.51
+      }
+     ]
+    },
+    {
+     "issue": 1580,
+     "title": "PROFILE of a count() over an index seek reports the seek's rows as 1 (since 1.6.0), with an EstimationMiss notice that doesn't apply",
+     "url": "https://github.com/relatedb/relate/issues/1580",
+     "createdAt": "2026-12-09T18:44:43Z",
+     "files": [
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.96
+      },
+      {
+       "path": "relate/relate-executor/src/exec/match_arm.rs",
+       "score": 0.93
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.8
+      },
+      {
+       "path": "relate/relate-executor/src/graph/declared/seek.rs",
+       "score": 0.79
+      },
+      {
+       "path": "relate/relate-executor/src/graph/declared/order.rs",
+       "score": 0.78
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.78
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index_postings.rs",
+       "score": 0.76
+      },
+      {
+       "path": "relate/relate-executor/src/graph/declared/mod.rs",
+       "score": 0.76
+      },
+      {
+       "path": "relate/relate/tests/common/plan.rs",
+       "score": 0.74
+      }
+     ]
+    },
+    {
+     "issue": 1567,
+     "title": "A writable open that commits nothing still migrates a 1.5.0 store to snapshot v9, so 1.5.0 can no longer open it",
+     "url": "https://github.com/relatedb/relate/issues/1567",
+     "createdAt": "2026-12-09T18:07:51Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/open.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.72
+      },
+      {
+       "path": "relate/relate-storage/src/vfs/bundle/tests/wal.rs",
+       "score": 0.68
+      },
+      {
+       "path": "relate/relate-storage/src/lib.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate/src/open.rs",
+       "score": 0.54
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.51
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate/src/checkpoint.rs",
+       "score": 0.48
+      },
+      {
+       "path": "relate/relate-executor/src/lib.rs",
+       "score": 0.48
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.48
+      }
+     ]
+    },
+    {
+     "issue": 1566,
+     "title": "Spec gate: new failing scenarios landed on main",
+     "url": "https://github.com/relatedb/relate/issues/1566",
+     "createdAt": "2026-12-09T17:31:19Z",
+     "files": [
+      {
+       "path": "docs/tck/compliance.md",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness.yml",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness-baseline.yml",
+       "score": 0.67
+      },
+      {
+       "path": "relate/relate-planner/src/validate/subquery_scope_tests.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-planner/src/validate/subquery.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-planner/src/validate/chain.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-planner/src/names_tests.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-planner/src/names.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-ir/src/ast/call.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-ir/src/ast.rs",
+       "score": 0.46
+      }
+     ]
+    },
+    {
+     "issue": 1500,
+     "title": "Neo4j's MCP server get_neo4j_schema fails over Bolt: apoc.meta.schema not found",
+     "url": "https://github.com/relatedb/relate/issues/1500",
+     "createdAt": "2026-12-08T22:48:49Z",
+     "files": [
+      {
+       "path": "surfaces/relate-python/README.md",
+       "score": 1
+      },
+      {
+       "path": "clients/javascript/README.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/README.md",
+       "score": 0.98
+      },
+      {
+       "path": "clients/java/pom.xml",
+       "score": 0.98
+      },
+      {
+       "path": "SECURITY.md",
+       "score": 0.98
+      },
+      {
+       "path": "README.md",
+       "score": 0.98
+      },
+      {
+       "path": "LABS_DISCLAIMER.txt",
+       "score": 0.98
+      },
+      {
+       "path": "surfaces/relate-load/src/http.rs",
+       "score": 0.86
+      },
+      {
+       "path": "relate/relate-executor/src/eval/function/entity.rs",
+       "score": 0.74
+      },
+      {
+       "path": "docs/api/bolt/spec.md",
+       "score": 0.72
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
