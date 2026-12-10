@@ -1,42 +1,194 @@
 {
- "scoredAt": "2026-12-09T18:57:21.416Z",
+ "scoredAt": "2026-12-10T20:51:44.818Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 13,
+ "dailySeals": 14,
  "totals": {
-  "forecasts": 725,
-  "fixed": 44,
-  "hit5": 43.2,
-  "hit10": 54.5,
-  "baselineHit5": 29.5
+  "forecasts": 737,
+  "fixed": 49,
+  "hit5": 46.9,
+  "hit10": 57.1,
+  "baselineHit5": 28.6
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 275,
-   "fixed": 2,
+   "forecasts": 280,
+   "fixed": 3,
    "hit5": 100,
    "hit10": 100,
-   "baselineHit5": 50
+   "baselineHit5": 33.3
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 394,
-   "fixed": 12,
+   "forecasts": 396,
+   "fixed": 15,
    "hit5": 66.7,
-   "hit10": 83.3,
+   "hit10": 80,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 56,
-   "fixed": 30,
-   "hit5": 30,
-   "hit10": 40,
-   "baselineHit5": 40
+   "forecasts": 61,
+   "fixed": 31,
+   "hit5": 32.3,
+   "hit10": 41.9,
+   "baselineHit5": 41.9
   }
  ],
  "cases": [
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11571,
+   "title": "Worker process is never terminated when the stop handshake times out (PoolRunner.stop)",
+   "url": "https://github.com/vitest-dev/vitest/issues/11571",
+   "pr": 12249,
+   "mergedAt": "2026-12-10T14:16:49Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/vitest/src/node/pools/poolRunner.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/node/pools/pool.ts",
+    "packages/vitest/src/node/pools/workers/forksWorker.ts",
+    "packages/vitest/src/node/pools/poolRunner.ts",
+    "packages/vitest/src/node/pools/watchdog.ts",
+    "test/e2e/test/pool-worker-exit.test.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12150,
+   "title": "With `isolate: false`, bail/cancel still imports every remaining test file in the worker",
+   "url": "https://github.com/vitest-dev/vitest/issues/12150",
+   "pr": 12251,
+   "mergedAt": "2026-12-10T14:16:34Z",
+   "sealedAt": "2026-12-01T23:52:08.784Z",
+   "truth": [
+    "packages/vitest/src/node/pool.ts",
+    "packages/vitest/src/runtime/runBaseTests.ts",
+    "test/e2e/test/config/bail.test.ts"
+   ],
+   "top5": [
+    "packages/vitest/src/runtime/utils.ts",
+    "test/unit/test/utils.spec.ts",
+    "test/unit/test/reset-modules-imports.test.ts",
+    "test/unit/test/fixtures/reset-modules-cycle/y.ts",
+    "test/unit/test/fixtures/reset-modules-cycle/x.ts"
+   ],
+   "hit5": false,
+   "hit10": false,
+   "baselineHit5": false
+  },
+  {
+   "repo": "honojs/hono",
+   "issue": 5714,
+   "title": "Middleware variables such as `requestId` are untyped in `c.get()` under `moduleResolution: nodenext` (since 5.0.0)",
+   "url": "https://github.com/honojs/hono/issues/5714",
+   "pr": 5734,
+   "mergedAt": "2026-12-10T04:59:00Z",
+   "sealedAt": "2026-12-09T18:58:46.106Z",
+   "truth": [
+    "build/declaration-emit.test.ts",
+    "build/dts-plugins.ts",
+    "build/fixtures/module-augmentation/index.ts",
+    "build/fixtures/module-augmentation/tsconfig.json",
+    "vite.config.ts"
+   ],
+   "top5": [
+    "vite.config.ts",
+    "build/dts-plugins.ts",
+    "src/helper/accepts/accepts.ts",
+    "src/jsx/base.ts",
+    "adapters/vercel/vite.config.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 11865,
+   "title": "browser.trace: 'on-first-retry' records a Playwright trace for every attempt, not just retries",
+   "url": "https://github.com/vitest-dev/vitest/issues/11865",
+   "pr": 12250,
+   "mergedAt": "2026-12-10T01:52:55Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "packages/browser/src/client/tester/runner.ts",
+    "test/browser/specs/playwright-trace-mark.test.ts",
+    "test/browser/specs/playwright-trace.test.ts",
+    "test/browser/specs/utils.ts"
+   ],
+   "top5": [
+    "packages/browser/src/client/tester/runner.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    "docs/guide/cli-generated.md",
+    "packages/vitest/src/node/reporters/base.ts",
+    "packages/vitest/src/node/config/resolveConfig.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "relatedb/relate",
+   "issue": 1567,
+   "title": "A writable open that commits nothing still migrates a 1.5.0 store to snapshot v9, so 1.5.0 can no longer open it",
+   "url": "https://github.com/relatedb/relate/issues/1567",
+   "pr": 1592,
+   "mergedAt": "2026-12-09T22:50:59Z",
+   "sealedAt": "2026-12-09T18:58:46.106Z",
+   "truth": [
+    ".changes/1592-legacy-store-migrates-at-first-publishing-checkpoint.md",
+    "docs/adr/0127-store-version-compatibility.md",
+    "docs/adr/0646-checkpoint-nothing-to-publish-writes-nothing.md",
+    "docs/adr/0818-promoted-vector-parquet-columns.md",
+    "docs/adr/0854-legacy-store-migrates-at-first-publishing-checkpoint.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-storage/src/codec/json/tests/roundtrip.rs",
+    "relate/relate-storage/src/open.rs",
+    "relate/relate-storage/src/tests/migrate.rs",
+    "relate/relate-storage/src/tests/wide.rs",
+    "relate/relate-storage/src/version.rs",
+    "relate/relate-storage/src/wal.rs",
+    "relate/relate-storage/src/wal/rotation.rs",
+    "relate/relate-storage/src/wal/tests.rs",
+    "relate/relate-storage/src/wal/tests/older_magic.rs",
+    "relate/relate-storage/src/wal/tests/ontology_magic.rs",
+    "relate/relate/tests/golden_stores.rs",
+    "relate/relate/tests/integration/legacy_store_untouched.rs",
+    "relate/relate/tests/integration/main.rs",
+    "surfaces/relate-cli/tests/integration/e2e_read_only_legacy_store.rs",
+    "surfaces/relate-cli/tests/integration/main.rs",
+    "surfaces/relate-ffi/src/tests/tabular.rs",
+    "testdata/stores/README.md",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/.relate.lock",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/.relate.writer",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/.relate/schema/schema.cypher",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/manifest.json",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/nodes/0-262144-534bbbccaa6730ae9a8d1607057d0c55.parquet",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/relationships/0-262144-9f0545a146b961bbcbab448880acf485.parquet",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/wal/.relate.lock",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/wal/.relate.writer",
+    "testdata/stores/v1.5.0-checkpoint-only/directory/wal/00000002.log",
+    "testdata/stores/v1.5.0-checkpoint-only/store.rl",
+    "testing/relate-test-support/src/lib.rs"
+   ],
+   "top5": [
+    "relate/relate-storage/src/open.rs",
+    "docs/api/rust/spec.md",
+    "relate/relate-storage/src/vfs/bundle/tests/wal.rs",
+    "relate/relate-storage/src/lib.rs",
+    "relate/relate/src/open.rs"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
   {
    "repo": "vitest-dev/vitest",
    "issue": 10028,
