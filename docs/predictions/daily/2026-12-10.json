@@ -1,0 +1,1117 @@
+{
+ "date": "2026-12-10",
+ "sealedAt": "2026-12-10T20:53:04.021Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-10) for newly opened, unfixed issues created after 2026-12-09T18:58:46.106Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-10T20:52:15.625Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/jsx/dom/render.ts",
+    "src/request.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5744,
+     "title": "`c.get()` rejects middleware variables such as `requestId` with the JSR package `@hono/hono`",
+     "url": "https://github.com/honojs/hono/issues/5744",
+     "createdAt": "2026-12-10T10:31:19Z",
+     "files": [
+      {
+       "path": "src/middleware/request-id/request-id.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/jwk/jwk.ts",
+       "score": 0.97
+      },
+      {
+       "path": "vite.config.ts",
+       "score": 0.93
+      },
+      {
+       "path": "build/fixtures/module-augmentation/tsconfig.json",
+       "score": 0.9
+      },
+      {
+       "path": "build/fixtures/module-augmentation/index.ts",
+       "score": 0.9
+      },
+      {
+       "path": "build/dts-plugins.ts",
+       "score": 0.9
+      },
+      {
+       "path": "build/declaration-emit.test.ts",
+       "score": 0.82
+      },
+      {
+       "path": "src/context.test.ts",
+       "score": 0.38
+      },
+      {
+       "path": "src/helper/accepts/accepts.ts",
+       "score": 0.38
+      }
+     ]
+    },
+    {
+     "issue": 5743,
+     "title": "`hono/jwk` does not add `jwtPayload` to `ContextVariableMap`, so `c.get('jwtPayload')` is a type error",
+     "url": "https://github.com/honojs/hono/issues/5743",
+     "createdAt": "2026-12-10T10:31:17Z",
+     "files": [
+      {
+       "path": "vite.config.ts",
+       "score": 1
+      },
+      {
+       "path": "build/dts-plugins.ts",
+       "score": 0.97
+      },
+      {
+       "path": "src/utils/jwt/jwt.ts",
+       "score": 0.76
+      },
+      {
+       "path": "build/fixtures/module-augmentation/tsconfig.json",
+       "score": 0.68
+      },
+      {
+       "path": "build/fixtures/module-augmentation/index.ts",
+       "score": 0.68
+      },
+      {
+       "path": "src/middleware/jwk/jwk.ts",
+       "score": 0.64
+      },
+      {
+       "path": "build/declaration-emit.test.ts",
+       "score": 0.62
+      },
+      {
+       "path": "src/middleware/jwk/index.test.ts",
+       "score": 0.57
+      },
+      {
+       "path": "src/utils/jwt/index.ts",
+       "score": 0.39
+      },
+      {
+       "path": "src/utils/jwt/types.ts",
+       "score": 0.35
+      }
+     ]
+    },
+    {
+     "issue": 5742,
+     "title": "Middleware variables are typed as `never` in `c.get()` when `Hono` is imported from `hono/tiny` or `hono/quick`",
+     "url": "https://github.com/honojs/hono/issues/5742",
+     "createdAt": "2026-12-10T10:17:59Z",
+     "files": [
+      {
+       "path": "vite.config.ts",
+       "score": 1
+      },
+      {
+       "path": "build/dts-plugins.ts",
+       "score": 0.98
+      },
+      {
+       "path": "build/declaration-emit.test.ts",
+       "score": 0.68
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.64
+      },
+      {
+       "path": "build/fixtures/module-augmentation/tsconfig.json",
+       "score": 0.51
+      },
+      {
+       "path": "build/fixtures/module-augmentation/index.ts",
+       "score": 0.51
+      },
+      {
+       "path": "build/fixtures/declaration-emit/index.ts",
+       "score": 0.24
+      },
+      {
+       "path": "src/jsx/base.ts",
+       "score": 0.24
+      },
+      {
+       "path": "adapters/vercel/vite.config.ts",
+       "score": 0.24
+      },
+      {
+       "path": "adapters/service-worker/vite.config.ts",
+       "score": 0.24
+      }
+     ]
+    },
+    {
+     "issue": 5741,
+     "title": "`cors` middleware halves throughput on Node because it materializes `c.res` before the handler",
+     "url": "https://github.com/honojs/hono/issues/5741",
+     "createdAt": "2026-12-10T07:28:07Z",
+     "files": [
+      {
+       "path": "src/middleware/pretty-json/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/etag/index.ts",
+       "score": 0.98
+      },
+      {
+       "path": "src/middleware/pretty-json/index.test.ts",
+       "score": 0.9
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.88
+      },
+      {
+       "path": "src/middleware/etag/index.test.ts",
+       "score": 0.87
+      },
+      {
+       "path": "src/middleware/cors/index.ts",
+       "score": 0.49
+      },
+      {
+       "path": "src/compose.ts",
+       "score": 0.48
+      },
+      {
+       "path": "src/context.ts",
+       "score": 0.47
+      },
+      {
+       "path": "src/types.ts",
+       "score": 0.46
+      },
+      {
+       "path": "src/hono.test.ts",
+       "score": 0.44
+      }
+     ]
+    },
+    {
+     "issue": 5724,
+     "title": "c.req.param() drops a matched parameter named __proto__",
+     "url": "https://github.com/honojs/hono/issues/5724",
+     "createdAt": "2026-12-10T00:41:07Z",
+     "files": [
+      {
+       "path": "src/hono.test.ts",
+       "score": 1
+      },
+      {
+       "path": "src/request.ts",
+       "score": 0.96
+      },
+      {
+       "path": "deno_dist/request.ts",
+       "score": 0.59
+      },
+      {
+       "path": "src/request.test.ts",
+       "score": 0.58
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.4
+      },
+      {
+       "path": "deno_dist/hono-base.ts",
+       "score": 0.39
+      },
+      {
+       "path": "src/router/trie-router/node.ts",
+       "score": 0.34
+      },
+      {
+       "path": "src/router/trie-router/node.test.ts",
+       "score": 0.32
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.32
+      },
+      {
+       "path": "src/router/pattern-router/router.test.ts",
+       "score": 0.31
+      }
+     ]
+    },
+    {
+     "issue": 5722,
+     "title": "parseAccept handles q=NaN and q=nan inconsistently",
+     "url": "https://github.com/honojs/hono/issues/5722",
+     "createdAt": "2026-12-10T00:36:08Z",
+     "files": [
+      {
+       "path": "src/helper/accepts/accepts.ts",
+       "score": 1
+      },
+      {
+       "path": "src/helper/accepts/accepts.test.ts",
+       "score": 0.87
+      },
+      {
+       "path": "src/utils/accept.ts",
+       "score": 0.76
+      },
+      {
+       "path": "src/middleware/language/language.ts",
+       "score": 0.71
+      },
+      {
+       "path": "src/utils/accept.test.ts",
+       "score": 0.7
+      },
+      {
+       "path": "src/middleware/language/index.test.ts",
+       "score": 0.65
+      },
+      {
+       "path": "src/client/fetch-result-please.ts",
+       "score": 0.6
+      },
+      {
+       "path": "src/client/utils.test.ts",
+       "score": 0.55
+      },
+      {
+       "path": "src/utils/cookie.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/utils/cookie.test.ts",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 5721,
+     "title": "trailing-slash middleware redirects a handler-generated 404",
+     "url": "https://github.com/honojs/hono/issues/5721",
+     "createdAt": "2026-12-10T00:36:03Z",
+     "files": [
+      {
+       "path": "src/middleware/trailing-slash/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.98
+      },
+      {
+       "path": "src/router/linear-router/router.test.ts",
+       "score": 0.98
+      },
+      {
+       "path": "src/router/linear-router/router.ts",
+       "score": 0.76
+      },
+      {
+       "path": "src/middleware/trailing-slash/index.test.ts",
+       "score": 0.75
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.ts",
+       "score": 0.65
+      },
+      {
+       "path": "src/middleware/method-not-allowed/index.test.ts",
+       "score": 0.6
+      },
+      {
+       "path": "src/router/pattern-router/router.ts",
+       "score": 0.54
+      },
+      {
+       "path": "src/router/pattern-router/router.test.ts",
+       "score": 0.51
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 5720,
+     "title": "compress serves identity when the client explicitly rejects it",
+     "url": "https://github.com/honojs/hono/issues/5720",
+     "createdAt": "2026-12-10T00:35:57Z",
+     "files": [
+      {
+       "path": "src/middleware/compress/index.test.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/compress/index.ts",
+       "score": 0.89
+      },
+      {
+       "path": "src/helper/accepts/accepts.ts",
+       "score": 0.13
+      },
+      {
+       "path": "src/middleware/language/language.ts",
+       "score": 0.13
+      },
+      {
+       "path": "src/middleware/language/index.test.ts",
+       "score": 0.12
+      },
+      {
+       "path": "src/helper/accepts/accepts.test.ts",
+       "score": 0.12
+      },
+      {
+       "path": "src/middleware/jsx-renderer/index.ts",
+       "score": 0.11
+      },
+      {
+       "path": "src/utils/compress.ts",
+       "score": 0.1
+      },
+      {
+       "path": "src/hono-base.ts",
+       "score": 0.1
+      },
+      {
+       "path": "src/middleware/serve-static/index.ts",
+       "score": 0.1
+      }
+     ]
+    },
+    {
+     "issue": 5719,
+     "title": "serveStatic precompressed ignores Accept-Encoding case and wildcard",
+     "url": "https://github.com/honojs/hono/issues/5719",
+     "createdAt": "2026-12-10T00:35:52Z",
+     "files": [
+      {
+       "path": "src/middleware/compress/index.ts",
+       "score": 1
+      },
+      {
+       "path": "src/middleware/compress/index.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "src/middleware/serve-static/index.ts",
+       "score": 0.43
+      },
+      {
+       "path": "src/middleware/serve-static/index.test.ts",
+       "score": 0.39
+      },
+      {
+       "path": "src/helper/accepts/accepts.ts",
+       "score": 0.37
+      },
+      {
+       "path": "src/helper/accepts/accepts.test.ts",
+       "score": 0.34
+      },
+      {
+       "path": "src/middleware/jsx-renderer/index.ts",
+       "score": 0.21
+      },
+      {
+       "path": "src/utils/accept.ts",
+       "score": 0.19
+      },
+      {
+       "path": "src/middleware/jsx-renderer/index.test.tsx",
+       "score": 0.19
+      },
+      {
+       "path": "src/utils/accept.test.ts",
+       "score": 0.17
+      }
+     ]
+    },
+    {
+     "issue": 5718,
+     "title": "parseAccept drops empty quoted parameters and keeps unterminated quotes",
+     "url": "https://github.com/honojs/hono/issues/5718",
+     "createdAt": "2026-12-10T00:35:47Z",
+     "files": [
+      {
+       "path": "src/client/utils.ts",
+       "score": 1
+      },
+      {
+       "path": "src/client/utils.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "src/router/linear-router/router.ts",
+       "score": 0.69
+      },
+      {
+       "path": "src/router/linear-router/router.test.ts",
+       "score": 0.65
+      },
+      {
+       "path": "src/utils/cookie.ts",
+       "score": 0.46
+      },
+      {
+       "path": "src/utils/cookie.test.ts",
+       "score": 0.42
+      },
+      {
+       "path": "src/router/pattern-router/router.ts",
+       "score": 0.35
+      },
+      {
+       "path": "src/router/reg-exp-router/node.ts",
+       "score": 0.35
+      },
+      {
+       "path": "src/router/reg-exp-router/router.test.ts",
+       "score": 0.34
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.34
+      }
+     ]
+    },
+    {
+     "issue": 5717,
+     "title": "hono/jsx: server renderer serializes the reconciliation key as a key attribute",
+     "url": "https://github.com/honojs/hono/issues/5717",
+     "createdAt": "2026-12-10T00:35:23Z",
+     "files": [
+      {
+       "path": "src/jsx/base.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.59
+      },
+      {
+       "path": "src/jsx/index.test.tsx",
+       "score": 0.47
+      },
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 0.46
+      },
+      {
+       "path": "src/jsx/hooks/index.ts",
+       "score": 0.34
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.34
+      },
+      {
+       "path": "deno_dist/jsx/hooks/index.ts",
+       "score": 0.32
+      },
+      {
+       "path": "deno_dist/jsx/base.ts",
+       "score": 0.27
+      },
+      {
+       "path": "src/jsx/types.ts",
+       "score": 0.25
+      },
+      {
+       "path": "src/jsx/utils.ts",
+       "score": 0.22
+      }
+     ]
+    },
+    {
+     "issue": 5716,
+     "title": "hono/jsx: rendering class and className together emits duplicate class attributes",
+     "url": "https://github.com/honojs/hono/issues/5716",
+     "createdAt": "2026-12-10T00:35:19Z",
+     "files": [
+      {
+       "path": "src/jsx/base.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/index.test.tsx",
+       "score": 0.8
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.7
+      },
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 0.51
+      },
+      {
+       "path": "deno_dist/jsx/index.ts",
+       "score": 0.48
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.48
+      },
+      {
+       "path": "src/jsx/dom/jsx-dev-runtime.ts",
+       "score": 0.46
+      },
+      {
+       "path": "deno_dist/jsx/dom/jsx-dev-runtime.ts",
+       "score": 0.45
+      },
+      {
+       "path": "deno_dist/jsx/base.ts",
+       "score": 0.43
+      },
+      {
+       "path": "src/jsx/types.ts",
+       "score": 0.41
+      }
+     ]
+    },
+    {
+     "issue": 5715,
+     "title": "hono/jsx/dom: string formAction is dropped while server rendering emits formaction",
+     "url": "https://github.com/honojs/hono/issues/5715",
+     "createdAt": "2026-12-10T00:35:12Z",
+     "files": [
+      {
+       "path": "src/jsx/base.ts",
+       "score": 1
+      },
+      {
+       "path": "src/jsx/dom/jsx-dev-runtime.ts",
+       "score": 0.84
+      },
+      {
+       "path": "src/jsx/dom/render.ts",
+       "score": 0.74
+      },
+      {
+       "path": "src/jsx/index.ts",
+       "score": 0.72
+      },
+      {
+       "path": "src/jsx/dom/index.test.tsx",
+       "score": 0.69
+      },
+      {
+       "path": "src/jsx/constants.ts",
+       "score": 0.61
+      },
+      {
+       "path": "src/jsx/hooks/index.ts",
+       "score": 0.55
+      },
+      {
+       "path": "src/jsx/dom/intrinsic-element/components.ts",
+       "score": 0.53
+      },
+      {
+       "path": "src/jsx/dom/hooks/index.ts",
+       "score": 0.51
+      },
+      {
+       "path": "src/jsx/dom/index.ts",
+       "score": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-10T20:52:29.563Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 12267,
+     "title": "Worker teardown causes unhandled EnvironmentTeardownError on onUnhandledError and ensureModuleGraphEntry",
+     "url": "https://github.com/vitest-dev/vitest/issues/12267",
+     "createdAt": "2026-12-10T17:38:08Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/pools/pool.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/pools/poolRunner.ts",
+       "score": 0.99
+      },
+      {
+       "path": "test/e2e/test/pool-worker-exit.test.ts",
+       "score": 0.92
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.89
+      },
+      {
+       "path": "packages/vitest/src/runtime/console.ts",
+       "score": 0.87
+      },
+      {
+       "path": "test/e2e/test/console.test.ts",
+       "score": 0.8
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/errorCatcher.ts",
+       "score": 0.79
+      },
+      {
+       "path": "packages/vitest/src/runtime/workers/init.ts",
+       "score": 0.73
+      },
+      {
+       "path": "packages/vitest/src/runtime/moduleRunner/moduleRunner.ts",
+       "score": 0.55
+      },
+      {
+       "path": "packages/vitest/src/runtime/worker.ts",
+       "score": 0.53
+      }
+     ]
+    },
+    {
+     "issue": 12259,
+     "title": "[Question] Is there a way to opt into AsyncLocalStorage test tracking on Node 22 for concurrent tests?",
+     "url": "https://github.com/vitest-dev/vitest/issues/12259",
+     "createdAt": "2026-12-10T12:33:40Z",
+     "files": [
+      {
+       "path": "test/e2e/test/current-test-context.test.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/runners/test.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/config.ts",
+       "score": 0.91
+      },
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 0.9
+      },
+      {
+       "path": "docs/guide/test-context.md",
+       "score": 0.83
+      },
+      {
+       "path": "docs/guide/features.md",
+       "score": 0.83
+      },
+      {
+       "path": "docs/config/sequence.md",
+       "score": 0.83
+      },
+      {
+       "path": "docs/config/expect.md",
+       "score": 0.83
+      },
+      {
+       "path": "docs/api/test.md",
+       "score": 0.83
+      },
+      {
+       "path": "docs/api/expect.md",
+       "score": 0.83
+      }
+     ]
+    },
+    {
+     "issue": 12257,
+     "title": "Browser Mode: `trace: 'retain-on-failure'` writes a trace zip for every passing test, then deletes it",
+     "url": "https://github.com/vitest-dev/vitest/issues/12257",
+     "createdAt": "2026-12-10T09:35:35Z",
+     "files": [
+      {
+       "path": "packages/browser/src/client/tester/runner.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/runtime/config.ts",
+       "score": 0.71
+      },
+      {
+       "path": "packages/vitest/src/node/cli/cli-config.ts",
+       "score": 0.71
+      },
+      {
+       "path": "docs/guide/cli-generated.md",
+       "score": 0.71
+      },
+      {
+       "path": "packages/browser/src/client/tester/trace.ts",
+       "score": 0.65
+      },
+      {
+       "path": "packages/vitest/src/node/reporters/renderers/trace-timeline.ts",
+       "score": 0.64
+      },
+      {
+       "path": "test/browser/specs/trace.test.ts",
+       "score": 0.6
+      },
+      {
+       "path": "packages/ui/client/components/trace/TraceView.vue",
+       "score": 0.52
+      },
+      {
+       "path": "packages/vitest/src/runtime/trace-timeline.ts",
+       "score": 0.52
+      },
+      {
+       "path": "packages/vitest/src/node/test-run.ts",
+       "score": 0.52
+      }
+     ]
+    },
+    {
+     "issue": 12252,
+     "title": "`parseCLI` accepts arguments the Vitest CLI rejects",
+     "url": "https://github.com/vitest-dev/vitest/issues/12252",
+     "createdAt": "2026-12-09T20:30:01Z",
+     "files": [
+      {
+       "path": "packages/vitest/src/node/types/config.ts",
+       "score": 1
+      },
+      {
+       "path": "packages/vitest/src/node/core.ts",
+       "score": 0.94
+      },
+      {
+       "path": "docs/guide/cli-generated.md",
+       "score": 0.94
+      },
+      {
+       "path": "docs/guide/cli.md",
+       "score": 0.84
+      },
+      {
+       "path": "test/e2e/test/list.test.ts",
+       "score": 0.77
+      },
+      {
+       "path": "test/e2e/test/__snapshots__/list.test.ts.snap",
+       "score": 0.77
+      },
+      {
+       "path": "packages/vitest/src/node/config/resolveConfig.ts",
+       "score": 0.75
+      },
+      {
+       "path": "docs/.vitepress/config.ts",
+       "score": 0.57
+      },
+      {
+       "path": "docs/config/changed.md",
+       "score": 0.51
+      },
+      {
+       "path": "docs/.vitepress/scripts/cli-generator.ts",
+       "score": 0.51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-10T20:52:48.041Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/mod.rs",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    ".github/workflows/release.yml",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "relate/relate-executor/src/eval/mod.rs",
+    "docs/reference/cypher-syntax.md"
+   ],
+   "forecasts": [
+    {
+     "issue": 1722,
+     "title": "Spec gate: new failing scenarios landed on main",
+     "url": "https://github.com/relatedb/relate/issues/1722",
+     "createdAt": "2026-12-10T20:07:57Z",
+     "files": [
+      {
+       "path": "docs/tck/compliance.md",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness.yml",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/spec-harness-baseline.yml",
+       "score": 0.68
+      },
+      {
+       "path": "docs/limitations.md",
+       "score": 0.61
+      },
+      {
+       "path": "README.md",
+       "score": 0.37
+      },
+      {
+       "path": ".github/workflows/review-scripts-test.yml",
+       "score": 0.36
+      },
+      {
+       "path": "AGENTS.md",
+       "score": 0.35
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.34
+      },
+      {
+       "path": "scripts/spec_harness_ids.py",
+       "score": 0.34
+      },
+      {
+       "path": "scripts/spec_harness_common.py",
+       "score": 0.34
+      }
+     ]
+    },
+    {
+     "issue": 1708,
+     "title": "Allow a parameter as a variable-length bound: `*1..$depth`",
+     "url": "https://github.com/relatedb/relate/issues/1708",
+     "createdAt": "2026-12-10T18:44:18Z",
+     "files": [
+      {
+       "path": "relate/relate/src/connection/dispatch.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/connection/admission.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/connection/cache.rs",
+       "score": 0.97
+      },
+      {
+       "path": "relate/relate-front/src/lib.rs",
+       "score": 0.96
+      },
+      {
+       "path": "relate/relate-front/src/ast/collect.rs",
+       "score": 0.83
+      },
+      {
+       "path": "relate/relate-front/src/validate/expressions/tests.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-front/src/validate/expressions/mod.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-executor/src/eval/mod.rs",
+       "score": 0.79
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.62
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/agent-safety.md",
+       "score": 0.58
+      }
+     ]
+    },
+    {
+     "issue": 1707,
+     "title": "Hybrid `SEARCH`: support `COMBINE (...) USING WRRF`, with each source's own score",
+     "url": "https://github.com/relatedb/relate/issues/1707",
+     "createdAt": "2026-12-10T18:44:10Z",
+     "files": [
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 0.67
+      },
+      {
+       "path": "docs/guides/vector-similarity.md",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.47
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate/tests/fulltext_search_semantics.rs",
+       "score": 0.43
+      },
+      {
+       "path": "relate/relate-parser/src/parser/clauses/match_clause.rs",
+       "score": 0.42
+      },
+      {
+       "path": "relate/relate-parser/src/ast/clause.rs",
+       "score": 0.42
+      },
+      {
+       "path": "relate/relate-front/src/validate/index_hint.rs",
+       "score": 0.42
+      },
+      {
+       "path": "relate/relate-front/src/validate/mod.rs",
+       "score": 0.41
+      }
+     ]
+    },
+    {
+     "issue": 1706,
+     "title": "`Database::open_with`: an option to open a writable store only if it already exists",
+     "url": "https://github.com/relatedb/relate/issues/1706",
+     "createdAt": "2026-12-10T18:44:02Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/wal.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.99
+      },
+      {
+       "path": "relate/relate-storage/src/open.rs",
+       "score": 0.98
+      },
+      {
+       "path": "relate/relate-storage/src/wal/tests.rs",
+       "score": 0.98
+      },
+      {
+       "path": "testing/relate-test-support/src/lib.rs",
+       "score": 0.68
+      },
+      {
+       "path": "testdata/stores/v1.5.0-checkpoint-only/store.rl",
+       "score": 0.68
+      },
+      {
+       "path": "testdata/stores/v1.5.0-checkpoint-only/directory/wal/00000002.log",
+       "score": 0.68
+      },
+      {
+       "path": "testdata/stores/v1.5.0-checkpoint-only/directory/wal/.relate.writer",
+       "score": 0.68
+      },
+      {
+       "path": "testdata/stores/v1.5.0-checkpoint-only/directory/wal/.relate.lock",
+       "score": 0.68
+      },
+      {
+       "path": "testdata/stores/v1.5.0-checkpoint-only/directory/relationships/0-262144-9f0545a146b961bbcbab448880acf485.parquet",
+       "score": 0.68
+      }
+     ]
+    },
+    {
+     "issue": 1688,
+     "title": "Serve one region of a store over MCP",
+     "url": "https://github.com/relatedb/relate/issues/1688",
+     "createdAt": "2026-12-10T16:39:22Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/open.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.77
+      },
+      {
+       "path": "relate/relate-executor/src/graph/rel_postings.rs",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.59
+      },
+      {
+       "path": "relate/relate-executor/src/graph/declared/mod.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/graph/tests/mod.rs",
+       "score": 0.55
+      },
+      {
+       "path": "relate/relate-storage/src/codec/experimental.rs",
+       "score": 0.53
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate/src/connection/txn.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate/src/connection/admission.rs",
+       "score": 0.51
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
