@@ -27,9 +27,9 @@ a ticket, finding that file *is* the work. Groundwork starts there.
 ## What it does
 
 **What we measured, with the data in the repo:**
-- **703 held-out tickets** on three repositories: a file the real fix changed is in the top 5 for **69.7%** of tickets with Groundwork + `grep`, against 51.5% for `grep` alone (`docs/data`).
+- **703 held-out tickets** on three repositories: a file the real fix changed is in the top 5 for **69.7%** (95% CI 66.2–73.0) of tickets with Groundwork + `grep`, against 51.5% (47.8–55.2) for `grep` alone. Every ticket in the date-held-out window counts: no hand-picked benchmark set, and the ticket does not need a stack trace or a file name (`docs/data`).
 - **A/B with Claude Code on 30 tickets written as users report bugs:** with Groundwork the agent found the test file the real fix changed in **16 of 25** tickets, against 7 of 25 without; it picked the main file first slightly less often (23 vs 26) (`docs/data/agent-ab.json`).
-- **617 forecasts sealed on 24 Nov** for open issues, plus daily seals for new ones (639 so far), scored every day against the fixes merged after each seal (`docs/predictions/score.json`).
+- **617 forecasts sealed on 24 Nov** for open issues, plus daily seals for new ones (737 so far), scored every day against the fixes merged after each seal. 49 have been fixed so far: a fixed file is in the top 5 for 46.9% of them, against 28.6% for the most-changed-files baseline (a small sample, still growing) (`docs/predictions/score.json`).
 
 Give Groundwork a ticket (a GitHub issue number, a Jira key, or a sentence) and it returns, in well under a second:
 
@@ -166,3 +166,7 @@ The code, tests and documentation were written with significant help from an AI 
 Anthropic). I directed the design (the ticket-first approach, the graph model, the backtest and its leakage
 controls), reviewed and tested the code, and made the product decisions. The product itself calls no hosted AI
 model: its embeddings are computed locally.
+
+## Prior work
+None. The first commit is 14 Nov 2026, inside the Contest Period, and everything in the repository was built
+during it. Open-source libraries are listed under Built with.
