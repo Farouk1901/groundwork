@@ -1,35 +1,35 @@
 {
- "scoredAt": "2026-12-10T20:51:44.818Z",
+ "scoredAt": "2026-12-11T21:56:53.889Z",
  "sealedAt": "2026-11-24T11:16:45.937Z",
  "frozen": false,
- "dailySeals": 14,
+ "dailySeals": 15,
  "totals": {
-  "forecasts": 737,
-  "fixed": 49,
-  "hit5": 46.9,
-  "hit10": 57.1,
-  "baselineHit5": 28.6
+  "forecasts": 759,
+  "fixed": 52,
+  "hit5": 48.1,
+  "hit10": 59.6,
+  "baselineHit5": 28.8
  },
  "repos": [
   {
    "repo": "honojs/hono",
-   "forecasts": 280,
-   "fixed": 3,
-   "hit5": 100,
+   "forecasts": 293,
+   "fixed": 5,
+   "hit5": 80,
    "hit10": 100,
-   "baselineHit5": 33.3
+   "baselineHit5": 40
   },
   {
    "repo": "vitest-dev/vitest",
-   "forecasts": 396,
-   "fixed": 15,
-   "hit5": 66.7,
-   "hit10": 80,
+   "forecasts": 400,
+   "fixed": 16,
+   "hit5": 68.8,
+   "hit10": 81.3,
    "baselineHit5": 0
   },
   {
    "repo": "relatedb/relate",
-   "forecasts": 61,
+   "forecasts": 66,
    "fixed": 31,
    "hit5": 32.3,
    "hit10": 41.9,
@@ -37,6 +37,89 @@
   }
  ],
  "cases": [
+  {
+   "repo": "honojs/hono",
+   "issue": 5743,
+   "title": "`hono/jwk` does not add `jwtPayload` to `ContextVariableMap`, so `c.get('jwtPayload')` is a type error",
+   "url": "https://github.com/honojs/hono/issues/5743",
+   "pr": 5747,
+   "mergedAt": "2026-12-11T13:21:33Z",
+   "sealedAt": "2026-12-10T20:53:04.021Z",
+   "truth": [
+    "build/declaration-emit.test.ts",
+    "build/fixtures/jwk-augmentation/index.ts",
+    "build/fixtures/jwk-augmentation/tsconfig.json",
+    "src/middleware/jwk/index.ts"
+   ],
+   "top5": [
+    "vite.config.ts",
+    "build/dts-plugins.ts",
+    "src/utils/jwt/jwt.ts",
+    "build/fixtures/module-augmentation/tsconfig.json",
+    "build/fixtures/module-augmentation/index.ts"
+   ],
+   "hit5": false,
+   "hit10": true,
+   "baselineHit5": false
+  },
+  {
+   "repo": "honojs/hono",
+   "issue": 5724,
+   "title": "c.req.param() drops a matched parameter named __proto__",
+   "url": "https://github.com/honojs/hono/issues/5724",
+   "pr": 5746,
+   "mergedAt": "2026-12-11T13:08:36Z",
+   "sealedAt": "2026-12-10T20:53:04.021Z",
+   "truth": [
+    "src/hono.test.ts",
+    "src/router/common.case.test.ts",
+    "src/router/linear-router/router.ts",
+    "src/router/pattern-router/router.ts",
+    "src/router/reg-exp-router/prepared-router.test.ts",
+    "src/router/reg-exp-router/router.ts",
+    "src/router/smart-router/router.test.ts",
+    "src/router/trie-router/router.ts",
+    "src/router/utils.ts"
+   ],
+   "top5": [
+    "src/hono.test.ts",
+    "src/request.ts",
+    "deno_dist/request.ts",
+    "src/request.test.ts",
+    "src/hono-base.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": true
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "issue": 12053,
+   "title": "vi.when default onUnmatched 'passthrough' returns undefined for vi.spyOn spies instead of calling the original method",
+   "url": "https://github.com/vitest-dev/vitest/issues/12053",
+   "pr": 12214,
+   "mergedAt": "2026-12-11T12:58:18Z",
+   "sealedAt": "2026-11-24T11:16:45.937Z",
+   "truth": [
+    "docs/api/vi.md",
+    "docs/guide/recipes/conditional-mocking.md",
+    "packages/spy/src/index.ts",
+    "packages/spy/src/primordials.ts",
+    "packages/spy/src/types.ts",
+    "packages/vitest/src/integrations/mock/when.ts",
+    "test/unit/test/mocking/vi-when.test.ts"
+   ],
+   "top5": [
+    "packages/spy/src/index.ts",
+    "docs/api/vi.md",
+    "docs/api/mock.md",
+    "docs/guide/migration.md",
+    "packages/mocker/src/automocker.ts"
+   ],
+   "hit5": true,
+   "hit10": true,
+   "baselineHit5": false
+  },
   {
    "repo": "vitest-dev/vitest",
    "issue": 11571,
