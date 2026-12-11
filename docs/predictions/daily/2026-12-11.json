@@ -1,0 +1,928 @@
+{
+ "date": "2026-12-11",
+ "sealedAt": "2026-12-11T21:58:26.570Z",
+ "weights": {
+  "vector": 0.5,
+  "coChange": 0.05
+ },
+ "note": "Daily seal (2026-12-11) for newly opened, unfixed issues created after 2026-12-10T20:53:04.021Z with no linked PRs. Append-only; never seals open PRs.",
+ "repos": [
+  {
+   "repo": "honojs/hono",
+   "graphFetchedAt": "2026-12-11T21:57:30.768Z",
+   "popular": [
+    "src/context.ts",
+    "src/hono-base.ts",
+    "src/types.ts",
+    "src/client/client.test.ts",
+    "src/hono.test.ts",
+    ".github/workflows/ci.yml",
+    "src/types.test.ts",
+    "src/jsx/dom/render.ts",
+    "src/request.ts",
+    "deno_dist/context.ts"
+   ],
+   "forecasts": [
+    {
+     "issue": 5748,
+     "title": "fix(utils/url): getPath returns last character of hostname when URL has no path slash",
+     "url": "https://github.com/honojs/hono/issues/5748",
+     "createdAt": "2026-12-11T18:22:26Z",
+     "files": [
+      {
+       "path": "src/utils/url.ts",
+       "score": 1
+      },
+      {
+       "path": "src/client/utils.ts",
+       "score": 0.54
+      },
+      {
+       "path": "src/client/utils.test.ts",
+       "score": 0.5
+      },
+      {
+       "path": "deno_dist/client/utils.ts",
+       "score": 0.3
+      },
+      {
+       "path": "src/middleware/trailing-slash/index.ts",
+       "score": 0.29
+      },
+      {
+       "path": "src/middleware/trailing-slash/index.test.ts",
+       "score": 0.27
+      },
+      {
+       "path": "src/router/linear-router/router.ts",
+       "score": 0.26
+      },
+      {
+       "path": "src/router/common.case.test.ts",
+       "score": 0.24
+      },
+      {
+       "path": "src/utils/url.test.ts",
+       "score": 0.23
+      },
+      {
+       "path": "deno_dist/utils/url.ts",
+       "score": 0.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "graphFetchedAt": "2026-12-11T21:57:49.247Z",
+   "popular": [
+    "pnpm-workspace.yaml",
+    "packages/vitest/src/node/config/resolveConfig.ts",
+    "packages/vitest/src/node/core.ts",
+    "packages/vitest/src/node/types/config.ts",
+    "packages/vitest/src/node/cli/cli-config.ts",
+    ".github/workflows/ci.yml",
+    "docs/guide/cli-generated.md",
+    "docs/guide/migration.md",
+    "docs/.vitepress/config.ts",
+    "packages/vitest/src/runtime/config.ts"
+   ],
+   "forecasts": []
+  },
+  {
+   "repo": "relatedb/relate",
+   "graphFetchedAt": "2026-12-11T21:58:09.760Z",
+   "popular": [
+    "docs/api/cli/spec.md",
+    "docs/api/rust/spec.md",
+    "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+    "relate/relate-executor/src/exec/mod.rs",
+    ".github/workflows/release.yml",
+    "relate/relate/tests/common/mod.rs",
+    "relate/relate-executor/src/graph/mod.rs",
+    "relate/relate-executor/src/exec/dispatch.rs",
+    "Makefile",
+    "docs/api/bolt/spec.md"
+   ],
+   "forecasts": [
+    {
+     "issue": 1815,
+     "title": "Follow-up to #1339 (1.6.0): a right-bound variable-length segment after a fixed hop is still expanded from the unbound end (about 1,000x slower)",
+     "url": "https://github.com/relatedb/relate/issues/1815",
+     "createdAt": "2026-12-11T20:18:02Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/anchor.rs",
+       "score": 0.84
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.83
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/guard.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/class_walk.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/k_select.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.34
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/pair.rs",
+       "score": 0.34
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/layered.rs",
+       "score": 0.34
+      }
+     ]
+    },
+    {
+     "issue": 1814,
+     "title": "Safe mode: a lookup by a uniquely constrained key is refused as an unbounded read",
+     "url": "https://github.com/relatedb/relate/issues/1814",
+     "createdAt": "2026-12-11T20:17:49Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/ddl.rs",
+       "score": 0.91
+      },
+      {
+       "path": "relate/relate-executor/src/exec/ddl_tests.rs",
+       "score": 0.68
+      },
+      {
+       "path": "relate/relate-executor/src/exec/catalog_schema.rs",
+       "score": 0.67
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/layered.rs",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-executor/src/exec/candidates/mod.rs",
+       "score": 0.65
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate/tests/integration/ddl_blocked_create_classes.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 0.6
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/mod.rs",
+       "score": 0.57
+      }
+     ]
+    },
+    {
+     "issue": 1813,
+     "title": "Safe mode refuses `EXPLAIN` of an unbounded read, although EXPLAIN returns no rows",
+     "url": "https://github.com/relatedb/relate/issues/1813",
+     "createdAt": "2026-12-11T20:17:38Z",
+     "files": [
+      {
+       "path": "relate/relate/src/gate.rs",
+       "score": 1
+      },
+      {
+       "path": "surfaces/relate-ffi/include/relate.h",
+       "score": 0.75
+      },
+      {
+       "path": "clients/go/include/relate.h",
+       "score": 0.75
+      },
+      {
+       "path": "relate/relate-planner/src/namespaces.rs",
+       "score": 0.74
+      },
+      {
+       "path": "relate/relate-front/src/validate/show.rs",
+       "score": 0.74
+      },
+      {
+       "path": "docs/adr/0887-read-only-statement-scope-on-embedded-surfaces.md",
+       "score": 0.6
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/pull.md",
+       "score": 0.38
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.38
+      },
+      {
+       "path": "docs/api/mcp/spec.md",
+       "score": 0.38
+      },
+      {
+       "path": "docs/api/extensions/spec.md",
+       "score": 0.38
+      }
+     ]
+    },
+    {
+     "issue": 1812,
+     "title": "`relate-linux-amd64` needs glibc 2.35 only because of `hypot`: one symbol keeps the CLI off Amazon Linux 2023 (AWS Lambda, Vercel functions)",
+     "url": "https://github.com/relatedb/relate/issues/1812",
+     "createdAt": "2026-12-11T20:17:22Z",
+     "files": [
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 1
+      },
+      {
+       "path": ".github/workflows/release.yml",
+       "score": 0.62
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.58
+      },
+      {
+       "path": "RELEASING.md",
+       "score": 0.33
+      },
+      {
+       "path": "testing/xtask/src/main.rs",
+       "score": 0.3
+      },
+      {
+       "path": "testing/xtask/src/fixture_sync.rs",
+       "score": 0.3
+      },
+      {
+       "path": "Dockerfile",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate/examples/adopt_legacy_wal.rs",
+       "score": 0.29
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/operations.md",
+       "score": 0.29
+      },
+      {
+       "path": "README.md",
+       "score": 0.29
+      }
+     ]
+    },
+    {
+     "issue": 1808,
+     "title": "Let a native Bolt follower wait for a write bookmark",
+     "url": "https://github.com/relatedb/relate/issues/1808",
+     "createdAt": "2026-12-11T18:02:00Z",
+     "files": [
+      {
+       "path": "relate/relate-storage/src/wal.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-storage/src/wal/scan.rs",
+       "score": 0.73
+      },
+      {
+       "path": "docs/api/rust/errors.md",
+       "score": 0.6
+      },
+      {
+       "path": "docs/api/http/spec.md",
+       "score": 0.54
+      },
+      {
+       "path": "surfaces/relate-cli/tests/e2e_commit_cap.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate/src/commit/tests/group_commit.rs",
+       "score": 0.53
+      },
+      {
+       "path": "docs/api/bolt/spec.md",
+       "score": 0.49
+      },
+      {
+       "path": "relate/relate-storage/src/wal/tests.rs",
+       "score": 0.41
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.41
+      },
+      {
+       "path": "docs/adr/0086-bounded-persistence-input.md",
+       "score": 0.38
+      }
+     ]
+    },
+    {
+     "issue": 1807,
+     "title": "Fulltext: avoid rebuilding a warm corpus after a small property edit",
+     "url": "https://github.com/relatedb/relate/issues/1807",
+     "createdAt": "2026-12-11T18:01:42Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.97
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate/tests/fulltext_search_semantics.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/analyzer.rs",
+       "score": 0.56
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/query.rs",
+       "score": 0.43
+      },
+      {
+       "path": "relate/relate/tests/common/mod.rs",
+       "score": 0.34
+      },
+      {
+       "path": "docs/adr/0578-fulltext-fuzzy-and-boost.md",
+       "score": 0.3
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/wildcard.rs",
+       "score": 0.26
+      }
+     ]
+    },
+    {
+     "issue": 1806,
+     "title": "Reuse plans for repeated preview relationship hop bounds",
+     "url": "https://github.com/relatedb/relate/issues/1806",
+     "createdAt": "2026-12-11T18:01:23Z",
+     "files": [
+      {
+       "path": "relate/relate/src/connection/outcome.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/connection/dispatch.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/connection/admission.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/connection/worker.rs",
+       "score": 0.96
+      },
+      {
+       "path": "relate/relate/src/connection/mod.rs",
+       "score": 0.96
+      },
+      {
+       "path": "relate/relate/src/connection/cache.rs",
+       "score": 0.96
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/layered.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/exec/gpm/shortest_route/route.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/shortest/mod.rs",
+       "score": 0.61
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.61
+      }
+     ]
+    },
+    {
+     "issue": 1804,
+     "title": "Tooling proposal: compare two PROFILE captures for one Cypher query",
+     "url": "https://github.com/relatedb/relate/issues/1804",
+     "createdAt": "2026-12-11T16:27:39Z",
+     "files": [
+      {
+       "path": "relate/relate/src/lib.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/binding.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.99
+      },
+      {
+       "path": "docs/api/mcp/spec.md",
+       "score": 0.93
+      },
+      {
+       "path": "relate/relate-model/src/wire.rs",
+       "score": 0.82
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.6
+      },
+      {
+       "path": "surfaces/relate-http/src/reply.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-model/src/point.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-executor/src/spatial/tests.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-executor/src/spatial/mod.rs",
+       "score": 0.53
+      }
+     ]
+    },
+    {
+     "issue": 1803,
+     "title": "Python binding panics during Py_Finalize when a connection opened on a worker thread is garbage-collected at exit",
+     "url": "https://github.com/relatedb/relate/issues/1803",
+     "createdAt": "2026-12-11T16:19:26Z",
+     "files": [
+      {
+       "path": "surfaces/relate-python/python/relate/connection.py",
+       "score": 1
+      },
+      {
+       "path": "docs/api/python/spec.md",
+       "score": 0.82
+      },
+      {
+       "path": "surfaces/relate-python/src/lib.rs",
+       "score": 0.8
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/SKILL.md",
+       "score": 0.61
+      },
+      {
+       "path": "surfaces/relate-python/src/tests/lifecycle_tests.rs",
+       "score": 0.48
+      },
+      {
+       "path": "relate/relate/src/connection/txn.rs",
+       "score": 0.48
+      },
+      {
+       "path": "relate/relate/src/connection/mod.rs",
+       "score": 0.47
+      },
+      {
+       "path": "surfaces/relate-cli/src/skill/bundle/references/client-python.md",
+       "score": 0.37
+      },
+      {
+       "path": "docs/reference/python-library.md",
+       "score": 0.35
+      },
+      {
+       "path": "docs/api/python/description.md",
+       "score": 0.35
+      }
+     ]
+    },
+    {
+     "issue": 1802,
+     "title": "Fixed-hop MATCH: split a hub row across query workers without per-batch queue handoffs",
+     "url": "https://github.com/relatedb/relate/issues/1802",
+     "createdAt": "2026-12-11T16:16:38Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/match_clause.rs",
+       "score": 0.91
+      },
+      {
+       "path": "relate/relate-executor/src/exec/dispatch.rs",
+       "score": 0.72
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.68
+      },
+      {
+       "path": "relate/relate-executor/src/exec/kernels/mod.rs",
+       "score": 0.63
+      },
+      {
+       "path": "testing/xtask/row_vec_allowlist.txt",
+       "score": 0.49
+      },
+      {
+       "path": "relate/relate-executor/src/exec/kernels/frontier_run.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-executor/src/exec/batch.rs",
+       "score": 0.45
+      },
+      {
+       "path": "relate/relate-executor/src/exec/project.rs",
+       "score": 0.32
+      }
+     ]
+    },
+    {
+     "issue": 1801,
+     "title": "Follow-up to #1792: show full-text corpus builds and cache hits in PROFILE",
+     "url": "https://github.com/relatedb/relate/issues/1801",
+     "createdAt": "2026-12-11T16:14:45Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/show_catalog.rs",
+       "score": 0.65
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.57
+      },
+      {
+       "path": "docs/api/cli/spec.md",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate/src/plan_node/clause.rs",
+       "score": 0.54
+      },
+      {
+       "path": ".changes/1765-search-plan-names-its-index.md",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/query.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/analyzer.rs",
+       "score": 0.53
+      }
+     ]
+    },
+    {
+     "issue": 1800,
+     "title": "Analysis tool prototype: find retried agent calls with extra database reads",
+     "url": "https://github.com/relatedb/relate/issues/1800",
+     "createdAt": "2026-12-11T16:14:42Z",
+     "files": [
+      {
+       "path": "surfaces/relate-http/src/negotiation_tests.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate/src/lib.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate/src/binding.rs",
+       "score": 0.81
+      },
+      {
+       "path": "relate/relate-executor/src/exec/dispatch.rs",
+       "score": 0.74
+      },
+      {
+       "path": "testing/xtask/row_vec_allowlist.txt",
+       "score": 0.7
+      },
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 0.69
+      },
+      {
+       "path": "relate/relate-executor/src/exec/project.rs",
+       "score": 0.69
+      },
+      {
+       "path": "relate/relate-executor/src/eval/mod.rs",
+       "score": 0.66
+      },
+      {
+       "path": "relate/relate-executor/src/exec/load_csv.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/exec/profile_tick.rs",
+       "score": 0.6
+      }
+     ]
+    },
+    {
+     "issue": 1799,
+     "title": "Prototype: propagate agent traces through the HTTP Query API",
+     "url": "https://github.com/relatedb/relate/issues/1799",
+     "createdAt": "2026-12-11T16:14:39Z",
+     "files": [
+      {
+       "path": "surfaces/relate-http/src/reply.rs",
+       "score": 1
+      },
+      {
+       "path": "docs/api/http/spec.md",
+       "score": 0.71
+      },
+      {
+       "path": "surfaces/relate-http/src/server.rs",
+       "score": 0.54
+      },
+      {
+       "path": "surfaces/relate-http/src/admission.rs",
+       "score": 0.54
+      },
+      {
+       "path": "surfaces/relate-mcp/src/http.rs",
+       "score": 0.51
+      },
+      {
+       "path": "surfaces/relate-http/src/v2_envelope.rs",
+       "score": 0.47
+      },
+      {
+       "path": "surfaces/relate-load/src/http.rs",
+       "score": 0.46
+      },
+      {
+       "path": "surfaces/relate-http/src/http.rs",
+       "score": 0.46
+      },
+      {
+       "path": "surfaces/relate-http/src/typed_params.rs",
+       "score": 0.4
+      },
+      {
+       "path": "surfaces/relate-http/src/negotiation_tests.rs",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 1797,
+     "title": "Warm full-text SEARCH allocates a score table per term for two-term OR",
+     "url": "https://github.com/relatedb/relate/issues/1797",
+     "createdAt": "2026-12-11T15:50:08Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/vector.rs",
+       "score": 0.72
+      },
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 0.69
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.61
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.57
+      },
+      {
+       "path": "relate/relate/tests/fulltext_search_semantics.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/candidates/mod.rs",
+       "score": 0.53
+      },
+      {
+       "path": "relate/relate/tests/common/mod.rs",
+       "score": 0.47
+      },
+      {
+       "path": "relate/relate-executor/src/lib.rs",
+       "score": 0.44
+      },
+      {
+       "path": "docs/guides/vector-similarity.md",
+       "score": 0.43
+      }
+     ]
+    },
+    {
+     "issue": 1793,
+     "title": "Prototype for #1707: expose per-source scores in hybrid SEARCH",
+     "url": "https://github.com/relatedb/relate/issues/1793",
+     "createdAt": "2026-12-11T14:46:06Z",
+     "files": [
+      {
+       "path": "docs/reference/cypher-syntax.md",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 0.98
+      },
+      {
+       "path": "docs/guides/vector-similarity.md",
+       "score": 0.95
+      },
+      {
+       "path": "relate/relate-front/src/validate/mod.rs",
+       "score": 0.56
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.54
+      },
+      {
+       "path": "relate/relate-ir/src/ast.rs",
+       "score": 0.52
+      },
+      {
+       "path": "relate/relate-front/src/lower/search_filter.rs",
+       "score": 0.51
+      },
+      {
+       "path": "relate/relate-front/src/validate/search.rs",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-front/src/lower/clause.rs",
+       "score": 0.5
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.49
+      }
+     ]
+    },
+    {
+     "issue": 1792,
+     "title": "Patch for #1271: skip a full-text rebuild for a proven miss after one node edit",
+     "url": "https://github.com/relatedb/relate/issues/1792",
+     "createdAt": "2026-12-11T14:46:05Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext.rs",
+       "score": 0.72
+      },
+      {
+       "path": "relate/relate-executor/src/exec/procedures.rs",
+       "score": 0.71
+      },
+      {
+       "path": "docs/api/rust/spec.md",
+       "score": 0.58
+      },
+      {
+       "path": "relate/relate-executor/src/graph/mod.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-executor/src/graph/index.rs",
+       "score": 0.46
+      },
+      {
+       "path": "relate/relate-executor/src/graph/tests/restore.rs",
+       "score": 0.43
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/query.rs",
+       "score": 0.41
+      },
+      {
+       "path": "relate/relate-executor/src/exec/candidates/mod.rs",
+       "score": 0.4
+      },
+      {
+       "path": "relate/relate-executor/src/exec/fulltext/analyzer.rs",
+       "score": 0.39
+      }
+     ]
+    },
+    {
+     "issue": 1791,
+     "title": "Patch for #880: seek from the cursor on ascending node ID pages",
+     "url": "https://github.com/relatedb/relate/issues/1791",
+     "createdAt": "2026-12-11T14:46:04Z",
+     "files": [
+      {
+       "path": "relate/relate-executor/src/exec/mod.rs",
+       "score": 1
+      },
+      {
+       "path": "relate/relate-executor/src/exec/match_clause.rs",
+       "score": 0.97
+      },
+      {
+       "path": "relate/relate/tests/integration/main.rs",
+       "score": 0.91
+      },
+      {
+       "path": "relate/relate-executor/src/exec/profile_chain.rs",
+       "score": 0.64
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/candidates/seek.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/candidates/mod.rs",
+       "score": 0.63
+      },
+      {
+       "path": "relate/relate-executor/src/exec/batch.rs",
+       "score": 0.62
+      },
+      {
+       "path": "relate/relate-executor/src/exec/parallel_budget.rs",
+       "score": 0.61
+      },
+      {
+       "path": "relate/relate-executor/src/exec/search.rs",
+       "score": 0.61
+      },
+      {
+       "path": "relate/relate-executor/src/pattern_walk/mod.rs",
+       "score": 0.36
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
